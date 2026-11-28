@@ -545,10 +545,10 @@ export const usingMoriumArticles: HelpArticle[] = [
 			},
 			{
 				heading: "Export",
-				paragraphs: ["The owner sees an **Export CSV** button above the lists. It downloads your customers as a spreadsheet file."],
+				paragraphs: ["The owner sees an **Export Excel** button above the lists. It downloads all of your customers as an Excel file. A small **CSV for other apps** link next to it gives the same information in a plainer file. See [Export your bookings and customers to Excel](/help/export-bookings-and-customers)."],
 			},
 		],
-		related: ["add-a-booking-yourself", "assign-a-job-to-a-teammate", "delete-a-customer-permanently"],
+		related: ["add-a-booking-yourself", "assign-a-job-to-a-teammate", "export-bookings-and-customers", "how-customers-found-you", "delete-a-customer-permanently"],
 	},
 
 	{
@@ -594,7 +594,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 		title: "Export your invoices",
 		seoTitle: "Export Your Invoices in Morium | Morium Help",
 		description:
-			"Download a CSV file of your invoices and payments for any date range, with the totals for Invoiced, Paid, Refunded and Still owed.",
+			"Download an Excel file of your invoices and payments for any date range, with the totals for Invoiced, Paid, Refunded and Still owed.",
 		summary: "Download your invoices and payments as a file.",
 		keywords: ["export", "invoices", "csv", "totals", "taxes", "records", "download", "spreadsheet", "accountant"],
 		lead: "Get a file of your invoices and payments for your own records, like for taxes or your accountant.",
@@ -605,7 +605,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 					"Open the **Invoices** tab.",
 					"Find the card **Export invoices**.",
 					"Pick a **Date range**: **This month**, **Last month**, **This year**, **Last year** or **All**.",
-					"Tap **Download CSV**. It opens in Excel, Numbers or Google Sheets.",
+					"Tap **Download Excel**. It opens in Excel, Numbers or Google Sheets. A small **CSV for other apps** link next to it gives the same information in a plainer file.",
 				],
 			},
 			{
@@ -622,11 +622,344 @@ export const usingMoriumArticles: HelpArticle[] = [
 				heading: "Good to know",
 				bullets: [
 						"The range is based on the date each invoice was made, not the date it was paid.",
-						"You can also print the same summary. Tap **Print summary** next to **Download CSV**. See [Print or save an invoice, receipt or summary](/help/print-invoices-and-receipts).",
+						"You can also print the same summary. Tap **Print summary** next to **Download Excel**. See [Print or save an invoice, receipt or summary](/help/print-invoices-and-receipts).",
 					],
 			},
 		],
 		related: ["send-an-invoice-and-get-paid", "the-customers-tab", "where-things-are-in-settings"],
+	},
+
+	{
+		slug: "export-bookings-and-customers",
+		title: "Export your bookings and customers to Excel",
+		seoTitle: "Export Bookings and Customers to Excel | Morium Help",
+		description:
+			"Owners can download their bookings and their customers as an Excel file. A CSV copy is there too, for other apps.",
+		summary: "Download your bookings and customers as an Excel file.",
+		keywords: ["export", "excel", "xlsx", "csv", "download", "bookings", "customers", "spreadsheet", "records", "backup"],
+		lead:
+			"Get your bookings or your customers as an Excel file for your own records. Only the owner of the business sees these buttons.",
+		sections: [
+			{
+				heading: "Export your bookings",
+				steps: [
+					"Open the **Bookings** tab.",
+					"Above the list, tap **Download Excel**.",
+				],
+				paragraphs: [
+					"You get one row for every booking. It has the job date and time, the status, the customer's name, phone and email, the vehicle, the service and add-ons, the price, the address, your notes, and when it was booked, completed or cancelled.",
+				],
+			},
+			{
+				heading: "Export your customers",
+				steps: [
+					"Open the **Customers** tab.",
+					"Above the lists, tap **Export Excel**.",
+				],
+				paragraphs: [
+					"You get one row for every customer: name, phone, email, how many visits, whether they are a repeat customer, lifetime spend, last visit, last vehicle and how they found you.",
+				],
+			},
+			{
+				heading: "The CSV link",
+				paragraphs: [
+					"Next to each Excel button is a small link called **CSV for other apps**. It is the same information in a plainer file that other programs can read. Most people only need the Excel file.",
+				],
+			},
+			{
+				heading: "Good to know",
+				bullets: [
+					"The file always has all of your bookings or customers, even when you have thousands. It does not matter what you typed in the search box.",
+					"Only the owner can export. Co-owners, managers and employees do not see the buttons.",
+					"Invoices have their own export with a date range. See [Export your invoices](/help/export-your-invoices).",
+				],
+			},
+		],
+		related: ["export-your-invoices", "the-customers-tab", "where-things-are-in-settings"],
+	},
+
+	{
+		slug: "how-customers-found-you",
+		title: "How customers found you",
+		seoTitle: "How Customers Found You in Morium | Morium Help",
+		description:
+			"See which places bring you customers, change the choices on your booking form, and set a customer's source yourself.",
+		summary: "See where your customers come from, and change the choices.",
+		keywords: ["source", "lead source", "how did you hear about us", "found you", "referral", "google", "instagram", "facebook", "marketing", "overview"],
+		lead:
+			"Your booking form can ask customers how they heard about you. Morium counts the answers on your Overview so you can see what is working.",
+		sections: [
+			{
+				heading: "See the numbers",
+				paragraphs: [
+					"On the **Overview**, the card **How customers found you** shows a bar for each source and how many customers picked it. Tap a source to see who is in it. If you can edit customers, you can change who is in it from there.",
+					"A line under the bars says how many customers are **not recorded**. Those are people who did not say, or who booked before you started asking. Tap it to see who they are.",
+				],
+			},
+			{
+				heading: "Where the answers come from",
+				bullets: [
+					"The customer picks one on your booking page.",
+					"You set it on a customer yourself.",
+					"You pick it when you use **Add Booking** or **New invoice**.",
+				],
+			},
+			{
+				heading: "Change the choices on your booking form",
+				steps: [
+					"Open **Settings**, then **Booking form**.",
+					"Find **How did you hear about us?**",
+					"Rename a choice, add one with **Add a choice**, remove one with **Remove**, or move one up or down with the arrows.",
+					"Tap **Save booking form**.",
+				],
+				paragraphs: [
+					"You can have up to 20 choices. A new business starts with a list of common ones, like Google, Referral, Instagram, Facebook, TikTok, Nextdoor and Yard sign. If you do not want to ask this question at all, turn it off in the same section.",
+				],
+			},
+			{
+				heading: "Good to know",
+				bullets: [
+					"If you rename a choice, the old answers keep counting under the new name.",
+					"If you remove a choice, the old answers stay on your Overview. They are listed under **Removed**. Type the same name again to bring it back.",
+					"The Excel file of your customers has a column called **How They Found You**.",
+				],
+			},
+		],
+		related: ["the-customers-tab", "share-your-booking-link", "export-bookings-and-customers"],
+	},
+
+	{
+		slug: "emails-and-alerts",
+		title: "Choose which emails and alerts Morium sends",
+		seoTitle: "Emails and Alerts Settings in Morium | Morium Help",
+		description:
+			"Turn individual emails to your customers and alerts for your team on or off in Settings, Messages. Some important messages always stay on.",
+		summary: "Switch each customer email and team alert on or off.",
+		keywords: ["emails", "alerts", "messages", "notifications", "turn off", "switch", "confirmation", "cancelled", "reminder", "settings"],
+		lead:
+			"Morium sends a few emails to your customers and a few alerts to you and your team. Everything is on until you turn it off. Each one has its own switch.",
+		sections: [
+			{
+				heading: "Where to find it",
+				steps: [
+					"Open **Settings**, then **Messages**.",
+					"Find the card **Emails and alerts**.",
+					"Tap a switch to turn that message on or off. It saves right away and shows **Saved**.",
+				],
+			},
+			{
+				heading: "Emails to your customers",
+				bullets: [
+					"**Request received**: right after they send your booking form.",
+					"**Booking confirmed**: when a booking is confirmed, by you or automatically.",
+					"**Time changed**: when you change the date or time.",
+					"**Booking cancelled**: when you cancel their booking.",
+					"**Price changed**: when you change a price you already gave them.",
+					"**Appointment reminder**: before their appointment.",
+					"**Review request**: asks for a Google review after a job is done.",
+					"**Rebook reminder**: invites past customers to book again.",
+				],
+			},
+			{
+				heading: "Alerts for you and your team",
+				bullets: [
+					"**Bookings that need you**: one alert a day about unconfirmed bookings whose date has passed.",
+					"**Job alerts for employees**: tells an employee when a job is given to them, changed or cancelled.",
+					"**Booking form limit**: emails you if your booking form reaches its limit for the day.",
+					"**Daily follow-up reminder**: once a day, only when follow-ups are waiting.",
+				],
+			},
+			{
+				heading: "What always stays on",
+				paragraphs: ["The card also shows a short list called **Always sent**. These have no switch because you need them:"],
+				bullets: [
+					"Team changes, like someone being added or removed.",
+					"Billing and plan notices.",
+					"Your free trial welcome.",
+					"Card payments ready or turned off.",
+					"Your booking page is live.",
+					"Sign-in codes, sent only when someone signs in on a new device and your business asks for that check.",
+				],
+			},
+			{
+				heading: "Good to know",
+				bullets: [
+					"If you turn off **Booking confirmed** and your bookings confirm themselves, customers get no confirmation email. Morium shows a warning when you do this.",
+					"Turning off **Booking cancelled** means customers are not told when you cancel.",
+					"The appointment reminder, review request and rebook reminder switches are the same ones you see on the **Follow-ups** tab. The timing and other choices stay there.",
+					"You need access to Settings to change the first group of switches, and access to Follow-ups for the follow-up ones.",
+					"To pick how you hear about new bookings and paid invoices yourself, see [Booking and payment alerts](/help/booking-and-payment-alerts).",
+				],
+			},
+		],
+		related: ["booking-and-payment-alerts", "how-follow-ups-work", "where-things-are-in-settings"],
+	},
+
+	{
+		slug: "sign-emails-as",
+		title: "Change the name your emails are signed with",
+		seoTitle: "Sign Emails As: Change the Name on Customer Emails | Morium Help",
+		description:
+			"Choose the name that goes after Thanks at the end of emails to your customers. Leave it blank to use your business name.",
+		summary: "Pick the name at the end of your customer emails.",
+		keywords: ["sign off", "signature", "sign emails as", "name", "thanks", "customer emails", "business name"],
+		lead:
+			"Emails to your customers end with \"Thanks,\" and a name. You can make that name your own, like your first name, instead of your business name.",
+		sections: [
+			{
+				heading: "Change it",
+				steps: [
+					"Open **Settings**, then **Business**.",
+					"Find the card **Customer emails**.",
+					"Type a name in **Sign emails as**. It can be up to 60 characters.",
+					"Save your settings.",
+				],
+			},
+			{
+				heading: "Good to know",
+				bullets: [
+					"Leave it blank and Morium signs with your business name.",
+					"Your business name stays in the small line at the bottom of each email, no matter what you type here.",
+					"It is used on emails Morium sends to your customers for you, like invoice emails, your booking link email and follow-ups.",
+				],
+			},
+		],
+		related: ["emails-and-alerts", "where-things-are-in-settings", "send-an-invoice-and-get-paid"],
+	},
+
+	{
+		slug: "invoice-numbers",
+		title: "Invoice numbers",
+		seoTitle: "Invoice Numbers in Morium | Morium Help",
+		description:
+			"Every new invoice gets its own number, like INV-0001. The numbers count up for your business, and they never repeat or change.",
+		summary: "How invoices are numbered, and where the number shows up.",
+		keywords: ["invoice number", "inv", "number", "numbering", "invoice #", "records", "accountant", "taxes"],
+		lead:
+			"Every invoice in Morium gets its own number, like INV-0001. The next one is INV-0002, and so on. The count is just for your business.",
+		sections: [
+			{
+				heading: "How it works",
+				bullets: [
+					"Morium gives the number the moment you save the invoice. You do not type it.",
+					"Each business has its own count. Your first invoice is INV-0001, even if other businesses have made thousands.",
+					"A number never changes and is never used twice. If you delete an invoice, its number is not handed out again.",
+					"After INV-9999 comes INV-10000. The number just gets longer.",
+				],
+			},
+			{
+				heading: "Where you see it",
+				bullets: [
+					"On each invoice in the **Invoices** tab.",
+					"In the subject and message of the invoice email, like \"Invoice INV-0001 from your business name\".",
+					"On printed invoices and receipts.",
+					"On the card payment page, in the payment description.",
+					"In your invoices Excel file, in the **Invoice #** column.",
+				],
+			},
+			{
+				heading: "Older invoices",
+				paragraphs: [
+					"Invoices you made before numbers started were numbered once, oldest first. Invoice emails and card payments that were already sent stay as they were, with no number. Only new ones carry the number.",
+				],
+			},
+		],
+		related: ["send-an-invoice-and-get-paid", "export-your-invoices", "print-invoices-and-receipts"],
+	},
+
+	{
+		slug: "new-device-code",
+		title: "The new-device code",
+		seoTitle: "The New-Device Sign-In Code in Morium | Morium Help",
+		description:
+			"Owners can ask everyone to enter a 6-digit emailed code the first time they sign in on a new device. The device is remembered for 30 days.",
+		summary: "An emailed code when someone signs in on a new device.",
+		keywords: ["code", "new device", "sign in", "login", "security", "email code", "6 digit", "remembered", "two step", "verification"],
+		lead:
+			"When this is on, Morium emails a 6-digit code the first time someone signs in on a new device. It keeps your business safer if a password gets out.",
+		sections: [
+			{
+				heading: "Turn it on or off (owners)",
+				steps: [
+					"Open **Settings**, then **Account**.",
+					"Find the card **Sign-in security**.",
+					"Tap the switch next to **Ask for an emailed code when someone signs in on a new device**.",
+				],
+				paragraphs: ["It applies to everyone on your team. Everyone else can see whether it is on, but only owners change it."],
+			},
+			{
+				heading: "What it looks like when you sign in",
+				steps: [
+					"You sign in with your email and password as usual, on a device Morium has not seen.",
+					"Morium emails a 6-digit code to the address you sign in with.",
+					"Type the code in. The code works for 10 minutes and for 5 tries.",
+				],
+			},
+			{
+				heading: "Good to know",
+				bullets: [
+					"Each device is remembered for 30 days, so you are not asked every time.",
+					"This covers the Morium website, including when it's saved to a phone's home screen.",
+					"If a code runs out or you need another, ask for a new one on the same page. After a few codes in a short time, you are asked to wait a few minutes.",
+					"**End all my sessions**, on the same card, signs you out everywhere, this device too, and forgets your remembered devices.",
+					"If you would rather use a code from an app, see [The authenticator app](/help/authenticator-app).",
+				],
+			},
+			{
+				heading: "Make a teammate sign in fresh (owners)",
+				paragraphs: [
+					"In **Settings**, **Account**, under **Team**, an owner can tap **Security** on a teammate's row, then **Forget devices**. They are asked for a code again the next time they sign in on each device. This shows only while the new-device code is on.",
+				],
+			},
+		],
+		related: ["authenticator-app", "add-people-to-your-team", "where-things-are-in-settings"],
+	},
+
+	{
+		slug: "authenticator-app",
+		title: "The authenticator app",
+		seoTitle: "Use an Authenticator App to Sign In | Morium Help",
+		description:
+			"Use a code from an authenticator app on your phone, instead of an emailed code, to confirm a new device. Set it up in Settings, Account.",
+		summary: "Use an app on your phone for your sign-in code.",
+		keywords: ["authenticator", "app", "google authenticator", "1password", "authy", "code", "qr", "security", "two step", "2fa", "sign in"],
+		lead:
+			"An authenticator app shows a new 6-digit code every 30 seconds. You can use it to confirm a new device, instead of waiting for an email. It is optional.",
+		sections: [
+			{
+				heading: "Set it up",
+				steps: [
+					"Open **Settings**, then **Account**.",
+					"On the card **Sign-in security**, tap **Set up authenticator app**.",
+					"Open an authenticator app on your phone, like Google Authenticator, 1Password or Authy.",
+					"Scan the picture on the page. If you cannot scan it, type the key under the picture. The **Copy** button copies it for you.",
+					"Type the 6 digits your app shows, then tap **Turn on authenticator app**.",
+				],
+			},
+			{
+				heading: "After it is on",
+				paragraphs: [
+					"When you sign in on a new device, Morium asks for the code from your app instead of emailing one. The button on the Sign-in security card now says **Authenticator app: On**.",
+					"If your owner has not turned on the new-device code, Morium tells you so. It will only ask for your code once they do.",
+				],
+			},
+			{
+				heading: "Turn it off",
+				steps: [
+					"Tap **Authenticator app: On** on the Sign-in security card.",
+					"Type the 6-digit code your app shows now.",
+					"Tap **Turn off authenticator app**.",
+				],
+			},
+			{
+				heading: "Lost your phone?",
+				bullets: [
+					"On the same page, tap **Email me a code instead**. Morium emails a code to your sign-in address. Enter it and tap **Turn off with this code**. You can set up a new app after that.",
+					"Owners can also help a teammate. In **Settings**, **Account**, under **Team**, tap **Security** on their row, then **Remove their authenticator**. They are asked for an emailed code again and can set up a new app.",
+				],
+			},
+		],
+		related: ["new-device-code", "add-people-to-your-team", "where-things-are-in-settings"],
 	},
 
 	{
@@ -772,7 +1105,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 					steps: [
 						"Open the **Invoices** tab and find the card **Export invoices**.",
 						"Pick a **Date range**.",
-						"Tap **Print summary**. It shows the same rows and totals as the CSV file.",
+						"Tap **Print summary**. It shows the same rows and totals as the Excel file.",
 					],
 				},
 				{

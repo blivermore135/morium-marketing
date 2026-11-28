@@ -257,7 +257,7 @@ export const features: Feature[] = [
 			},
 			{
 				heading: "Export for your books",
-					body: "On the Invoices tab, pick a date range and download your invoices as a spreadsheet (CSV). You also see the totals for that range: invoiced, paid, refunded, and still owed. Need a paper copy? Print or save as a PDF any sent or paid invoice (a paid one prints as a receipt), or the whole summary.",
+					body: "On the Invoices tab, pick a date range and download your invoices as an Excel file (a CSV copy is there too, for other apps). Every invoice has its own number, like INV-0001, that counts up for your business and never repeats. You also see the totals for that range: invoiced, paid, refunded, and still owed. Need a paper copy? Print or save as a PDF any sent or paid invoice (a paid one prints as a receipt), or the whole summary.",
 				},
 				{
 					heading: "What you'll need",
@@ -283,7 +283,7 @@ export const features: Feature[] = [
 				},
 				{
 					q: "Can I export my invoices?",
-					a: "Yes. Pick a date range on the Invoices tab and download a CSV spreadsheet, with totals for invoiced, paid, refunded, and still owed. You can also print or save a PDF of any sent or paid invoice, or of the summary.",
+					a: "Yes. Pick a date range on the Invoices tab and download an Excel file (or a CSV copy), with totals for invoiced, paid, refunded, and still owed. You can also print or save a PDF of any sent or paid invoice, or of the summary.",
 			},
 		],
 		related: ["online-booking", "customer-history", "google-review-requests"],
@@ -318,7 +318,7 @@ export const features: Feature[] = [
 			},
 			{
 				heading: "Your data is yours",
-				body: "Export your bookings and customers any time. Archive a customer you no longer work with, and their bookings and invoices stay on record.",
+				body: "The owner can export your bookings and customers to Excel any time. Archive a customer you no longer work with, and their bookings and invoices stay on record.",
 			},
 		],
 		faqs: [
@@ -332,7 +332,7 @@ export const features: Feature[] = [
 			},
 			{
 				q: "Can I export my customers?",
-				a: "Yes. Export your bookings and customers as a spreadsheet file.",
+				a: "Yes. The owner can download all of your customers, and all of your bookings, as an Excel file, with a CSV copy for other apps.",
 			},
 		],
 		related: ["google-review-requests", "rebook-reminders", "online-booking"],
