@@ -7,7 +7,7 @@ import { CONTACT_EMAIL } from "../data/site";
 	<div class="mx-auto max-w-3xl px-6 py-20 lg:px-8">
 		<a href="/" class="text-sm font-semibold text-accent-700 hover:text-accent-800">&larr; Back to Morium</a>
 		<h1 class="mt-6 font-display text-4xl font-bold tracking-tight text-ink">Privacy Policy</h1>
-		<p class="mt-2 text-sm text-ink/60">Last updated November 27, 2026</p>
+		<p class="mt-2 text-sm text-ink/60">Last updated November 29, 2026</p>
 
 		<div class="mt-10 space-y-8 text-base leading-relaxed text-ink/75">
 			<section>
@@ -146,6 +146,45 @@ import { CONTACT_EMAIL } from "../data/site";
 					the database itself enforces that, not just the app. No system is perfect, so tell us right away at{" "}
 					<a href={`mailto:${CONTACT_EMAIL}`} class="font-semibold text-accent-700 hover:text-accent-800">{CONTACT_EMAIL}</a>{" "}
 					if you think someone got into your account.
+				</p>
+			</section>
+
+			<section>
+				<h2 class="font-display text-lg font-bold text-ink">Who at Morium can see your account</h2>
+				<p class="mt-2">
+					Morium has one admin page, and only one login can open it. It belongs to Brock Livermore, who runs
+					Morium. Everyone else, including other account owners, gets a "not found" page. The admin page does
+					not open your dashboard. It does not show your customers, bookings, invoices, notes, photos or
+					messages.
+				</p>
+				<p class="mt-3">
+					For each business, the admin page shows the business name, its web address, its plan, whether it is on
+					a free trial or paying, the date it signed up, and the email address the owner logs in with. It also
+					shows totals for all businesses together, such as how many are paying, the monthly revenue, and the
+					share of new businesses that got their first real customer. To work out that share, our system counts
+					each business's bookings, but the page shows only the final percentage.
+				</p>
+				<p class="mt-3">
+					The admin page also shows problems. When an email or a background job fails, it shows the error
+					message, and that message can include an email address, for example one that bounced. It shows how many
+					emails did not send, and which businesses had the most.
+				</p>
+				<p class="mt-3">
+					From the admin page, the person who runs Morium can delete a business for good, which we do when the
+					owner asks us to, or when our Terms allow it. This cancels the plan and removes everything in the
+					business. They can also make or delete promo codes and give or remove a discount. They cannot change a
+					business's settings, change its plan, sign in as an owner, or read its customers' records from that page.
+				</p>
+				<p class="mt-3">
+					Signing in to the admin page takes a password and a code from an authenticator app, every time. The
+					sign-in ends after 12 hours, or after 1 hour of not using it. We keep a record of every deletion, promo
+					code, discount, sign-in and failed sign-in on that page. The record can be added to but not changed or
+					deleted, and it stays even after a business is deleted. We do not record each time a page is viewed.
+				</p>
+				<p class="mt-3">
+					Apart from the admin page, the person who runs Morium can reach the database itself, to keep the service
+					running and to fix problems. We only look at your business's records when you ask us for help, when we
+					are fixing a problem, when it is needed to keep the service safe, or when the law requires it.
 				</p>
 			</section>
 
