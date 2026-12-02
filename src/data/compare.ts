@@ -150,8 +150,8 @@ export const competitors: Competitor[] = [
 			"want to text a booking link or an invoice to a customer from your own phone, with the message already written for you.",
 			"would rather keep it simple and pay $59 a month.",
 		],
-		checkedOn: "November 13, 2026",
-		checkedISO: "2026-11-13",
+		checkedOn: "December 1, 2026",
+		checkedISO: "2026-12-01",
 	},
 	{
 		slug: "quoteiq",
