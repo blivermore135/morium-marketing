@@ -159,7 +159,7 @@ export const competitors: Competitor[] = [
 		whoTheyAre: "Software for many kinds of service businesses, with AI tools and a plan for each team size.",
 		title: "Morium vs QuoteIQ for Mobile Detailers | Morium",
 		description:
-			"Morium vs QuoteIQ for solo and small mobile detailers: online booking from $59 a month versus $299.99. Prices checked November 13, 2026.",
+			"Morium vs QuoteIQ for solo and small mobile detailers: online booking from $59 a month versus $299.99. Prices checked December 1, 2026.",
 		h1: "Morium vs QuoteIQ: which is right for a mobile detailer?",
 		lead:
 			"For $59 a month, Morium gives a solo or small mobile detailer online booking, invoices, card payments, and Google review requests. Morium was started by a working mobile detailer. QuoteIQ fits businesses that want built-in AI tools and a business phone number for two-way texting, and its customer booking link comes with its $299.99 Elite plan.",
@@ -334,7 +334,7 @@ export const competitors: Competitor[] = [
 		whoTheyAre: "Business software for auto reconditioning shops: paintless dent repair, detailing, glass, wheels, tint, and more.",
 		title: "Morium vs Mobile Tech RX for Mobile Detailers | Morium",
 		description:
-			"Morium vs Mobile Tech RX for mobile detailers: $39 a month for one admin versus Morium at $59 flat for up to 6 people. Prices checked November 13, 2026.",
+			"Morium vs Mobile Tech RX for mobile detailers: $39 a month for one admin versus Morium at $59 flat for up to 6 people. Prices checked December 1, 2026.",
 		h1: "Morium vs Mobile Tech RX: which is right for a mobile detailer?",
 		lead:
 			"For $59 a month, Morium gives a solo or small mobile detailer online booking, invoices, card payments, and Google review requests. Morium was started by a working mobile detailer. Mobile Tech RX fits auto reconditioning shops, such as paintless dent repair, that need estimating and shop tools.",
