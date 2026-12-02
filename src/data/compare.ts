@@ -8,8 +8,8 @@
 // Never claim automatic texting, two-way texting, a business phone number or "coming soon" for any of them.
 // Morium's customer messages, as the app really works (checked in the code on 2026-10-12): see MORIUM_MESSAGES.
 
-export const AS_OF = "November 13, 2026";
-export const AS_OF_ISO = "2026-11-13";
+export const AS_OF = "December 1, 2026";
+export const AS_OF_ISO = "2026-12-01";
 
 export interface SourceFact {
 	/** What the row is about, e.g. "Cheapest plan with online booking". */
@@ -84,7 +84,7 @@ export const competitors: Competitor[] = [
 		whoTheyAre: "All-in-one shop software with online booking, inventory, QuickBooks, route planning, and phone apps.",
 		title: "Morium vs Urable for Mobile Detailers | Morium",
 		description:
-			"Morium vs Urable for solo and small mobile detailers: online booking from $59 a month versus $110. Prices checked November 13, 2026.",
+			"Morium vs Urable for solo and small mobile detailers: online booking from $59 a month versus $110. Prices checked December 1, 2026.",
 		h1: "Morium vs Urable: which is right for a mobile detailer?",
 		lead:
 			"For $59 a month, Morium gives a solo mobile detailer online booking, invoices, card payments, and Google review requests. Morium was started by a working mobile detailer and is built around how detailers work. Urable's online booking starts at $110 a month. Urable is a bigger system for shops with teams, inventory, and QuickBooks.",
@@ -229,12 +229,12 @@ export const competitors: Competitor[] = [
 		whoTheyAre: "Well-known software for home and field service businesses of many kinds.",
 		title: "Morium vs Jobber for Mobile Detailers | Morium",
 		description:
-			"Morium vs Jobber for mobile detailers: $59 a month for you plus 5 people versus Jobber from $49 for one person. Jobber prices checked November 20, 2026.",
+			"Morium vs Jobber for mobile detailers: $59 a month for you plus 5 people versus Jobber from $49 for one person. Jobber prices checked December 1, 2026.",
 		h1: "Morium vs Jobber: which is right for a mobile detailer?",
 		lead:
 			"Jobber is made for many kinds of home service businesses. Today Morium supports detailing businesses and is built around how detailers work. Started by a mobile detailer.",
-		checkedOn: "November 20, 2026",
-		checkedISO: "2026-11-20",
+		checkedOn: "December 1, 2026",
+		checkedISO: "2026-12-01",
 		sourcePages: "pricing page",
 		moriumFirst: true,
 		disclosure: "Full disclosure: we make Morium, so we are not neutral. Every Jobber price and feature on this page comes from Jobber's own website.",
@@ -254,7 +254,7 @@ export const competitors: Competitor[] = [
 			],
 		},
 		glanceNote:
-			"Jobber prices checked November 20, 2026 from jobber.com. These plans do not include the same things, so compare the lists below, not just the price. Jobber's page does not say which plan assigns jobs to people, so we make no price comparison for Morium Crew.",
+			"Jobber prices checked December 1, 2026 from jobber.com. These plans do not include the same things, so compare the lists below, not just the price. Jobber's page does not say which plan assigns jobs to people, so we make no price comparison for Morium Crew.",
 		glance: [
 			{ label: "Starting price (month to month)", morium: "$59/mo (Starter)", them: "$49/mo (Core)" },
 			{ label: "If you pay yearly", morium: "Month to month only", them: "Core is $29/mo billed annually, or $39/mo with a 1-year commitment" },
@@ -274,13 +274,13 @@ export const competitors: Competitor[] = [
 				them: "Core: scheduling, quotes, invoices and online payments, a website, reporting, 100+ tools through the app marketplace. Automatic reminders are not in Core.",
 			},
 			{ label: "Quotes", morium: "Not in Morium", them: "On Core (\"Send professional quotes\")" },
-			{ label: "Review requests and rebook reminders", morium: "On every plan. Approve each one, or let them send on their own.", them: "Not listed on Jobber's pricing page (checked November 20, 2026)" },
+			{ label: "Review requests and rebook reminders", morium: "On every plan. Approve each one, or let them send on their own.", them: "Not listed on Jobber's pricing page (checked December 1, 2026)" },
 			{ label: "Online booking, invoices, card payments", morium: "On every plan. Stripe's standard card fee applies. Morium adds no extra fee.", them: "On Core. Card fee 2.9% + 30¢." },
 			{ label: "Free trial", morium: "14 days, card needed", them: "14 days, no card needed" },
 		],
 		facts: [
 			{ label: "Core price", value: "$49 per month month-to-month, $39 per month with a 1-year commitment, $29 per month billed annually. 1 user included" },
-			{ label: "Extra users", value: "\"Add users for $29/mo each.\" It is shown on every plan. The page does not say whether the price changes with how you pay" },
+			{ label: "Extra users", value: "\"Add users for $29/mo each.\" It is shown on every plan. The page does not say whether the price changes with how you pay (last confirmed November 20, 2026)" },
 			{ label: "Connect price", value: "$139 per month month-to-month ($119 with a 1-year commitment, $99 billed annually) for 1 user. For 5 users: $199 ($169, $149)" },
 			{ label: "Grow price", value: "$199 per month month-to-month for 1 user ($169 with a 1-year commitment, $149 billed annually). For 5 users: $299 ($259, $229)" },
 			{ label: "Core includes", value: "\"Book and schedule jobs online\", \"Send professional quotes\", \"Send invoices and receive online payments\", \"Create a professional website\", \"Track performance with built-in reporting\", \"Connect 100+ tools through the app marketplace\"" },
