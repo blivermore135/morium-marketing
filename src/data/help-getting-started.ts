@@ -374,7 +374,15 @@ export const usingMoriumArticles: HelpArticle[] = [
 					"Scroll down and open **Archived Customers**.",
 					"Tap **Delete permanently** next to the customer.",
 					"Read the box. It shows how many jobs and invoices stay and what will be erased.",
-					"Type the customer's name exactly as shown, then tap **Delete permanently**.",
+					"If they have an open job, tick **Cancel their open jobs too**. No cancellation email is sent to them.",
+					"Tick **I understand this can't be undone**, then tap **Delete permanently**.",
+				],
+			},
+			{
+				heading: "Delete several at once",
+				paragraphs: [
+					"In **Archived Customers**, tick the ones you want, then tap **Delete selected permanently**. You can do up to 25 at a time. The box shows who can't be deleted yet and why.",
+					"Deleting 2 or more customers at once emails every owner.",
 				],
 			},
 			{
@@ -400,7 +408,8 @@ export const usingMoriumArticles: HelpArticle[] = [
 					"The customer is not archived yet. Archive them first.",
 					"They have an active membership. Cancel it first.",
 					"They have an invoice with money still owed. Collect it or void it first.",
-					"They have an open job. Finish it or cancel it first.",
+					"They have an open job. Tick **Cancel their open jobs too** in the box, or finish or cancel the job first.",
+					"They have an open job with a deposit or payment already on it. Refund it or finish the job first.",
 					"A message to them is being sent right now. Try again in a few minutes.",
 				],
 			},
@@ -638,7 +647,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 		summary: "Download your bookings and customers as an Excel file.",
 		keywords: ["export", "excel", "xlsx", "csv", "download", "bookings", "customers", "spreadsheet", "records", "backup"],
 		lead:
-			"Get your bookings or your customers as an Excel file for your own records. Only the owner of the business sees these buttons.",
+			"Get your bookings or your customers as an Excel file for your own records. Only owners, including co-owners, see these buttons.",
 		sections: [
 			{
 				heading: "Export your bookings",
@@ -670,7 +679,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 				heading: "Good to know",
 				bullets: [
 					"The file always has all of your bookings or customers, even when you have thousands. It does not matter what you typed in the search box.",
-					"Only the owner can export. Co-owners, managers and employees do not see the buttons.",
+					"Only owners, including co-owners, can export. Managers and employees do not see the buttons.",
 					"Invoices have their own export with a date range. See [Export your invoices](/help/export-your-invoices).",
 				],
 			},
@@ -779,6 +788,8 @@ export const usingMoriumArticles: HelpArticle[] = [
 					"Card payments ready or turned off.",
 					"Your booking page is live.",
 					"Sign-in codes, sent only when someone signs in on a new device and your business asks for that check.",
+					"An import was undone.",
+					"Customers were permanently deleted: when 2 or more are deleted at once, or your whole customer list is cleared.",
 				],
 			},
 			{
