@@ -425,6 +425,159 @@ export const usingMoriumArticles: HelpArticle[] = [
 	},
 
 	{
+		slug: "import-customers-and-jobs",
+		title: "Import your customers and jobs",
+		seoTitle: "Import Your Customers and Jobs | Morium Help",
+		description: "Bring your customers and jobs into Morium from a spreadsheet. See a preview first, nothing is messaged, and an import with jobs can be undone.",
+		summary: "Bring your list in from another app or a spreadsheet.",
+		keywords: ["import", "spreadsheet", "csv", "excel", "move", "switch", "upload", "customers", "jobs", "history", "undo"],
+		lead: "Moving from another app or a spreadsheet? You can bring your list into Morium. You see a preview before anything is saved.",
+		sections: [
+			{
+				heading: "Who can do it",
+				paragraphs: ["Anyone who can change customers can import a list of customers. Only owners, including co-owners, can import jobs."],
+			},
+			{
+				heading: "Where it is",
+				paragraphs: ["Open the **Customers** tab and scroll down to **Import customers and jobs**. Without job access the box says **Import customers**."],
+			},
+			{
+				heading: "The columns",
+				paragraphs: [
+					"The first row must be the column names. Only **Name** is needed.",
+					"Use one row for each job. A customer with three jobs gets three rows. Tap **Download a sample sheet** to see how it should look.",
+					"You can bring in up to 2,000 rows at a time. If you have an Excel file, save or download it as CSV first.",
+					"For **Paid**, type yes if paid in full, the amount if partly paid, or leave it blank. For **Status**, use completed, scheduled or cancelled, or leave it blank.",
+				],
+				bullets: ["About the customer: Name, Phone, Email, Vehicle, Notes, Past visits, Past spend.", "About a job: Date, Start time, Service, Price, Paid, Address, Status."],
+			},
+			{
+				heading: "Steps",
+				steps: [
+					"Choose your .csv file, or paste your list.",
+					"Tap **Check my list**. Nothing is saved yet.",
+					"Read **What will happen**. It shows what is new, what is skipped and what needs fixing.",
+					"If a service is not in your list, pick what it should be. A new service you add shows on your booking page.",
+					"Tap **Import**.",
+				],
+			},
+			{
+				heading: "Where everything lands",
+				bullets: [
+					"Past jobs show as completed. You find them on the **Bookings** tab and under **Customer History** on the **Customers** tab, and they count on your **Overview**.",
+					"Jobs for today and later show on the **Calendar**.",
+					"Paid and partly paid jobs get invoices with the payment recorded.",
+					"Recent past jobs can show in **Follow-Ups**.",
+				],
+			},
+			{
+				heading: "Importing does not message anyone",
+				paragraphs: [
+					"Importing never emails or texts your customers.",
+					"Upcoming jobs get no appointment reminders unless you tick **Send the usual reminders for these upcoming jobs**.",
+					"Past jobs you import never send follow-ups by themselves. You choose to send them from **Follow-Ups**.",
+					"An upcoming job you import acts like any other job after it is done.",
+				],
+			},
+			{
+				heading: "Which past jobs show in Follow-Ups",
+				bullets: ["Review request: only for jobs done in the last 14 days.", "Rebook reminder: only for jobs done in the last 90 days."],
+			},
+			{
+				heading: "Customers you already have",
+				paragraphs: [
+					"Importing the same sheet again adds nothing twice. Morium skips customers and jobs it already has.",
+					"It matches customers by phone or email. It never changes their name, phone or email. If your sheet has jobs for a customer who already has saved past visits or spend, the preview asks how to count them.",
+					"Rows with no phone or email are added as new customers. If the name matches someone you already have, the preview points it out.",
+				],
+			},
+			{
+				heading: "Messy spreadsheet? Use AI",
+				paragraphs: ["Open **Messy spreadsheet? Use AI to fix it**, copy the prompt, paste it into an AI tool with your spreadsheet, then paste the result back into Morium."],
+				note: {
+					title: "Your customers' details",
+					text: "This shares your customers' names, phones and emails with the AI service you use. Only do it if you are OK with that.",
+				},
+			},
+			{
+				heading: "Undo an import",
+				paragraphs: ["Owners can undo an import that had job columns. A list with only customer columns cannot be undone."],
+				steps: [
+					"Open **Past imports and Undo**.",
+					"Tap **Undo** next to the import. You see what will be removed and what will be kept.",
+					"Tick **Yes, remove them. This cannot be reversed.** Then tap **Undo this import**.",
+				],
+			},
+			{
+				heading: "What Undo removes and keeps",
+				paragraphs: [
+					"Undo removes the jobs, payments, customers, vehicles and services that the import added.",
+					"It keeps anything you have used or changed since, because removing it would lose real work. The list tells you why each one was kept. Each import can be undone once, and every owner gets an email when it happens.",
+				],
+				bullets: ["A job you changed, or one with photos or add-ons.", "A job whose follow-up or message went out.", "A job with an invoice you made, changed or sent.", "A customer with a job or membership that stays."],
+			},
+		],
+		related: ["clear-your-customer-list", "the-customers-tab", "export-bookings-and-customers"],
+	},
+
+	{
+		slug: "clear-your-customer-list",
+		title: "Clear your customer list",
+		seoTitle: "Clear Your Customer List | Morium Help",
+		description: "Erase your customers for good while their jobs and invoices stay. Who can do it, what is erased, who gets skipped and what happens after.",
+		summary: "Erase all your customers for good and keep your numbers.",
+		keywords: ["clear", "delete all", "erase", "remove customers", "start over", "customer list", "privacy", "permanently"],
+		lead: "**Clear customer list** erases your customers for good. Their jobs and invoices stay, without their names. It cannot be undone.",
+		sections: [
+			{
+				heading: "Who can do it",
+				paragraphs: ["Only owners, including co-owners. It does not work while you are previewing a role or if your account is read-only."],
+			},
+			{
+				heading: "Steps",
+				steps: [
+					"Open the **Customers** tab and scroll to the bottom. Tap **Clear customer list**.",
+					"Tap **Download your customers first**. This saves an Excel file of your list.",
+					"Read what stays, what is erased and who will be skipped.",
+					"If some customers have open jobs, you can tick **Cancel their open jobs too**. No cancellation email is sent.",
+					"Type **DELETE** in capital letters.",
+					"Tap the **Erase** button. Keep the page open until it finishes.",
+				],
+			},
+			{
+				heading: "What stays",
+				bullets: ["Jobs and invoices, shown as **Deleted customer**. Amounts and dates do not change.", "Your revenue and totals."],
+			},
+			{
+				heading: "What is erased",
+				bullets: ["Names, phone numbers, emails and notes.", "Vehicles, messages, job pictures and draft invoices."],
+				paragraphs: ["Morium cannot erase payment records kept by Stripe, emails already delivered, or the email service's own send logs. Backups can keep a copy for up to 7 days."],
+			},
+			{
+				heading: "Who gets skipped",
+				paragraphs: ["A customer is skipped, with the reason shown, if any of these are true."],
+				bullets: [
+					"They have an active membership.",
+					"They have an invoice with money still owed.",
+					"A message to them is being sent right now.",
+					"They have a paid deposit on an open job.",
+					"They have an open job and you did not tick **Cancel their open jobs too**.",
+				],
+			},
+			{
+				heading: "Good to know",
+				bullets: [
+					"Every owner gets an email afterward.",
+					"You have to wait 10 minutes before you can run it again.",
+					"Customers added while it is running are not touched.",
+					"If the page closes in the middle, the rest are left as they were. Open it again to finish. You may need to wait 10 minutes first.",
+				],
+			},
+		],
+		related: ["delete-a-customer-permanently", "export-bookings-and-customers", "import-customers-and-jobs"],
+	},
+
+	{
 		slug: "assign-a-job-to-a-teammate",
 		title: "Assign a job to a teammate",
 		seoTitle: "Assign a Job to a Teammate in Morium | Morium Help",
@@ -555,6 +708,10 @@ export const usingMoriumArticles: HelpArticle[] = [
 			{
 				heading: "Export",
 				paragraphs: ["The owner sees an **Export Excel** button above the lists. It downloads all of your customers as an Excel file. A small **CSV for other apps** link next to it gives the same information in a plainer file. See [Export your bookings and customers to Excel](/help/export-bookings-and-customers)."],
+			},
+			{
+				heading: "Bring in or clear your list",
+				paragraphs: ["To add many customers or jobs at once, see [Import your customers and jobs](/help/import-customers-and-jobs). Owners can also erase the whole list: see [Clear your customer list](/help/clear-your-customer-list)."],
 			},
 		],
 		related: ["add-a-booking-yourself", "assign-a-job-to-a-teammate", "export-bookings-and-customers", "how-customers-found-you", "delete-a-customer-permanently"],
