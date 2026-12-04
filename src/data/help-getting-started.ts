@@ -140,7 +140,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 		summary: "Turn on review requests, and choose to email it for you or send it yourself.",
 		keywords: ["google review", "reviews", "review request", "follow-up", "follow-ups", "automatic", "approve"],
 		lead:
-			"Turn them on in Settings, Follow-ups. Needs your Google review link and your mailing address. Choose I'll send it myself (the default) or Email it for me. One request per job.",
+			"Turn them on in Settings, Follow-ups. Needs your Google review link and your mailing address. They wait in Follow-Ups for you to send, or tick Email them for me automatically. One request per job.",
 		sections: [
 			{
 				heading: "How it works",
@@ -155,13 +155,13 @@ export const usingMoriumArticles: HelpArticle[] = [
 					"Under **Google review requests**, tick **Send review requests**.",
 					"Paste your **Google review link**. To get it: search your business name on Google while signed in to the account that manages it, tap **Share** on your Business Profile, and copy the review link. It looks like https://g.page/r/.../review. No Google Business Profile yet? Leave it blank. Review requests wait until you add one.",
 					"Choose **Send it this many days after the job**. 0 means right when you mark the job done. Each job gets one request, never repeated.",
-					"Pick how it goes out. **I'll send it myself (text or email)** (the default): Morium writes it and puts it in the **Follow-Ups** tab under **Ready to send now**. You read it, change the words if you like, then tap **Email** or **Text**. Text opens your own Messages app with the words ready, and you press Send. **Email it for me**: Morium emails the customer by itself when it is time. Only jobs that become due after you save are sent this way. Customers who unsubscribed are never emailed.",
+					"Pick how it goes out. Leave **Email them for me automatically** unticked (the default) and Morium writes it and puts it in the **Follow-Ups** tab under **Ready to send**. You read it, change the words if you like, then tap **Email** or **Text**. Text opens your own Messages app with the words ready, and you press Send. Tick the box and Morium emails every customer who has an email on file when it is time. Review requests also need your Google review link in Settings. Until it's added, they wait in Follow-Ups as paused. Only jobs that become due after you save are sent this way. Texts are never automatic. Customers who unsubscribed are never emailed.",
 					"Save.",
 				],
 				note: {
 					title: "Before anything is sent",
 					text:
-						"Every email shows your mailing address and an unsubscribe link. Nothing is sent until your Google review link and mailing address are saved. If you pick Email it for me before they are saved, Settings tells you, and your daily reminder says how many follow-ups are paused.",
+						"Every email shows your mailing address and an unsubscribe link. Nothing is sent until your Google review link and mailing address are saved. If you tick the box before they are saved, Settings tells you, and your daily reminder says how many follow-ups are paused.",
 				},
 			},
 		],
@@ -185,7 +185,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 				steps: [
 					"Tick **Send rebook reminders**.",
 					"Choose **Send it this many days after the job** (how long to wait before reminding).",
-					"Choose **I'll send it myself (text or email)** or **Email it for me**, the same as for review requests.",
+					"Pick how it goes out with the **Email them for me automatically** box, the same as for review requests.",
 					"Save.",
 				],
 			},
@@ -209,7 +209,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 		description:
 			"Review requests and rebook reminders either email the customer for you or wait for you to send them. One reminder a day tells you what is waiting or paused.",
 		summary: "Email it for you, or send it yourself, plus the daily reminder.",
-		keywords: ["follow-up", "follow-ups", "text", "email", "reminder", "notification", "review request", "rebook", "send it myself", "paused", "undo"],
+		keywords: ["follow-up", "follow-ups", "text", "email", "reminder", "notification", "review request", "rebook", "send it myself", "automatic", "paused", "undo"],
 		lead:
 			"Morium writes a review request or a rebook reminder after a job. For each one you choose whether Morium emails the customer for you, or whether it waits for you to send it yourself.",
 		sections: [
@@ -217,8 +217,8 @@ export const usingMoriumArticles: HelpArticle[] = [
 				heading: "Your two choices",
 				paragraphs: ["They are in **Settings**, then **Follow-ups**, under **Google review requests** and **Rebook reminders**."],
 				bullets: [
-					"**Email it for me.** We email the customer when it is time. Only jobs that become due after you save are emailed this way. If a follow-up is more than a day late, it waits for you as a draft instead of going out late.",
-					"**I'll send it myself (text or email).** It waits in the **Follow-Ups** tab under **Ready to send now**. You tap **Email** or **Text**. Text opens your own Messages app with the words ready, and you press Send.",
+					"**Box ticked (Email them for me automatically).** We email the customer when it is time. Only jobs that become due after you save are emailed this way. If a follow-up is more than a day late, it waits for you as a draft instead of going out late.",
+					"**Box not ticked (the default).** It waits in the **Follow-Ups** tab under **Ready to send**. You tap **Email** or **Text**. Text opens your own Messages app with the words ready, and you press Send.",
 				],
 			},
 			{
@@ -769,7 +769,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 				heading: "Download the file",
 				steps: [
 					"Open the **Invoices** tab.",
-					"Find the card **Export invoices**.",
+					"Scroll to the bottom and find the card **Export invoices**.",
 					"Pick a **Date range**: **This month**, **Last month**, **This year**, **Last year** or **All**.",
 					"Tap **Download Excel**. It opens in Excel, Numbers or Google Sheets. A small **CSV for other apps** link next to it gives the same information in a plainer file.",
 				],
@@ -1271,7 +1271,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 				{
 					heading: "A summary of a date range",
 					steps: [
-						"Open the **Invoices** tab and find the card **Export invoices**.",
+						"Open the **Invoices** tab, scroll to the bottom and find the card **Export invoices**.",
 						"Pick a **Date range**.",
 						"Tap **Print summary**. It shows the same rows and totals as the Excel file.",
 					],
@@ -1319,7 +1319,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 			{
 				heading: "I do not see a booking someone made",
 				paragraphs: [
-					"Look in **Bookings** under **Booking Requests** first. Your customer should have received a request received email. If not, ask them to try again and to check the address.",
+					"Open **Bookings**. New requests are at the top under **Needs your OK**, and every booking is in the list called **All bookings**. Your customer should have received a request received email. If not, ask them to try again and to check the address.",
 				],
 			},
 			{
