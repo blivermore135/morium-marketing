@@ -38,8 +38,6 @@ export interface Competitor {
 	/** What Morium does better. */
 	strongerMorium: string[];
 	/** Each line finishes the sentence "Choose X if you…", so it starts with a verb. */
-	chooseThem: string[];
-	chooseMorium: string[];
 	/** A note about conflicting numbers, if any. Never a competitor URL or domain. */
 	note?: string;
 	/** The date this page's facts were last read from the company's own site. Falls back to AS_OF. */
@@ -127,18 +125,6 @@ export const competitors: Competitor[] = [
 			MORIUM_TEXTING_STRENGTH,
 			"Simple to set up. A short guided setup gets you a booking link you can share right away.",
 		],
-		chooseThem: [
-			"run a shop with a team and need inventory tracking or QuickBooks.",
-			"want route planning and phone apps for staff in the field.",
-			"want unlimited users from the start.",
-			"want automatic text reminders and on-my-way messages with an ETA.",
-		],
-		chooseMorium: [
-			"are a solo or small mobile detailer who wants online booking without paying $110 a month.",
-			"want review requests and rebook reminders written for you, and a choice to approve each one or send them automatically.",
-			"want to text a booking link or an invoice to a customer from your own phone, with the message already written for you.",
-			"would rather keep it simple and pay $59 a month.",
-		],
 		checkedOn: "December 9, 2026",
 		checkedISO: "2026-12-09",
 	},
@@ -195,16 +181,6 @@ export const competitors: Competitor[] = [
 			MORIUM_DETAILER_STRENGTH,
 			"Simpler: two plans, Starter and Crew, instead of five to choose between.",
 			MORIUM_TEXTING_STRENGTH,
-		],
-		chooseThem: [
-			"want AI tools to help write quotes and messages.",
-			"want a business phone number with two-way texting and On The Way texts.",
-			"need support for many kinds of service businesses today.",
-		],
-		chooseMorium: [
-			"want customers to book online without paying for a $299.99 plan.",
-			"work alone or with a few people and want a simple tool built around how detailers work.",
-			"want reminders and review requests included for $59 a month.",
 		],
 	},
 	{
@@ -268,17 +244,6 @@ export const competitors: Competitor[] = [
 			MORIUM_TEXTING_STRENGTH,
 			"Simple to set up for one person or a small crew: a booking link, a calendar, invoices and review requests, with fewer tools to learn.",
 		],
-		chooseThem: [
-			"need support for many kinds of service businesses.",
-			"need quotes, a website builder, QuickBooks sync, or two-way texting inside the app.",
-			"want phone apps from the app stores.",
-			"want a big, established company behind your software.",
-		],
-		chooseMorium: [
-			"are a mobile detailer who wants something built around how detailers work, at $59 a month.",
-			"want reminders, review requests and rebook reminders included without paying for a higher plan.",
-			"are solo or have one helper (Starter, $59 a month), or have a team and want one flat price however many people you add (Crew, $129 a month), and can do without quotes, a website builder, QuickBooks sync and two-way texting.",
-		],
 		note: "Jobber shows three prices for a plan: month to month (Core is $49), month to month with a 1-year commitment ($39), and billed annually ($29). We compare month to month so the numbers match Morium, which is month to month.",
 	},
 	{
@@ -324,14 +289,6 @@ export const competitors: Competitor[] = [
 			"Appointment reminders go out by email on their own, on every plan.",
 			MORIUM_DETAILER_STRENGTH,
 			MORIUM_TEXTING_STRENGTH,
-		],
-		chooseThem: [
-			"do paintless dent repair, glass, wheels, or ADAS work and need estimating tools.",
-			"run a shop with several technicians and need QuickBooks and tech pay tracking.",
-		],
-		chooseMorium: [
-			"are a retail mobile detailer who wants customers to book online and come back.",
-			"would rather pay one flat price however many people you add (Crew), than per admin and per user.",
 		],
 		note:
 			"Mobile Tech RX's plans page does not list a customer booking page or review requests. They may offer things we could not see on that page, so ask them before you decide.",
