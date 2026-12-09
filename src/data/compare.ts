@@ -8,8 +8,8 @@
 // Never claim automatic texting, two-way texting, a business phone number or "coming soon" for any of them.
 // Morium's customer messages, as the app really works (checked in the code on 2026-10-12): see MORIUM_MESSAGES.
 
-export const AS_OF = "December 1, 2026";
-export const AS_OF_ISO = "2026-12-01";
+export const AS_OF = "December 9, 2026";
+export const AS_OF_ISO = "2026-12-09";
 
 export interface SourceFact {
 	/** What the row is about, e.g. "Cheapest plan with online booking". */
@@ -35,7 +35,6 @@ export interface Competitor {
 	/** Sourced facts: the same numbers. No links to competitor sites. */
 	facts: SourceFact[];
 	/** What they do better, honestly. */
-	strongerThem: string[];
 	/** What Morium does better. */
 	strongerMorium: string[];
 	/** Each line finishes the sentence "Choose X if you…", so it starts with a verb. */
@@ -51,11 +50,9 @@ export interface Competitor {
 	/** Replaces the default "Full disclosure" line. */
 	disclosure?: string;
 	/** A short line under "Where <them> is stronger". */
-	strongerThemIntro?: string;
 	/** Which of their pages the facts came from, e.g. "pricing page". */
 	sourcePages?: string;
 	/** Replaces the "Where <them> is stronger" heading. */
-	strongerThemTitle?: string;
 	/** A bold card right under the intro: a heading, a few short lines, and an optional note. */
 	callout?: { heading: string; lines: string[]; note?: string };
 	/** Two or more side-by-side bars (percent = bar length against the biggest one). */
@@ -84,20 +81,19 @@ export const competitors: Competitor[] = [
 		whoTheyAre: "All-in-one shop software with online booking, inventory, QuickBooks, route planning, and phone apps.",
 		title: "Morium vs Urable for Mobile Detailers | Morium",
 		description:
-			"Morium vs Urable for solo and small mobile detailers: online booking from $59 a month versus $110. Prices checked December 1, 2026.",
+			"Morium vs Urable for solo and small mobile detailers: online booking from $59 a month versus $110. Prices checked December 9, 2026.",
 		h1: "Morium vs Urable: which is right for a mobile detailer?",
 		lead:
 			"For $59 a month, Morium gives a solo mobile detailer online booking, invoices, card payments, and Google review requests. Morium was started by a working mobile detailer and is built around how detailers work. Urable's online booking starts at $110 a month. Urable is a bigger system for shops with teams, inventory, and QuickBooks.",
 		moriumFirst: true,
 		disclosure: disclosure("Urable"),
-		strongerThemIntro: "Urable is built for bigger shops. It is stronger on:",
 		sourcePages: "pricing and messaging pages",
 		glance: [
 			{ label: "Made for", morium: "Solo and small mobile detailers. Today Morium supports detailing businesses.", them: "Shops and teams that want one system for jobs, inventory, and QuickBooks" },
 			{ label: "Starting price (month to month)", morium: "$59/mo (Starter)", them: "$70/mo (Express)" },
 			{ label: "Cheapest plan with online booking", morium: "$59/mo, included in every plan", them: "$110/mo (Pro). Not on Express." },
 			{ label: "Yearly cost with online booking", morium: "$708 ($59 a month)", them: "$1,320 ($110 a month)" },
-			{ label: "Users", morium: "Starter: you plus up to 5 people. Crew: unlimited.", them: "Unlimited on every plan" },
+			{ label: "Users", morium: "Starter: you + 1 more person. Crew: unlimited people.", them: "Unlimited on every plan" },
 			{
 				label: "Messages to customers",
 				morium: MORIUM_MESSAGES,
@@ -121,13 +117,6 @@ export const competitors: Competitor[] = [
 			{ label: "Financing", value: "Financing options through Affirm and Afterpay" },
 			{ label: "Contract", value: "\"No contracts, no hassle and you can upgrade, downgrade or cancel at any time\"" },
 		],
-		strongerThem: [
-			"Inventory tracking and QuickBooks integration.",
-			"Route planning to get staff to jobs in the field.",
-			"Free iPhone and Android apps.",
-			"Customer financing through Affirm and Afterpay.",
-			"Unlimited users on every plan.",
-		],
 		strongerMorium: [
 			"Online booking costs $51 a month less. It is $59 a month with Morium. Urable's cheapest plan with online booking is $110. That is $612 less a year ($708 versus $1,320).",
 			MORIUM_DETAILER_STRENGTH,
@@ -150,8 +139,8 @@ export const competitors: Competitor[] = [
 			"want to text a booking link or an invoice to a customer from your own phone, with the message already written for you.",
 			"would rather keep it simple and pay $59 a month.",
 		],
-		checkedOn: "December 1, 2026",
-		checkedISO: "2026-12-01",
+		checkedOn: "December 9, 2026",
+		checkedISO: "2026-12-09",
 	},
 	{
 		slug: "quoteiq",
@@ -159,7 +148,7 @@ export const competitors: Competitor[] = [
 		whoTheyAre: "Software for many kinds of service businesses, with AI tools and a plan for each team size.",
 		title: "Morium vs QuoteIQ for Mobile Detailers | Morium",
 		description:
-			"Morium vs QuoteIQ for solo and small mobile detailers: online booking from $59 a month versus $299.99. Prices checked December 1, 2026.",
+			"Morium vs QuoteIQ for solo and small mobile detailers: online booking from $59 a month versus $299.99. Prices checked December 9, 2026.",
 		h1: "Morium vs QuoteIQ: which is right for a mobile detailer?",
 		lead:
 			"For $59 a month, Morium gives a solo or small mobile detailer online booking, invoices, card payments, and Google review requests. Morium was started by a working mobile detailer. QuoteIQ fits businesses that want built-in AI tools and a business phone number for two-way texting, and its customer booking link comes with its $299.99 Elite plan.",
@@ -175,7 +164,7 @@ export const competitors: Competitor[] = [
 				morium: "On every plan. Sent automatically, or after you approve them.",
 				them: "Automatic sending starts on Elite ($299.99/mo), according to its help center. Its pricing page lists review requests on every plan.",
 			},
-			{ label: "Users", morium: "Starter: you plus up to 5 people. Crew: unlimited.", them: "1 user on Essentials, up to 10 on Elite, 20 on Max. Extra users $25/mo each." },
+			{ label: "Users", morium: "Starter: you + 1 more person. Crew: unlimited people.", them: "1 user on Essentials, up to 10 on Elite, 20 on Max. Extra users $25/mo each." },
 			{
 				label: "Messages to customers",
 				morium: MORIUM_MESSAGES,
@@ -198,11 +187,6 @@ export const competitors: Competitor[] = [
 			{ label: "Yearly billing", value: "You pay for 10 months and get 12. Elite is $2,999.99 a year" },
 			{ label: "Trial and contract", value: "14-day free trial with a card required, month-to-month billing with no contracts" },
 			{ label: "AI tools", value: "AI features on every plan, with monthly credits from 500 on Essentials to 8,000 on Max" },
-		],
-		strongerThem: [
-			"Built-in AI tools, with monthly credits on every plan.",
-			"A dedicated business phone number with two-way texting, from Pro ($199.99/mo).",
-			"A lower starting price, $29.99 a month, for one person.",
 		],
 		strongerMorium: [
 			"Online booking costs $240.99 a month less. It is $59 a month with Morium. QuoteIQ's customer booking link starts on Elite at $299.99. That is $2,891.88 less a year ($708 versus $3,599.88).",
@@ -229,60 +213,44 @@ export const competitors: Competitor[] = [
 		whoTheyAre: "Well-known software for home and field service businesses of many kinds.",
 		title: "Morium vs Jobber for Mobile Detailers | Morium",
 		description:
-			"Morium vs Jobber for mobile detailers: $59 a month for you plus 5 people versus Jobber from $49 for one person. Jobber prices checked December 1, 2026.",
+			"Morium vs Jobber for mobile detailers: $59 a month for you + 1 more person, or $129 for unlimited people, versus Jobber from $49 for one person. Jobber prices checked December 9, 2026.",
 		h1: "Morium vs Jobber: which is right for a mobile detailer?",
 		lead:
 			"Jobber is made for many kinds of home service businesses. Today Morium supports detailing businesses and is built around how detailers work. Started by a mobile detailer.",
-		checkedOn: "December 1, 2026",
-		checkedISO: "2026-12-01",
+		checkedOn: "December 9, 2026",
+		checkedISO: "2026-12-09",
 		sourcePages: "pricing page",
 		moriumFirst: true,
 		disclosure: "Full disclosure: we make Morium, so we are not neutral. Every Jobber price and feature on this page comes from Jobber's own website.",
 		callout: {
-			heading: "Your whole crew for one price.",
+			heading: "A flat price for a bigger team.",
 			lines: [
-				"Morium Starter: you plus 5 people, $59 a month.",
-				"Jobber Core: 1 person for $49 a month. Each extra person is $29 more.",
+				"Morium Starter: you + 1 more person, $59 a month. Crew: unlimited people, $129 a month.",
+				"Jobber Core: 1 user, $49 a month. More users cost extra.",
 			],
 			note: "They are not the same product. See what each one includes below.",
 		},
-		bars: {
-			title: "Team of 6, month to month",
-			items: [
-				{ label: "Morium Starter", amount: "$59 a month", detail: "you plus 5 people", percent: 30 },
-				{ label: "Jobber Core", amount: "$194 a month", detail: "$49 + 5 extra people at $29 each", percent: 100 },
-			],
-		},
 		glanceNote:
-			"Jobber prices checked December 1, 2026 from jobber.com. These plans do not include the same things, so compare the lists below, not just the price. Jobber's page does not say which plan assigns jobs to people, so we make no price comparison for Morium Crew.",
+			"Jobber prices checked December 9, 2026 from jobber.com. These plans do not include the same things, so compare the lists below, not just the price. Jobber's page does not say which plan assigns jobs to people.",
 		glance: [
 			{ label: "Starting price (month to month)", morium: "$59/mo (Starter)", them: "$49/mo (Core)" },
 			{ label: "If you pay yearly", morium: "Month to month only", them: "Core is $29/mo billed annually, or $39/mo with a 1-year commitment" },
-			{ label: "People included", morium: "Starter: you plus 5 people. Crew: unlimited.", them: "Core: 1 person. Extra people $29/mo each." },
-			{ label: "Team of 2 (month to month)", morium: "$59/mo (Starter)", them: "$78/mo ($49 for Core plus 1 extra person at $29)" },
-			{ label: "Team of 3 (month to month)", morium: "$59/mo (Starter)", them: "$107/mo ($49 for Core plus 2 extra people at $29 each)" },
-			{ label: "Team of 6 (month to month)", morium: "$59/mo (Starter)", them: "$194/mo ($49 for Core plus 5 extra people at $29 each)" },
-			{
-				label: "Team of 6, cheapest Jobber plan with automatic reminders",
-				morium: "$59/mo (Starter)",
-				them: "$228/mo (Connect, 5 users $199 + 1 extra $29). Connect also includes QuickBooks sync, checklists, time and expense tracking.",
-			},
+			{ label: "People included", morium: "Starter: you + 1 more person. Crew: unlimited people.", them: "Core: 1 user. More users cost extra (checked December 9, 2026)." },
 			{ label: "Appointment reminders", morium: "Included on every plan. Sent by email, 24 hours before by default.", them: "Automatic client reminders start on Connect ($139/mo for 1 person, $199/mo for 5)." },
 			{
 				label: "What the plans include",
-				morium: "Starter: online booking, invoices, card payments, appointment reminders, review requests and rebook reminders. Crew ($129/mo) adds job assignment and before and after photos. No quotes and no website builder.",
+				morium: "Starter: online booking, invoices, card payments, appointment reminders, review requests and rebook reminders. Crew ($129/mo) adds unlimited people, job assignment, a calendar for each person, co-owners, custom roles and before and after photos. No quotes and no website builder.",
 				them: "Core: scheduling, quotes, invoices and online payments, a website, reporting, 100+ tools through the app marketplace. Automatic reminders are not in Core.",
 			},
 			{ label: "Quotes", morium: "Not in Morium", them: "On Core (\"Send professional quotes\")" },
-			{ label: "Review requests and rebook reminders", morium: "On every plan. Approve each one, or let them send on their own.", them: "Not listed on Jobber's pricing page (checked December 1, 2026)" },
+			{ label: "Review requests and rebook reminders", morium: "On every plan. Approve each one, or let them send on their own.", them: "Not listed on Jobber's pricing page (checked December 9, 2026)" },
 			{ label: "Online booking, invoices, card payments", morium: "On every plan. Stripe's standard card fee applies. Morium adds no extra fee.", them: "On Core. Card fee 2.9% + 30¢." },
 			{ label: "Free trial", morium: "14 days, card needed", them: "14 days, no card needed" },
 		],
 		facts: [
 			{ label: "Core price", value: "$49 per month month-to-month, $39 per month with a 1-year commitment, $29 per month billed annually. 1 user included" },
-			{ label: "Extra users", value: "\"Add users for $29/mo each.\" It is shown on every plan. The page does not say whether the price changes with how you pay (last confirmed November 20, 2026)" },
-			{ label: "Connect price", value: "$139 per month month-to-month ($119 with a 1-year commitment, $99 billed annually) for 1 user. For 5 users: $199 ($169, $149)" },
-			{ label: "Grow price", value: "$199 per month month-to-month for 1 user ($169 with a 1-year commitment, $149 billed annually). For 5 users: $299 ($259, $229)" },
+			{ label: "Connect price", value: "$139 per month month-to-month ($119 with a 1-year commitment, $99 billed annually) for 1 user" },
+			{ label: "Grow price", value: "$199 per month month-to-month for 1 user ($169 with a 1-year commitment, $149 billed annually)" },
 			{ label: "Core includes", value: "\"Book and schedule jobs online\", \"Send professional quotes\", \"Send invoices and receive online payments\", \"Create a professional website\", \"Track performance with built-in reporting\", \"Connect 100+ tools through the app marketplace\"" },
 			{ label: "Connect adds", value: "\"Send automated client reminders\", \"Collect payments automatically\", checklists, \"Automate quote and invoice follow-ups\", \"Sync with QuickBooks Online\", \"Track time and expenses\"" },
 			{ label: "Grow adds", value: "\"Customize quotes with rich visuals and reviews\", optional line items on quotes, automatic time tracking, \"Track profitability with job costing\", \"Connect with customers through two-way SMS\", \"Build custom workflow automations\"" },
@@ -290,25 +258,10 @@ export const competitors: Competitor[] = [
 			{ label: "Card payment fees", value: "2.9% + 30¢ for credit cards, 2.7% + 30¢ for Tap to Pay, 1% for bank payments (ACH)" },
 			{ label: "Free trial", value: "14 days, full access to the Grow plan, no credit card required" },
 			{ label: "Review requests and rebook reminders", value: "Not listed on the pricing page. This page makes no claim about them" },
-			{ label: "Team of 6 on Core, month to month", value: "$49 for 1 person + 5 extra people at $29 each = $194 a month" },
-			{ label: "Team of 6 on Connect, month to month", value: "$199 for 5 users + 1 extra person at $29 = $228 a month" },
 			{ label: "Marketing Suite add-on", value: "$99 per month" },
 		],
-		strongerThemTitle: "What Jobber has that Morium does not",
-		strongerThemIntro: "So you can choose fairly. Plans are named only where Jobber's page names them.",
-		strongerThem: [
-			"Quotes you send to customers to approve (Core), and automatic quote follow-ups (Connect). Morium has booking requests and invoices, not a quote document.",
-			"A website builder (Core). Morium gives you a booking link and an embed for your own site.",
-			"QuickBooks Online sync (Connect), and 100+ tools through an app marketplace.",
-			"Two-way text messages with customers inside the app (Grow).",
-			"Time tracking and expense tracking (Connect), and job costing and custom workflow automations (Grow).",
-			"On Jobber's feature list, with no plan named on the page: a client hub where customers approve quotes and pay invoices, routing and GPS tracking, many report types, and tip collection.",
-			"Phone apps for iPhone and Android. Morium works in your phone's browser, and you can save it to your home screen.",
-			"A free trial with no credit card needed.",
-			"A lower price for one person: Core is $49 a month month to month, or $29 a month billed annually, against $59 a month for Morium Starter.",
-		],
 		strongerMorium: [
-			"Your crew fits in the price. Starter covers you plus up to 5 people for $59 a month. On Jobber Core, each person after the first is $29 a month, so a crew of 6 is $194 a month.",
+			"A flat price for a bigger team, and the price does not move. Starter is $59 a month for you + 1 more person. Crew is $129 a month for unlimited people, however many you add.",
 			"Appointment reminders are included on every plan. Morium emails them on its own, 24 hours before by default. On Jobber, automatic client reminders start on Connect.",
 			"Built around detailing. Set prices by vehicle size once, and customers see the right price when they book. Rebook reminders can name the customer's vehicle. Review requests and rebook reminders come with every plan: approve each one, or let them send on their own.",
 			"Card payments go straight to your own Stripe account. Stripe's standard fee applies, and Morium adds no extra fee.",
@@ -324,7 +277,7 @@ export const competitors: Competitor[] = [
 		chooseMorium: [
 			"are a mobile detailer who wants something built around how detailers work, at $59 a month.",
 			"want reminders, review requests and rebook reminders included without paying for a higher plan.",
-			"have a small team, want one flat price, and can do without quotes, a website builder, QuickBooks sync and two-way texting.",
+			"are solo or have one helper (Starter, $59 a month), or have a team and want one flat price however many people you add (Crew, $129 a month), and can do without quotes, a website builder, QuickBooks sync and two-way texting.",
 		],
 		note: "Jobber shows three prices for a plan: month to month (Core is $49), month to month with a 1-year commitment ($39), and billed annually ($29). We compare month to month so the numbers match Morium, which is month to month.",
 	},
@@ -334,7 +287,7 @@ export const competitors: Competitor[] = [
 		whoTheyAre: "Business software for auto reconditioning shops: paintless dent repair, detailing, glass, wheels, tint, and more.",
 		title: "Morium vs Mobile Tech RX for Mobile Detailers | Morium",
 		description:
-			"Morium vs Mobile Tech RX for mobile detailers: $39 a month for one admin versus Morium at $59 flat for up to 6 people. Prices checked December 1, 2026.",
+			"Morium vs Mobile Tech RX for mobile detailers: what each one includes. Prices checked December 9, 2026.",
 		h1: "Morium vs Mobile Tech RX: which is right for a mobile detailer?",
 		lead:
 			"For $59 a month, Morium gives a solo or small mobile detailer online booking, invoices, card payments, and Google review requests. Morium was started by a working mobile detailer. Mobile Tech RX fits auto reconditioning shops, such as paintless dent repair, that need estimating and shop tools.",
@@ -342,10 +295,8 @@ export const competitors: Competitor[] = [
 		disclosure: disclosure("Mobile Tech RX"),
 		sourcePages: "plans and home pages",
 		glance: [
-			{ label: "Starting price (month to month)", morium: "$59/mo (Starter)", them: "$39/mo per admin (Getting Started), plus $15/mo per extra user" },
-			{ label: "Cost for a team of 2 (month to month)", morium: "$59/mo. Starter covers you plus up to 5 people.", them: "$54/mo ($39 for one admin plus 1 extra user at $15)" },
-			{ label: "Cost for a team of 4 (month to month)", morium: "$59/mo. Starter covers you plus up to 5 people.", them: "$84/mo ($39 for one admin plus 3 extra users at $15 each)" },
-			{ label: "Cost for a team of 6 (month to month)", morium: "$59/mo. Starter covers you plus up to 5 people.", them: "$114/mo ($39 for one admin plus 5 extra users at $15 each)" },
+			{ label: "What Morium includes", morium: "A booking link and embed on every plan, review requests and rebook reminders, and on Crew job assignment and before and after photos", them: "See its plans page" },
+			{ label: "Price (month to month)", morium: "Starter $59/mo (you + 1 more person). Crew $129/mo (unlimited people).", them: "Getting Started $39/mo per admin, plus $15/mo per extra user. Standard $99 and Pro $199 per admin, plus $29 per extra user. Checked December 9, 2026." },
 			{ label: "Made for", morium: "Solo and small mobile detailers. Today Morium supports detailing businesses.", them: "Auto reconditioning: PDR, detailing, glass, wheels, tint, PPF and more" },
 			{ label: "Customer booking page", morium: "On every plan", them: "Not listed on its plans page. Client portal for estimates and payments from $99/mo." },
 			{
@@ -367,14 +318,7 @@ export const competitors: Competitor[] = [
 			{ label: "Free trial", value: "5 days with no commitment" },
 			{ label: "Made for", value: "Auto reconditioning businesses. Its home page lists detailing, glass repair, interior repair, paintless dent repair, paint touch up, PPF and vinyl, wheel and rim repair, and window tint" },
 		],
-		strongerThem: [
-			"Deep estimating and shop tools for reconditioning work, such as paintless dent repair and ADAS.",
-			"QuickBooks Online integration and tech pay tracking.",
-			"Supports shops with many technicians, priced per user.",
-			"A lower price for one or two people: $39 a month for one admin, $54 a month for two, against $59 a month for Morium Starter.",
-		],
 		strongerMorium: [
-			"Costs less for a team of 4 or more. Four people on Mobile Tech RX's cheapest plan is $84 a month ($39 plus 3 extra users at $15), and six people is $114 a month ($39 plus 5 extra users at $15). Morium Starter covers up to 6 people for $59 a month.",
 			"A customer booking link on every plan, so customers can request a time any hour.",
 			"Review requests and rebook reminders come with every plan, written for you. Approve each one first, or let them send automatically.",
 			"Appointment reminders go out by email on their own, on every plan.",
@@ -387,7 +331,7 @@ export const competitors: Competitor[] = [
 		],
 		chooseMorium: [
 			"are a retail mobile detailer who wants customers to book online and come back.",
-			"would rather pay one flat price than per admin and per user.",
+			"would rather pay one flat price however many people you add (Crew), than per admin and per user.",
 		],
 		note:
 			"Mobile Tech RX's plans page does not list a customer booking page or review requests. They may offer things we could not see on that page, so ask them before you decide.",

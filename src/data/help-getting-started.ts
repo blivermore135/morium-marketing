@@ -299,7 +299,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 			{
 				heading: "Invite someone",
 				paragraphs: [
-					"Open **Settings**, then the **Account** section, and find **Team**. Your plan sets how many people you can have (Starter: you plus up to 5 people; Crew: as many as you want).",
+					"Open **Settings**, then the **Account** section, and find **Team**. Your plan sets how many people you can have (Starter: you + 1 more person; Crew: as many as you want).",
 				],
 				steps: [
 					"Under the invite form enter their **Name**, **Email** and **Role**.",

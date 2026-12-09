@@ -36,6 +36,8 @@ export interface PricingTier {
 	name: string;
 	monthlyPrice: number;
 	mostPopular?: boolean;
+	// One short line under the plan name saying who the plan is for.
+	tagline?: string;
 	// false = defined but not for sale on the site (Pricing.astro skips it).
 	listed?: boolean;
 	features: string[];
@@ -63,6 +65,8 @@ export const pricingTiers: PricingTier[] = [
 		// "solo" / "team" to match bobsdetailing's internal plan codes.
 		name: "Starter",
 		monthlyPrice: 59,
+		// 2026-12-09, per the user: Starter holds the owner plus ONE more person (was owner + 5); Crew is unlimited people.
+		tagline: "For a solo detailer, or one with a helper.",
 		// 2026-09-27: rewritten to exactly what's built and working today
 		// (verified against the app). Rule: a feature is listed only once it
 		// ships — no "coming soon" items on a plan people pay for (AI calling
@@ -76,7 +80,8 @@ export const pricingTiers: PricingTier[] = [
 			"Appointment reminders and booking emails to your customers",
 			"Customer history and revenue reports",
 			"Prices by vehicle size",
-			"You plus up to 5 people on your team",
+			"You + 1 more person (2 people total). That person can be a Manager or an Employee.",
+			"\u201cPowered by Morium\u201d shows on your booking page",
 		],
 		// 2026-11-16, per the user: no "Before and after job photos (Crew only)" line under Starter. Photos stay listed on Crew.
 	},
@@ -99,15 +104,18 @@ export const pricingTiers: PricingTier[] = [
 		// plan parts 1–3, enforced in the database) — for sale again.
 		listed: true,
 		monthlyPrice: 129,
+		tagline: "For a detailer with a team.",
 		features: [
 			"Everything in Starter",
-			"As many team members as you want",
-			"Give each person their own jobs. They see only theirs",
-			"Assign any booking to a teammate",
-			"Let a teammate send invoices for their own jobs",
-			"Calendar and reports for each person",
-			"Before and after job photos",
-			"Remove 'Powered by Morium' from your booking page",
+			"Unlimited people",
+			"Assign jobs to your people. They can get a phone alert when you do.",
+			"Each employee sees only their own jobs",
+			"See one person's jobs at a time on the calendar",
+			"Co-owners who can do everything you can, billing too",
+			"Custom roles: you pick what each person can see and do",
+			"See each person's jobs and revenue, this month and all time",
+			"Before and after photos on every job",
+			"Hide \u201cPowered by Morium\u201d on your booking page",
 		],
 	},
 ];

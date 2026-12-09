@@ -49,6 +49,7 @@ const listedTiers = pricingTiers.filter((tier) => tier.listed !== false);
 					</span>
 				)}
 				<h3 class="font-body text-lg font-bold text-ink">{tier.name}</h3>
+				{tier.tagline && <p class="mt-1 text-sm text-ink/60">{tier.tagline}</p>}
 
 				<p class="mt-4">
 					<span class="font-display text-4xl font-bold text-ink">${tier.monthlyPrice}</span>

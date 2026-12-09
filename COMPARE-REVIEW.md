@@ -193,3 +193,23 @@ Every number below was read from the company's own page. Where third-party sites
 - Urable: $110/mo, Pro (Express at $70/mo has none) (https://www.urable.com/pricing)
 - QuoteIQ: $299.99/mo, Elite (online self-booking) (https://intercom.help/quoteiq/en/articles/16152075-quoteiq-pricing-plans-2026)
 - Mobile Tech RX: Not listed, Its plans page lists a client portal (from $99/mo per admin) but no customer booking page (https://www.mobiletechrx.com/plans/)
+
+## December 9, 2026: re-read after the Starter cap went from 6 people to 2 (owner + 1)
+
+Prices re-read today from each company's own page (Urable pricing page, Jobber pricing page, Mobile Tech RX plans page, QuoteIQ help-center pricing article; quoteiq.com itself is a parked domain, the live site is myquoteiq.com). Nothing changed since December 1.
+
+- Urable: Express $70, Pro $110 (online booking), Enterprise $183, unlimited users on every plan.
+- Jobber (annual toggle shown): Core $49 / $29, Connect $139 / $99, Grow $199 / $149, 1 user each. Today's page does not show the extra-user price; the $29 per extra user stays as last confirmed November 20, 2026.
+- Mobile Tech RX: Getting Started $39 per admin + $15 per extra user, Standard $99 + $29, Pro $199 + $29. 5-day trial.
+- QuoteIQ: Essentials $29.99, Beginner $99.99, Pro $199.99, Elite $299.99, Max $699.99, extra users $25.
+
+New Morium side: Starter $59 = you + 1 more person. Crew $129 = unlimited people. Recomputed (month to month):
+
+| Team | Morium | Jobber Core ($49 + $29 each extra) | Mobile Tech RX Getting Started ($39 + $15 each extra) |
+|---|---|---|---|
+| 2 | $59 (Starter) | $78 | $54 |
+| 3 | $129 (Crew) | $107 | $69 |
+| 4 | $129 (Crew) | $136 | $84 |
+| 6 | $129 (Crew) | $194 | $114 |
+
+Claims removed because they are no longer true: "your whole crew for $59", "$59 for up to 6 people", "costs less for a team of 4 or more" against Mobile Tech RX (it is cheaper at every size on its cheapest plan). Claims kept because the numbers prove them: Morium Starter is $19 less than Jobber Core for 2 people; Crew is $7 less than Jobber Core at 4 people and $65 less at 6.

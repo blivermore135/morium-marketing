@@ -143,7 +143,6 @@ const STARTER_VOICE = [
   /online booking from \$(\d[\d,]*(?:\.\d+)?)/g,
   /\$(\d[\d,]*(?:\.\d+)?)\/mo, included in every plan/g,
   /included (?:for|at) \$(\d[\d,]*(?:\.\d+)?) a month/g,
-  /up to 6 people for \$(\d[\d,]*(?:\.\d+)?)/g,
   /pay \$(\d[\d,]*(?:\.\d+)?) a month\./g,
   /detailers work, at \$(\d[\d,]*(?:\.\d+)?) a month/g,
   /\$(\d[\d,]*(?:\.\d+)?) a month versus/g,
