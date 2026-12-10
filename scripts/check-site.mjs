@@ -249,8 +249,9 @@ for (const f of walk("dist").filter((f) => f.endsWith(".html"))) {
   if (!/Get started in 3 steps/.test(homeText)) fail('home page: "Get started in 3 steps" is missing');
   if (!home.includes('href="https://calendly.com/moriumcomp/30min"')) fail("home page: the free setup call link is missing or changed");
   if ((home.match(/calendly\.com/g) || []).length !== 1) fail("home page: there should be exactly one Calendly link");
-  if ((home.match(/In your 14-day free trial you can set up/g) || []).length < 2) fail("home page: the trial promise line should be near both free trial buttons (hero and closing)");
-  if (/text(?:ing)?\b/i.test(homeText.match(/In your 14-day free trial you can set up[^.]*\./)?.[0] || "")) fail("the trial promise line mentions texting, which is not built");
+  const trialLine = /14-day free trial\. Set up your booking link, card payments, and review and rebook reminders\./g;
+  if ((home.match(trialLine) || []).length < 2) fail("home page: the trial promise line should be near both free trial buttons (hero and closing)");
+  if (/text(?:ing)?\b/i.test(homeText.match(/14-day free trial\. Set up[^.]*\./)?.[0] || "")) fail("the trial promise line mentions texting, which is not built");
 }
 if (!/Add Morium booking to your own website/.test(textOf(home))) fail("home page: the 'Add Morium booking to your own website' section is missing");
 if (!/Already have a website\?/.test(textOf(htmlOf("pricing") || ""))) fail("pricing page: the 'Already have a website?' note is missing");

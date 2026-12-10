@@ -13,7 +13,7 @@ export const SETUP_CALL_URL = "https://calendly.com/moriumcomp/30min";
 // Said near the free trial buttons (hero and the closing call to action). It says what a person can set up in the trial,
 // not what Morium promises will happen: bookings only come in once the owner shares the link. Only things that work today.
 export const TRIAL_PROMISE =
-	"In your 14-day free trial you can set up a booking link to share, card payments, and reminders and review requests.";
+	"14-day free trial. Set up your booking link, card payments, and review and rebook reminders.";
 
 // A real, already-monitored inbox (2026-08-17), used instead of an
 // @morium.one address for the same reason — no mail routing/forwarding is
