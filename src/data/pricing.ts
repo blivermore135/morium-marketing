@@ -73,6 +73,7 @@ export const pricingTiers: PricingTier[] = [
 		// lives on the product tour instead). Memberships are built but stay
 		// off until they've been tested end to end.
 		features: [
+			"You + 1 more person (2 people total). That person can be a Manager or an Employee.",
 			"Google review requests, written for you (sent automatically or after you approve)",
 			"Rebook reminders, written for you (sent automatically or after you approve)",
 			"Online booking page for your customers",
@@ -80,7 +81,6 @@ export const pricingTiers: PricingTier[] = [
 			"Appointment reminders and booking emails to your customers",
 			"Customer history and revenue reports",
 			"Prices by vehicle size",
-			"You + 1 more person (2 people total). That person can be a Manager or an Employee.",
 			"\u201cPowered by Morium\u201d shows on your booking page",
 		],
 		// 2026-11-16, per the user: no "Before and after job photos (Crew only)" line under Starter. Photos stay listed on Crew.
