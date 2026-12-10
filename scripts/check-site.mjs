@@ -126,7 +126,7 @@ const monthlyFigures = (text) => [...String(text).matchAll(MONTHLY)].map((m) => 
 const { competitors, bookingCostRows } = await import("../src/data/compare.ts");
 const competitorFigures = new Set();
 for (const c of competitors) {
-  const theirs = [...c.glance.map((g) => g.them), ...c.facts.map((f) => f.value), ...c.strongerThem, ...c.chooseThem, c.note ?? ""];
+  const theirs = [...c.glance.map((g) => g.them), ...c.facts.map((f) => f.value), c.note ?? ""];
   for (const t of theirs) for (const n of monthlyFigures(t)) competitorFigures.add(n);
 }
 for (const r of bookingCostRows) if (!r.us) for (const n of monthlyFigures(`${r.price} ${r.plan}`)) competitorFigures.add(n);

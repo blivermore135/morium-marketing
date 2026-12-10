@@ -19,7 +19,6 @@ export const NO_CARD_CLAIM = new RegExp(
 // Morium can't borrow one. Morium's own side of that comparison says "card needed".
 export const COMPETITOR_FACTS = [
   "14 days, no card needed",
-  "A free trial with no credit card needed.",
   "14 days, full access to the Grow plan, no credit card required",
 ];
 export const COMPETITOR_SOURCE_FILE = "src/data/compare.ts";
