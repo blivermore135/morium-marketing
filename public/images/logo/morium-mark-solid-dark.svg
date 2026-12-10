@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="92 48 643 234" width="1286" height="468"><defs>
+    <g id="ms"><polygon points="102,62 258,92 274,150 152,116"/><polygon points="725,62 569,92 553,150 675,116"/><polygon points="161,128 277,164 292,216 203,174"/><polygon points="666,128 550,164 535,216 624,174"/><polygon points="260,62 323,95 413.5,135 504,95 567,62 521,222 453,269 470,190 461,196 453,222 413.5,262 374,222 366,196 357,190 374,269 306,222"/></g>
+    <clipPath id="mc"><use href="#ms"/></clipPath>
+    <linearGradient id="mf" gradientUnits="userSpaceOnUse" x1="0" y1="62" x2="0" y2="269">
+      <stop offset="0" stop-color="#d4ebfc" stop-opacity="1"/>
+      <stop offset="0.45" stop-color="#7fbdf0" stop-opacity="1"/>
+      <stop offset="1" stop-color="#1860b0" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="mh" gradientUnits="userSpaceOnUse" x1="0" y1="62" x2="0" y2="170">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="0.6" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient></defs>
+    <use href="#ms" fill="url(#mf)"/>
+    <g clip-path="url(#mc)"><use href="#ms" fill="none" stroke="url(#mh)" stroke-width="5" stroke-linejoin="round"/></g>
+    <use href="#ms" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.2" stroke-linejoin="round"/></svg>
