@@ -270,7 +270,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 				paragraphs: ["Tap **New invoice**, pick the customer and the service, check the lines, add tax if you charge it, and choose:"],
 				bullets: [
 					"**Save as draft**: keep it for later.",
-					"**Save & email pay link**: the customer gets an email with a link to pay by card, Apple Pay or Google Pay. (Needs Stripe connected.)",
+					"**Save & email pay link**: the customer gets an email with a link to pay by card. (Needs Stripe connected.)",
 					"**Save & copy pay link**: copies the link so you can send it yourself, for example in a text. (Needs Stripe connected.)",
 					"**Save as paid**: for cash, Zelle, check, card in person or other. Pick the method.",
 				],

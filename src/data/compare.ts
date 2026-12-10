@@ -212,7 +212,7 @@ export const competitors: Competitor[] = [
 			{ label: "Starting price (month to month)", morium: "$59/mo (Starter)", them: "$49/mo (Core)" },
 			{ label: "If you pay yearly", morium: "Month to month only", them: "Core is $29/mo billed annually, or $39/mo with a 1-year commitment" },
 			{ label: "People included", morium: "Starter: you + 1 more person. Crew: unlimited people.", them: "Core: 1 user. More users cost extra (checked December 9, 2026)." },
-			{ label: "Appointment reminders", morium: "Included on every plan. Sent by email, 24 hours before by default.", them: "Automatic client reminders start on Connect ($139/mo for 1 person, $199/mo for 5)." },
+			{ label: "Appointment reminders", morium: "Included on every plan. Sent by email, 24 hours before by default.", them: "Automatic client reminders start on Connect, $139/mo month to month." },
 			{
 				label: "What the plans include",
 				morium: "Starter: online booking, invoices, card payments, appointment reminders, review requests and rebook reminders. Crew ($129/mo) adds unlimited people, job assignment, a calendar for each person, co-owners, custom roles and before and after photos. No quotes and no website builder.",
@@ -260,13 +260,12 @@ export const competitors: Competitor[] = [
 		disclosure: disclosure("Mobile Tech RX"),
 		sourcePages: "plans and home pages",
 		glance: [
-			{ label: "What Morium includes", morium: "A booking link and embed on every plan, review requests and rebook reminders, and on Crew job assignment and before and after photos", them: "See its plans page" },
 			{ label: "Price (month to month)", morium: "Starter $59/mo (you + 1 more person). Crew $129/mo (unlimited people).", them: "Getting Started $39/mo per admin, plus $15/mo per extra user. Standard $99 and Pro $199 per admin, plus $29 per extra user. Checked December 9, 2026." },
 			{ label: "Made for", morium: "Solo and small mobile detailers. Today Morium supports detailing businesses.", them: "Auto reconditioning: PDR, detailing, glass, wheels, tint, PPF and more" },
 			{ label: "Customer booking page", morium: "On every plan", them: "Not listed on its plans page. Client portal for estimates and payments from $99/mo." },
 			{
 				label: "Messages to customers",
-				morium: MORIUM_MESSAGES,
+				morium: "Appointment reminders go out by email on their own, on every plan. Review requests and rebook reminders go out by email once you approve each one, or automatically.",
 				them: "Text alerts on every plan: 50 a month on Getting Started, 100 on Standard, unlimited on Pro. Review requests are not listed on its plans page.",
 			},
 			{ label: "Estimating and shop tools", morium: "Simple invoices", them: "Estimating, QuickBooks (Standard), tech pay tracking (Standard), ADAS module (Pro)" },
@@ -303,5 +302,5 @@ export const bookingCostRows = [
 	{ name: "Jobber", price: "$49/mo", plan: "Core, month to month ($29/mo billed annually)", us: false },
 	{ name: "Urable", price: "$110/mo", plan: "Pro (Express at $70/mo has none)", us: false },
 	{ name: "QuoteIQ", price: "$299.99/mo", plan: "Elite (online self-booking)", us: false },
-	{ name: "Mobile Tech RX", price: "Not listed", plan: "Its plans page lists a client portal (from $99/mo per admin) but no customer booking page", us: false },
+	{ name: "Mobile Tech RX", price: "Not listed", plan: "Its plans page lists a client portal (from $99/mo per admin). No customer booking page listed on its plans page.", us: false },
 ];

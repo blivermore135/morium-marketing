@@ -226,13 +226,13 @@ export const features: Feature[] = [
 	{
 		slug: "invoicing-and-payments",
 		name: "Invoices and card payments",
-		summary: "Send a pay link by email, or copy it and text it yourself. Customers pay by card, Apple Pay or Google Pay.",
+		summary: "Send a pay link by email, or copy it and text it yourself. Customers pay by card.",
 		title: "Invoicing and Card Payments for Detailers | Morium",
 		description:
-			"Draft invoices when a job is done, send a pay link, and get paid by card, Apple Pay or Google Pay straight to your own Stripe account. From $59/mo.",
+			"Draft invoices when a job is done, send a pay link, and get paid by card straight to your own Stripe account. From $59/mo.",
 		h1: "Send an invoice and get paid before you leave the driveway",
 		lead:
-			"When you finish a job, Morium drafts the invoice for you. Send the customer a pay link by email, or copy it and text it yourself. They pay by card, Apple Pay, or Google Pay, and the money goes straight to your own Stripe account.",
+			"When you finish a job, Morium drafts the invoice for you. Send the customer a pay link by email, or copy it and text it yourself. They pay by card, and the money goes straight to your own Stripe account.",
 		images: [
 			{ src: "/images/showcase-invoices-dark.jpg", light: "/images/showcase-invoices-light.jpg", alt: "Morium Invoices tab with a draft, a sent invoice and a paid invoice" },
 		],
@@ -242,7 +242,7 @@ export const features: Feature[] = [
 				items: [
 					"Mark the job complete and the invoice is drafted with the service, price, and add-ons.",
 					"Check the lines, add tax if you charge it, and send the pay link by email. Or copy the link and text it.",
-					"The customer pays by card, Apple Pay, or Google Pay on a secure Stripe page, and you get an alert when they do.",
+					"The customer pays by card on a secure Stripe page, and you get an alert when they do.",
 					"Paid in cash, Zelle, or by check? Tap Mark Paid. Part payments and deposits work too.",
 				],
 			},
@@ -268,10 +268,6 @@ export const features: Feature[] = [
 			{
 				q: "What does Morium charge for card payments?",
 				a: "Stripe's standard card processing fees apply, and they are charged to your own Stripe account. Morium adds no extra fee. Check Stripe's pricing page for the current rate.",
-			},
-			{
-				q: "Can customers pay with Apple Pay?",
-				a: "Yes. The pay page offers card, Apple Pay, and Google Pay.",
 			},
 			{
 				q: "Do I have to use Stripe?",
