@@ -111,6 +111,7 @@ export const pricingTiers: PricingTier[] = [
 			"Assign jobs to your people. They can get a phone alert when you do.",
 			"Each employee sees only their own jobs",
 			"See one person's jobs at a time on the calendar",
+			"See your team's week, color-coded by person.",
 			"Co-owners who can do everything you can, billing too",
 			"Custom roles: you pick what each person can see and do",
 			"See each person's jobs and revenue, this month and all time",
