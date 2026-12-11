@@ -91,7 +91,7 @@ export const competitors: Competitor[] = [
 			{ label: "Starting price (month to month)", morium: "$59/mo (Starter)", them: "$70/mo (Express)" },
 			{ label: "Cheapest plan with online booking", morium: "$59/mo, included in every plan", them: "$110/mo (Pro). Not on Express." },
 			{ label: "Yearly cost with online booking", morium: "$708 ($59 a month)", them: "$1,320 ($110 a month)" },
-			{ label: "Users", morium: "Starter: you + 1 more person. Crew: unlimited people.", them: "Unlimited on every plan" },
+			{ label: "Users", morium: "Starter: you + 2 more people. Crew: unlimited people.", them: "Unlimited on every plan" },
 			{
 				label: "Messages to customers",
 				morium: MORIUM_MESSAGES,
@@ -150,7 +150,7 @@ export const competitors: Competitor[] = [
 				morium: "On every plan. Sent automatically, or after you approve them.",
 				them: "Automatic sending starts on Elite ($299.99/mo), according to its help center. Its pricing page lists review requests on every plan.",
 			},
-			{ label: "Users", morium: "Starter: you + 1 more person. Crew: unlimited people.", them: "1 user on Essentials, up to 10 on Elite, 20 on Max. Extra users $25/mo each." },
+			{ label: "Users", morium: "Starter: you + 2 more people. Crew: unlimited people.", them: "1 user on Essentials, up to 10 on Elite, 20 on Max. Extra users $25/mo each." },
 			{
 				label: "Messages to customers",
 				morium: MORIUM_MESSAGES,
@@ -189,7 +189,7 @@ export const competitors: Competitor[] = [
 		whoTheyAre: "Well-known software for home and field service businesses of many kinds.",
 		title: "Morium vs Jobber for Mobile Detailers | Morium",
 		description:
-			"Morium vs Jobber for mobile detailers: $59 a month for you + 1 more person, or $129 for unlimited people, versus Jobber from $49 for one person. Jobber prices checked December 9, 2026.",
+			"Morium vs Jobber for mobile detailers: $59 a month for you + 2 more people, or $129 for unlimited people, versus Jobber from $49 for one person. Jobber prices checked December 9, 2026.",
 		h1: "Morium vs Jobber: which is right for a mobile detailer?",
 		lead:
 			"Jobber is made for many kinds of home service businesses. Today Morium supports detailing businesses and is built around how detailers work. Started by a mobile detailer.",
@@ -201,7 +201,7 @@ export const competitors: Competitor[] = [
 		callout: {
 			heading: "A flat price for a bigger team.",
 			lines: [
-				"Morium Starter: you + 1 more person, $59 a month. Crew: unlimited people, $129 a month.",
+				"Morium Starter: you + 2 more people, $59 a month. Crew: unlimited people, $129 a month.",
 				"Jobber Core: 1 user, $49 a month. More users cost extra.",
 			],
 			note: "They are not the same product. See what each one includes below.",
@@ -211,7 +211,7 @@ export const competitors: Competitor[] = [
 		glance: [
 			{ label: "Starting price (month to month)", morium: "$59/mo (Starter)", them: "$49/mo (Core)" },
 			{ label: "If you pay yearly", morium: "Month to month only", them: "Core is $29/mo billed annually, or $39/mo with a 1-year commitment" },
-			{ label: "People included", morium: "Starter: you + 1 more person. Crew: unlimited people.", them: "Core: 1 user. More users cost extra (checked December 9, 2026)." },
+			{ label: "People included", morium: "Starter: you + 2 more people. Crew: unlimited people.", them: "Core: 1 user. More users cost extra (checked December 9, 2026)." },
 			{ label: "Appointment reminders", morium: "Included on every plan. Sent by email, 24 hours before by default.", them: "Automatic client reminders start on Connect, $139/mo month to month." },
 			{
 				label: "What the plans include",
@@ -237,7 +237,7 @@ export const competitors: Competitor[] = [
 			{ label: "Marketing Suite add-on", value: "$99 per month" },
 		],
 		strongerMorium: [
-			"A flat price for a bigger team, and the price does not move. Starter is $59 a month for you + 1 more person. Crew is $129 a month for unlimited people, however many you add.",
+			"A flat price for a bigger team, and the price does not move. Starter is $59 a month for you + 2 more people. Crew is $129 a month for unlimited people, however many you add.",
 			"Appointment reminders are included on every plan. Morium emails them on its own, 24 hours before by default. On Jobber, automatic client reminders start on Connect.",
 			"Built around detailing. Set prices by vehicle size once, and customers see the right price when they book. Rebook reminders can name the customer's vehicle. Review requests and rebook reminders come with every plan: approve each one, or let them send on their own.",
 			"Card payments go straight to your own Stripe account. Stripe's standard fee applies, and Morium adds no extra fee.",
@@ -260,7 +260,7 @@ export const competitors: Competitor[] = [
 		disclosure: disclosure("Mobile Tech RX"),
 		sourcePages: "plans and home pages",
 		glance: [
-			{ label: "Price (month to month)", morium: "Starter $59/mo (you + 1 more person). Crew $129/mo (unlimited people).", them: "Getting Started $39/mo per admin, plus $15/mo per extra user. Standard $99 and Pro $199 per admin, plus $29 per extra user. Checked December 9, 2026." },
+			{ label: "Price (month to month)", morium: "Starter $59/mo (you + 2 more people). Crew $129/mo (unlimited people).", them: "Getting Started $39/mo per admin, plus $15/mo per extra user. Standard $99 and Pro $199 per admin, plus $29 per extra user. Checked December 9, 2026." },
 			{ label: "Made for", morium: "Solo and small mobile detailers. Today Morium supports detailing businesses.", them: "Auto reconditioning: PDR, detailing, glass, wheels, tint, PPF and more" },
 			{ label: "Customer booking page", morium: "On every plan", them: "Not listed on its plans page. Client portal for estimates and payments from $99/mo." },
 			{

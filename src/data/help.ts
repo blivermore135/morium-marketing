@@ -20,6 +20,10 @@ export interface HelpSection {
 	bullets?: string[];
 	/** A highlighted note. */
 	note?: { title: string; text: string };
+	/** A small table (first column is the row name). Cells accept the same **bold** and links as the rest. */
+	table?: { head: string[]; rows: string[][] };
+	/** Real screenshots from the app, under public/images/help/. */
+	images?: { src: string; alt: string; caption: string }[];
 }
 
 export interface HelpArticle {

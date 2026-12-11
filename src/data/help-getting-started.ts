@@ -4,6 +4,10 @@
 //  - Plain words, no long dashes (a build check fails if one slips in).
 // Text accepts **bold** and [label](/path or https://link) (see src/lib/richText.ts).
 import type { HelpArticle } from "./help";
+import { pricingTiers } from "./pricing";
+
+// Prices for the roles page come from the one price list, never typed here.
+const planPrice = (id: string) => `$${pricingTiers.find((t) => t.id === id)?.monthlyPrice ?? ""}/mo`;
 
 export const usingMoriumArticles: HelpArticle[] = [
 	{
@@ -294,12 +298,12 @@ export const usingMoriumArticles: HelpArticle[] = [
 		summary: "Invite a manager or an employee and choose what they see.",
 		keywords: ["team", "employee", "manager", "invite", "role", "roles", "staff", "crew", "co-owner", "permissions"],
 		lead:
-			"Settings, Account, Team: enter name, email and role, tap Send Invite. A Manager runs the business without billing. An Employee sees only their jobs. Co-owner and custom roles are Crew plan only.",
+			"Settings, Account, Team: enter name, email and role, tap Send Invite. A Manager runs the day without Settings or billing. An Employee sees only their jobs. Co-owner and custom roles are Crew plan only.",
 		sections: [
 			{
 				heading: "Invite someone",
 				paragraphs: [
-					"Open **Settings**, then the **Account** section, and find **Team**. Your plan sets how many people you can have (Starter: you + 1 more person; Crew: as many as you want).",
+					"Open **Settings**, then the **Account** section, and find **Team**. Your plan sets how many people you can have (Starter: you + 2 more people; Crew: as many as you want).",
 				],
 				steps: [
 					"Under the invite form enter their **Name**, **Email** and **Role**.",
@@ -309,8 +313,8 @@ export const usingMoriumArticles: HelpArticle[] = [
 			{
 				heading: "The roles",
 				bullets: [
-					"**Manager** runs the business day to day: bookings, calendar, customers, invoices, follow-ups, reports, settings and services. A Manager cannot change the plan or billing, connect Stripe, export data or delete the business. (Starter includes one Manager.)",
-					"**Employee** sees only their own jobs on a simple Jobs page, and can mark them done. On Starter an Employee sees every upcoming job; on Crew only the jobs assigned to them. Before and after job photos are Crew only.",
+					"**Manager** runs the day, not the business: bookings, calendar, customers, invoices and follow-ups. A Manager never sees Settings, and cannot change the plan or billing, connect Stripe, export data or delete the business. You can let Managers see revenue, and invite and remove Employees, under **What Managers can do** in Account. (Starter includes up to 2 Managers.)",
+					"**Employee** sees only the jobs assigned to them on a simple Jobs page, and can mark them done. Before and after job photos are Crew only.",
 					"**Owner** (a co-owner, Crew only) is fully equal to you, including billing.",
 					"**Custom roles** (Crew only) let you choose exactly what a person sees, under Settings, Account, Roles.",
 				],
@@ -322,7 +326,83 @@ export const usingMoriumArticles: HelpArticle[] = [
 				],
 			},
 		],
-		related: ["where-things-are-in-settings", "getting-help"],
+		related: ["roles-on-starter-and-crew", "where-things-are-in-settings", "getting-help"],
+	},
+
+	{
+		slug: "roles-on-starter-and-crew",
+		title: "Roles on Starter and Crew",
+		seoTitle: "Roles on Starter and Crew: Who Sees What | Morium Help",
+		description:
+			"What a Manager and an Employee can do on Starter, the switches you can turn on, and how Crew lets you build your own roles. With examples.",
+		summary: "Who sees what on each plan, and which plan fits your team.",
+		keywords: ["roles", "manager", "employee", "permissions", "who sees what", "starter", "crew", "custom roles", "revenue", "team", "switches"],
+		lead:
+			"Starter comes with two ready-made roles, Manager and Employee, plus a couple of switches. That covers most small teams. Crew lets you build your own roles for the times one person needs something different.",
+		sections: [
+			{
+				heading: "Starter: Manager and Employee",
+				paragraphs: ["Starter holds you plus 2 more people. Each one is a Manager or an Employee, and you can have up to 2 Managers."],
+				bullets: [
+					"**Manager** runs the day, not the business. They see and change bookings, the calendar, customers, invoices and follow-ups, and they can give jobs to people. They see the team. They never see Settings, billing or the plan.",
+					"**Employee** sees only the jobs given to them, on a simple Jobs page, with what they need to do the work. They can confirm a job sent to them and mark it done. An Employee sees no money and no customer list.",
+				],
+			},
+			{
+				heading: "The switches",
+				paragraphs: [
+					"Open **Settings**, then **Account**, and find **What Managers can do**. Each switch is for every Manager, and they all start off.",
+				],
+				bullets: [
+					"**Can see revenue**: totals, charts, each person's revenue and each customer's lifetime spend. Off, a Manager still sees each job's price and each invoice.",
+					"**Can invite and remove Employees**: a Manager can add and remove Employees, never Managers or owners.",
+				],
+				images: [
+					{ src: "/images/help/roles-switches-light.png", alt: "The What Managers can do card in Settings with two switches, Can see revenue and Can invite and remove Employees, both off.", caption: "Settings, Account: the two switches for Managers." },
+					{ src: "/images/help/roles-manager-home-light.png", alt: "A Manager's Home screen with job counts and no revenue cards.", caption: "A Manager's Home with Can see revenue off." },
+				],
+			},
+			{
+				heading: "Crew: build your own roles",
+				paragraphs: [
+					"On Crew you can make roles of your own under **Settings**, then **Account**, then **Roles**. For each part of the business (Jobs, Customers, Money, Marketing, Settings, Team and Revenue) you pick what the role can do: none, look only, or look and change.",
+					"Start from a ready-made one if you like: **Lead Tech**, **Office / Scheduler** or **Bookkeeper**. Crew also has co-owners, more than 2 Managers and as many people as you want.",
+				],
+				images: [{ src: "/images/help/roles-crew-editor-light.png", alt: "The Roles card on Crew with a role being edited, a choice for each part of the business.", caption: "Crew: a custom role, one choice for each part." }],
+			},
+			{
+				heading: "Side by side",
+				table: {
+					head: ["", `Starter (${planPrice("solo")})`, `Crew (${planPrice("team")})`],
+					rows: [
+						["People", "You + 2 more", "As many as you want"],
+						["Manager and Employee", "Yes", "Yes"],
+						["Managers", "Up to 2", "As many as you want"],
+						["Switches for Managers", "Yes", "Yes"],
+						["Give jobs to people", "Yes", "Yes"],
+						["Employees see only their own jobs", "Yes", "Yes"],
+						["Custom roles", "No", "Yes"],
+						["Co-owners", "No", "Yes"],
+						["Before and after job photos", "No", "Yes"],
+					],
+				},
+			},
+			{
+				heading: "Which do I need?",
+				bullets: [
+					"**You and a helper who does the jobs.** Starter. Make your helper an Employee. They see only their jobs and no money.",
+					"**You, someone who answers the phone and books jobs, and a tech.** Starter. Make the office person a Manager and the tech an Employee. Turn on Can see revenue only if you want them to see the numbers.",
+					"**A bookkeeper who needs invoices and reports but should not change jobs, or a team bigger than 3.** Crew. Start from the Bookkeeper role, or add as many people as you need.",
+				],
+			},
+			{
+				heading: "Only you can do these",
+				paragraphs: [
+					"Billing, the plan, connecting Stripe, exporting your data, deleting the business, adding Managers or owners, and the switches above stay with owners on every plan.",
+				],
+			},
+		],
+		related: ["add-people-to-your-team", "assign-a-job-to-a-teammate", "let-employees-send-their-own-invoices"],
 	},
 
 	{
@@ -582,16 +662,16 @@ export const usingMoriumArticles: HelpArticle[] = [
 		title: "Assign a job to a teammate",
 		seoTitle: "Assign a Job to a Teammate in Morium | Morium Help",
 		description:
-			"Pick who does a job from the booking details or from the Customers tab. Giving a job to a person is part of the Crew plan.",
+			"Pick who does a job from the booking details or from the Customers tab. It works on every plan once you have a teammate.",
 		summary: "Give a job to someone on your team, or take it back.",
 		keywords: ["assign", "assigned to", "teammate", "employee", "job", "crew", "who does the job", "unassigned"],
 		lead:
-			"You can give any job to someone on your team. They will see it on their Jobs page. Giving a job to a person is part of the Crew plan.",
+			"You can give any job to someone on your team. They will see it on their Jobs page. It works on every plan.",
 		sections: [
 			{
 				heading: "Who can do it",
 				paragraphs: [
-					"The owner, and anyone whose role is allowed to change jobs, like a Manager. You need the Crew plan and at least one teammate. The **Assigned to** line and the **Assign to** button only show up once you have both. If you have no teammate yet, add one under **Settings**, then **Account**, then **Team**.",
+					"The owner, and anyone whose role is allowed to change jobs, like a Manager. You need at least one teammate. The **Assigned to** line and the **Assign to** button only show up once you have one. If you have no teammate yet, add one under **Settings**, then **Account**, then **Team**.",
 				],
 			},
 			{
@@ -617,7 +697,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 					"Someone who has not signed in yet shows **Hasn't joined yet** and cannot be picked.",
 					"Pick **No one** to take a job back. That works on every plan.",
 					"A job nobody has shows **Unassigned**. You can also filter the calendar to unassigned jobs.",
-					"On Crew, an Employee sees only the jobs given to them.",
+					"An Employee sees only the jobs given to them.",
 					"Every change is written to the activity log.",
 				],
 			},
@@ -696,7 +776,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 					"Their vehicle.",
 					"How much they have spent in total.",
 					"A button to **Archive** them.",
-					"An **Assign to** button on Upcoming customers. It shows only on the Crew plan, and only once you have at least one teammate. Until then you see a note on how to add one. See Assign a job to a teammate.",
+					"An **Assign to** button on Upcoming customers. It shows once you have at least one teammate. Until then you see a note on how to add one. See Assign a job to a teammate.",
 				],
 			},
 			{

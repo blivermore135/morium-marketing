@@ -65,15 +65,18 @@ export const pricingTiers: PricingTier[] = [
 		// "solo" / "team" to match bobsdetailing's internal plan codes.
 		name: "Starter",
 		monthlyPrice: 59,
-		// 2026-12-09, per the user: Starter holds the owner plus ONE more person (was owner + 5); Crew is unlimited people.
-		tagline: "For a solo detailer, or one with a helper.",
+		// 2026-12-11, per the user: Starter holds the owner plus TWO more people (3 total), each a Manager or an Employee, with job
+		// assignment and "each employee sees only their own jobs" (both moved from Crew). Crew is unlimited people.
+		tagline: "For a solo detailer, or one with a small crew.",
 		// 2026-09-27: rewritten to exactly what's built and working today
 		// (verified against the app). Rule: a feature is listed only once it
 		// ships — no "coming soon" items on a plan people pay for (AI calling
 		// lives on the product tour instead). Memberships are built but stay
 		// off until they've been tested end to end.
 		features: [
-			"You + 1 more person (2 people total). That person can be a Manager or an Employee",
+			"You + 2 more people (3 total). Each one can be a Manager or an Employee",
+			"Assign jobs to your people. They can get a phone alert when you do",
+			"Each employee sees only their own jobs",
 			"Google review requests, written for you (sent automatically or after you approve)",
 			"Rebook reminders, written for you (sent automatically or after you approve)",
 			"Online booking page for your customers",
@@ -108,8 +111,6 @@ export const pricingTiers: PricingTier[] = [
 		features: [
 			"Everything in Starter",
 			"Unlimited people",
-			"Assign jobs to your people. They can get a phone alert when you do",
-			"Each employee sees only their own jobs",
 			"See one person's jobs at a time on the calendar",
 			"See your team's week, color-coded by person",
 			"Co-owners who can do everything you can, billing too",

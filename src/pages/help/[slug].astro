@@ -74,6 +74,36 @@ const related = article.related.map((s) => getHelpArticle(s)).filter(Boolean);
 					{section.paragraphs?.map((p) => (
 						<p class="mt-4 text-base leading-relaxed text-ink/75" set:html={richText(p)} />
 					))}
+					{section.table && (
+						<div class="mt-5 overflow-x-auto rounded-2xl border border-line">
+							<table class="w-full text-left text-sm">
+								<thead class="bg-mist">
+									<tr>
+										{section.table.head.map((h) => (
+											<th scope="col" class="px-4 py-3 font-body font-bold text-ink">{h}</th>
+										))}
+									</tr>
+								</thead>
+								<tbody>
+									{section.table.rows.map((row) => (
+										<tr class="border-t border-line">
+											{row.map((cell, i) => (i === 0 ? <th scope="row" class="px-4 py-3 font-semibold text-ink" set:html={richText(cell)} /> : <td class="px-4 py-3 text-ink/75" set:html={richText(cell)} />))}
+										</tr>
+									))}
+								</tbody>
+							</table>
+						</div>
+					)}
+					{section.images && (
+						<div class={`mt-5 grid gap-5 ${section.images.length > 1 ? "sm:grid-cols-2" : ""}`}>
+							{section.images.map((img) => (
+								<figure>
+									<img src={img.src} alt={img.alt} loading="lazy" class="w-full rounded-2xl border border-line" />
+									<figcaption class="mt-2 text-sm text-ink/60">{img.caption}</figcaption>
+								</figure>
+							))}
+						</div>
+					)}
 				</section>
 			))}
 		</div>
