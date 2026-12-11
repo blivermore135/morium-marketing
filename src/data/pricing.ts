@@ -73,7 +73,7 @@ export const pricingTiers: PricingTier[] = [
 		// lives on the product tour instead). Memberships are built but stay
 		// off until they've been tested end to end.
 		features: [
-			"You + 1 more person (2 people total). That person can be a Manager or an Employee.",
+			"You + 1 more person (2 people total). That person can be a Manager or an Employee",
 			"Google review requests, written for you (sent automatically or after you approve)",
 			"Rebook reminders, written for you (sent automatically or after you approve)",
 			"Online booking page for your customers",
@@ -108,10 +108,10 @@ export const pricingTiers: PricingTier[] = [
 		features: [
 			"Everything in Starter",
 			"Unlimited people",
-			"Assign jobs to your people. They can get a phone alert when you do.",
+			"Assign jobs to your people. They can get a phone alert when you do",
 			"Each employee sees only their own jobs",
 			"See one person's jobs at a time on the calendar",
-			"See your team's week, color-coded by person.",
+			"See your team's week, color-coded by person",
 			"Co-owners who can do everything you can, billing too",
 			"Custom roles: you pick what each person can see and do",
 			"See each person's jobs and revenue, this month and all time",
