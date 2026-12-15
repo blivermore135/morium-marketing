@@ -22,9 +22,13 @@ const columns = [
 	},
 	{
 		heading: "Industries",
-		links: industries
-			.filter((i) => !i.isCatchAll)
-			.map((i) => ({ label: i.live ? i.name : `${i.name} (coming soon)`, href: i.live ? SIGNUP_URL : waitlistMailto(i.name) })),
+		links: [
+			...industries
+				.filter((i) => !i.isCatchAll)
+				.map((i) => ({ label: i.live ? i.name : `${i.name} (coming soon)`, href: i.live ? SIGNUP_URL : waitlistMailto(i.name) })),
+			// MORIUM-TODO #28: a way to tell us about a trade that is not listed. It only opens an email; it promises nothing.
+			{ label: "Not on here? Tell us yours", href: contactMailto("My industry") },
+		],
 	},
 	{
 		heading: "Company",
