@@ -49,6 +49,23 @@ import { CONTACT_EMAIL } from "../data/site";
 					and when. Your owners can see it.
 				</p>
 				<p class="mt-3">
+					<strong class="text-ink">Report a problem:</strong> when you send us a report from the bottom of the
+					app, we keep what you typed, the time, the page you were on, the kind of device and browser (such as
+					"iPhone, Safari"), and which business and login it came from. We use it to fix the problem and to
+					answer you. Please leave out passwords, card numbers and your customers' details. We do not delete
+					reports automatically. You can ask us to delete yours.
+				</p>
+				<p class="mt-3">
+					<strong class="text-ink">Errors in the app:</strong> when a page or a button, in the app or on a booking
+					page, fails because of an error on our side, we keep a short note about that kind of error: where it
+					happened, the error message, how many times, and the first and last time. We do not save who it
+					happened to, which business it was, or the form that was sent. Before the message is saved, our system looks
+					for email addresses, phone numbers, web addresses, ID codes, long numbers, and quoted words that a
+					person could have typed, and takes them out. If an error has not happened again for 30 days, its note is
+					deleted the next time we are alerted to an error. We keep at most 500 of these notes. Our server logs
+					can hold the full message.
+				</p>
+				<p class="mt-3">
 					<strong class="text-ink">Free trial limit:</strong> To give each card one free trial, we keep a
 					short code that Stripe makes for your card. Stripe calls it a fingerprint. It is not your card
 					number, and it cannot be used to charge your card. We keep it with a link to your business. If a
@@ -184,6 +201,12 @@ import { CONTACT_EMAIL } from "../data/site";
 					our database and server logs. It shows how many emails did not send, and which businesses had the most.
 				</p>
 				<p class="mt-3">
+					The same page lists the reports people send with "Report a problem". For each one it shows what was
+					typed, the business name, the email address the person logs in with, the page, the device and the time.
+					It also lists the notes about errors in the app described above. The person who runs Morium gets an
+					email about each report, so they can answer it, and emails about new errors.
+				</p>
+				<p class="mt-3">
 					From the admin page, the person who runs Morium can delete a business for good, which we do when the
 					owner asks us to, or when our Terms allow it. This cancels the plan and removes everything in the
 					business. They can also make or delete promo codes and give or remove a discount. They cannot change a
@@ -212,10 +235,12 @@ import { CONTACT_EMAIL } from "../data/site";
 					<a href={`mailto:${CONTACT_EMAIL}`} class="font-semibold text-accent-700 hover:text-accent-800">{CONTACT_EMAIL}</a>{" "}
 					at any time and we'll delete your business's data, including your customers' records, from our
 					systems. Copies in
-					our backups can take a little longer to disappear. Two things stay after a business is deleted. One is
-					the card code described above, so the same card cannot start another free trial. The other is a short
+					our backups can take a little longer to disappear. Three things stay after a business is deleted. One is
+					the card code described above, so the same card cannot start another free trial. Another is a short
 					security record of the deletion: the business's name, its web address, how many bookings, customers and
-					invoices it had, and when it was deleted. It holds none of your customers' details. Stripe and
+					invoices it had, and when it was deleted. It holds none of your customers' details. The
+					third is any report sent with "Report a problem". It stays without the link to your business or your
+					login, but with the words you typed, and we can still have the email we got about it. Stripe and
 					Resend keep their own records under their own rules. For example, Stripe keeps payment records it is
 					required to keep.
 				</p>
