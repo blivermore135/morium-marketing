@@ -60,9 +60,9 @@ import { CONTACT_EMAIL } from "../data/site";
 					page, fails because of an error on our side, we keep a short note about that kind of error: where it
 					happened, the error message, how many times, and the first and last time. We do not save who it
 					happened to, which business it was, or the form that was sent. Before the message is saved, our system looks
-					for email addresses, phone numbers, web addresses, ID codes, long numbers, and quoted words that a
-					person could have typed, and takes them out. If an error has not happened again for 30 days, its note is
-					deleted the next time we are alerted to an error. We keep at most 500 of these notes. Our server logs
+					for email addresses, phone numbers, web addresses (only the name of the site stays), ID codes, long numbers, and quoted words that a
+					person could have typed, and takes them out. Each time a new error is saved, notes for errors
+					that have not happened in 30 days are deleted, and we keep at most 500. Our server logs
 					can hold the full message.
 				</p>
 				<p class="mt-3">
