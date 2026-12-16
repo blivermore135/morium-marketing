@@ -35,8 +35,8 @@ export const usingMoriumArticles: HelpArticle[] = [
 			{
 				heading: "Next",
 				bullets: [
-					"[Share your booking link](/help/share-your-booking-link)",
-					"[Put Morium on your phone's home screen](/help/put-morium-on-your-home-screen)",
+					"[Share your booking link](/help/share-your-booking-link/)",
+					"[Put Morium on your phone's home screen](/help/put-morium-on-your-home-screen/)",
 				],
 			},
 		],
@@ -122,7 +122,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 			},
 			{
 				heading: "Already have a website?",
-				paragraphs: ["See [Add Morium booking to your website](/help/add-booking-to-your-website)."],
+				paragraphs: ["See [Add Morium booking to your website](/help/add-booking-to-your-website/)."],
 			},
 		],
 		related: ["your-first-10-minutes", "add-a-booking-yourself", "add-booking-to-your-website"],
@@ -835,11 +835,11 @@ export const usingMoriumArticles: HelpArticle[] = [
 			},
 			{
 				heading: "Export",
-				paragraphs: ["The owner sees an **Export Excel** button above the lists. It downloads all of your customers as an Excel file. A small **CSV for other apps** link next to it gives the same information in a plainer file. See [Export your bookings and customers to Excel](/help/export-bookings-and-customers)."],
+				paragraphs: ["The owner sees an **Export Excel** button above the lists. It downloads all of your customers as an Excel file. A small **CSV for other apps** link next to it gives the same information in a plainer file. See [Export your bookings and customers to Excel](/help/export-bookings-and-customers/)."],
 			},
 			{
 				heading: "Bring in or clear your list",
-				paragraphs: ["To add many customers or jobs at once, see [Import your customers and jobs](/help/import-customers-and-jobs). Owners can also erase the whole list: see [Clear your customer list](/help/clear-your-customer-list)."],
+				paragraphs: ["To add many customers or jobs at once, see [Import your customers and jobs](/help/import-customers-and-jobs/). Owners can also erase the whole list: see [Clear your customer list](/help/clear-your-customer-list/)."],
 			},
 		],
 		related: ["add-a-booking-yourself", "assign-a-job-to-a-teammate", "export-bookings-and-customers", "how-customers-found-you", "delete-a-customer-permanently"],
@@ -916,7 +916,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 				heading: "Good to know",
 				bullets: [
 						"The range is based on the date each invoice was made, not the date it was paid.",
-						"You can also print the same summary. Tap **Print summary** next to **Download Excel**. See [Print or save an invoice, receipt or summary](/help/print-invoices-and-receipts).",
+						"You can also print the same summary. Tap **Print summary** next to **Download Excel**. See [Print or save an invoice, receipt or summary](/help/print-invoices-and-receipts/).",
 					],
 			},
 		],
@@ -965,7 +965,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 				bullets: [
 					"The file always has all of your bookings or customers, even when you have thousands. It does not matter what you typed in the search box.",
 					"Only owners, including co-owners, can export. Managers and employees do not see the buttons.",
-					"Invoices have their own export with a date range. See [Export your invoices](/help/export-your-invoices).",
+					"Invoices have their own export with a date range. See [Export your invoices](/help/export-your-invoices/).",
 				],
 			},
 		],
@@ -1084,7 +1084,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 					"Turning off **Booking cancelled** means customers are not told when you cancel.",
 					"The appointment reminder, review request and rebook reminder switches are the same ones you see on the **Follow-ups** tab. The timing and other choices stay there.",
 					"You need access to Settings to change the first group of switches, and access to Follow-ups for the follow-up ones.",
-					"To pick how you hear about new bookings and paid invoices yourself, see [Booking and payment alerts](/help/booking-and-payment-alerts).",
+					"To pick how you hear about new bookings and paid invoices yourself, see [Booking and payment alerts](/help/booking-and-payment-alerts/).",
 				],
 			},
 		],
@@ -1094,7 +1094,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 	{
 		slug: "sign-emails-as",
 		title: "Change the name your emails are signed with",
-		seoTitle: "Sign Emails As: Change the Name on Customer Emails | Morium Help",
+		seoTitle: "Change the Name on Customer Emails | Morium Help",
 		description:
 			"Choose the name that goes after Thanks at the end of emails to your customers. Leave it blank to use your business name.",
 		summary: "Pick the name at the end of your customer emails.",
@@ -1198,7 +1198,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 					"This covers the Morium website, including when it's saved to a phone's home screen.",
 					"If a code runs out or you need another, ask for a new one on the same page. After a few codes in a short time, you are asked to wait a few minutes.",
 					"**End all my sessions**, on the same card, signs you out everywhere, this device too, and forgets your remembered devices.",
-					"If you would rather use a code from an app, see [The authenticator app](/help/authenticator-app).",
+					"If you would rather use a code from an app, see [The authenticator app](/help/authenticator-app/).",
 				],
 			},
 			{
@@ -1287,7 +1287,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 				heading: "If it does not work",
 				bullets: [
 					"**That person is already on your team.** They were never removed, or they are in the list already.",
-					"**That email is already on another Morium business.** One email can be on one business at a time. They need to be removed from that one first, or leave it themselves (see [Leave a business](/help/leave-a-business)).",
+					"**That email is already on another Morium business.** One email can be on one business at a time. They need to be removed from that one first, or leave it themselves (see [Leave a business](/help/leave-a-business/)).",
 					"They count toward your team size, like anyone else. Your plan sets how many people you can have.",
 				],
 			},

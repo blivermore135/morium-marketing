@@ -4,11 +4,11 @@ import { published } from "../data/publish";
 
 // Links work from every page (not just the home page). The compare and about pages are left out until published.
 const navLinks = [
-	{ label: "Features", href: "/features" },
-	{ label: "Pricing", href: "/pricing" },
-	...(published.compare ? [{ label: "Compare", href: "/compare" }] : []),
-	{ label: "About", href: published.about ? "/about" : "/#about" },
-	{ label: "Help", href: "/help" },
+	{ label: "Features", href: "/features/" },
+	{ label: "Pricing", href: "/pricing/" },
+	...(published.compare ? [{ label: "Compare", href: "/compare/" }] : []),
+	{ label: "About", href: published.about ? "/about/" : "/#about" },
+	{ label: "Help", href: "/help/" },
 ];
 ---
 

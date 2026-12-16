@@ -99,6 +99,28 @@ for (const f of walk("dist").filter((f) => f.endsWith(".html"))) {
   }
   for (const m of html.matchAll(/href="\/(?:#[^"]*)?#([^"]+)"/g)) void m;
 }
+// Speed, addresses and search (added 2026-12-16, item 47)
+for (const f of walk("dist").filter((f) => f.endsWith(".html"))) {
+  const html = read(f);
+  // One form of every address: it ends in a slash, like the canonical link, so no link of ours goes through a redirect.
+  for (const m of html.matchAll(/"(?:https:\/\/www\.morium\.one)?(\/[a-z0-9/-]*)(?:[#?][^"]*)?"/g)) {
+    if (!m[1].startsWith("//") && !m[1].endsWith("/") && fs.existsSync(path.join("dist", m[1], "index.html"))) fail(`${f}: ${m[1]} should end in a slash`);
+  }
+  for (const [tag] of html.matchAll(/<img\s[^>]*>/g)) {
+    if (/\ssrc="\//.test(tag) && !(/\swidth="\d+"/.test(tag) && /\sheight="\d+"/.test(tag))) fail(`${f}: a picture has no width and height: ${tag.slice(0, 120)}`);
+    if (/\ssrc="\/images\/[^"]+\.(?:png|jpe?g)"/.test(tag)) fail(`${f}: a picture was not saved as WebP: ${tag.slice(0, 120)}`);
+  }
+  const title = (/<title>([^<]*)/.exec(html)?.[1] ?? "").replace(/&#?\w+;/g, "'");
+  const desc = (/<meta name="description" content="([^"]*)"/.exec(html)?.[1] ?? "").replace(/&#?\w+;/g, "'");
+  if (title.length > 60) fail(`${f}: the title is ${title.length} letters long (60 is the most Google shows)`);
+  if (desc.length > 160) fail(`${f}: the description is ${desc.length} letters long (160 is the most Google shows)`);
+}
+// The home page used to download 2.4 MB of hidden pictures. Only the two hero pictures (one per kind of screen) may load right away.
+{
+  const eager = [...(htmlOf("") || "").matchAll(/<img\s[^>]*src="\/_pics\/[^>]*>/g)].filter(([t]) => !/loading="lazy"/.test(t));
+  if (eager.length !== 2) fail(`home page: ${eager.length} pictures load right away (want 2, the phone and the computer hero picture)`);
+}
+
 // Home-page anchors used from other pages
 const home = htmlOf("") || "";
 for (const id of ["website", "pricing", "features", "about"]) if (!new RegExp(`id="${id}"`).test(home)) fail(`home page has no #${id} section`);
@@ -222,7 +244,7 @@ if (!/We can remove an upload that breaks the law or these terms/.test(termsText
     if (!/Check your plan/.test(t)) fail(`help/${s}: no "Check your plan" note`);
   }
   const index = htmlOf("help") || "";
-  for (const s of helpSlugs) if (!index.includes(`href="/help/${s}"`)) fail(`/help doesn't list /help/${s}`);
+  for (const s of helpSlugs) if (!index.includes(`href="/help/${s}/"`)) fail(`/help doesn't list /help/${s}`);
   if (!/id="help-search"/.test(index)) fail("/help has no search box");
 }
 

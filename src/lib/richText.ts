@@ -1,6 +1,6 @@
 // Turns the small bit of markup used in the Help Center text into safe HTML.
 //   **bold**   becomes <strong>
-//   [label](/help/x) or [label](https://...) becomes a link (outside links open in a new tab)
+//   [label](/help/x/) or [label](https://...) becomes a link (outside links open in a new tab)
 // Everything else is escaped first, so nothing typed in the data files can add a tag.
 const escapeHtml = (s: string) =>
 	s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

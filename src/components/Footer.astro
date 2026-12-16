@@ -8,17 +8,17 @@ const columns = [
 	{
 		heading: "Product",
 		links: [
-			{ label: "Pricing", href: "/pricing" },
-			{ label: "Mobile detailing software", href: "/mobile-detailing-software" },
-			{ label: "All features", href: "/features" },
-			{ label: "Free price calculator", href: "/tools/detailing-price-calculator" },
-			{ label: "Booking link and embed", href: "/features/online-booking" },
-			...(published.compare ? [{ label: "Compare", href: "/compare" }] : []),
+			{ label: "Pricing", href: "/pricing/" },
+			{ label: "Mobile detailing software", href: "/mobile-detailing-software/" },
+			{ label: "All features", href: "/features/" },
+			{ label: "Free price calculator", href: "/tools/detailing-price-calculator/" },
+			{ label: "Booking link and embed", href: "/features/online-booking/" },
+			...(published.compare ? [{ label: "Compare", href: "/compare/" }] : []),
 		],
 	},
 	{
 		heading: "Features",
-		links: features.map((f) => ({ label: f.name, href: `/features/${f.slug}` })),
+		links: features.map((f) => ({ label: f.name, href: `/features/${f.slug}/` })),
 	},
 	{
 		heading: "Industries",
@@ -33,11 +33,11 @@ const columns = [
 	{
 		heading: "Company",
 		links: [
-				{ label: "About", href: published.about ? "/about" : "/#about" },
-			{ label: "Help Center", href: "/help" },
+				{ label: "About", href: published.about ? "/about/" : "/#about" },
+			{ label: "Help Center", href: "/help/" },
 			{ label: "Contact", href: contactMailto("Question about Morium") },
-			{ label: "Privacy", href: "/privacy" },
-			{ label: "Terms", href: "/terms" },
+			{ label: "Privacy", href: "/privacy/" },
+			{ label: "Terms", href: "/terms/" },
 		],
 	},
 ];

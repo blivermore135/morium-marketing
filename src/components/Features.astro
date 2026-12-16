@@ -300,6 +300,8 @@ const navHotspots = [
 					<span class="h-2.5 w-2.5 rounded-full bg-ink/15"></span>
 					<span class="ml-2 text-xs font-medium text-ink/60" id="feature-showcase-label">{features[0].name}</span>
 				</div>
+				{/* Every picture here is lazy, and a hidden lazy picture is not downloaded: a visitor gets the one on screen, in the
+				    light or dark they are looking at, and each other one when its turn comes. */}
 				<div class="feature-showcase-frame relative w-full overflow-hidden rounded-xl">
 					{features.map((feature) =>
 						feature.states.map((state, si) =>
@@ -313,6 +315,7 @@ const navHotspots = [
 										data-frame={fi}
 										data-mode="dark"
 										data-variant="desk"
+										loading="lazy"
 										class:list={[
 											"absolute inset-0 h-full w-full object-cover object-top",
 											feature.id === features[0].id && si === 0 && fi === 0 ? "block" : "hidden",
@@ -327,6 +330,7 @@ const navHotspots = [
 											data-frame={fi}
 											data-mode="light"
 											data-variant="desk"
+											loading="lazy"
 											class="absolute inset-0 hidden h-full w-full object-cover object-top"
 										/>
 									)}
@@ -509,6 +513,14 @@ const navHotspots = [
 		scrollHint?.classList.toggle("flex", showScrollHint);
 	}
 
+	// Fetch the picture that comes next a moment early, so the slideshow never shows an empty frame.
+	function fetchAhead(id) {
+		const first = featureMap.get(id)?.states[0]?.id;
+		const ready = panels.filter((p) => p.dataset.panel === id && p.dataset.state === first && p.dataset.frame === "0" && p.dataset.variant === variantNow());
+		const pic = ready.find((p) => p.dataset.mode === currentMode) ?? ready[0];
+		if (pic) pic.loading = "eager";
+	}
+
 	function activate(id) {
 		tabs.forEach((tab) => {
 			const active = tab.dataset.tab === id;
@@ -569,13 +581,23 @@ const navHotspots = [
 		updatePanels(featureId);
 	}
 
-	let autoplay = setInterval(() => {
-		const currentIndex = tabs.findIndex((t) => t.classList.contains("is-active"));
-		const next = tabs[(currentIndex + 1) % tabs.length];
-		if (next?.dataset.tab) activate(next.dataset.tab);
-	}, 3500);
+	// The slideshow runs only while the pictures are on screen, so nothing is downloaded for a visitor who never scrolls here.
+	const tabAfter = () => tabs[(tabs.findIndex((t) => t.classList.contains("is-active")) + 1) % tabs.length]?.dataset.tab;
+	let autoplay;
+	const onScreen = new IntersectionObserver((entries) => {
+		clearInterval(autoplay);
+		if (!entries[entries.length - 1].isIntersecting) return;
+		fetchAhead(tabAfter());
+		autoplay = setInterval(() => {
+			const next = tabAfter();
+			if (next) activate(next);
+			fetchAhead(tabAfter());
+		}, 3500);
+	});
+	if (frame) onScreen.observe(frame);
 
 	function stopAutoplay() {
+		onScreen.disconnect();
 		clearInterval(autoplay);
 		hint?.style.setProperty("opacity", "0");
 	}
@@ -597,8 +619,9 @@ const navHotspots = [
 		if (activeTab?.dataset.tab) updatePanels(activeTab.dataset.tab);
 	};
 	phoneQuery.addEventListener("change", () => {
-		if (phoneQuery.matches) currentMode = darkQuery.matches ? "dark" : "light";
-		refreshActive();
+		// setMode also moves the Light/Dark buttons, so they still match the picture when the window is made wide again.
+		if (phoneQuery.matches) setMode(darkQuery.matches ? "dark" : "light");
+		else refreshActive();
 	});
 	darkQuery.addEventListener("change", () => {
 		if (phoneQuery.matches) setMode(darkQuery.matches ? "dark" : "light");

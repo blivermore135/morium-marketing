@@ -1,4 +1,5 @@
 ---
+// The first picture on a feature page, so it is not lazy.
 interface Props {
 	src: string;
 	alt: string;
@@ -12,5 +13,5 @@ const { src, alt } = Astro.props;
 		<span class="h-2.5 w-2.5 rounded-full bg-ink/15"></span>
 		<span class="h-2.5 w-2.5 rounded-full bg-ink/15"></span>
 	</div>
-	<img src={src} alt={alt} loading="lazy" class="block w-full rounded-xl border border-ink/10" />
+	<img src={src} alt={alt} fetchpriority="high" class="block w-full rounded-xl border border-ink/10" />
 </div>

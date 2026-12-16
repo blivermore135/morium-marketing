@@ -189,7 +189,7 @@ export const competitors: Competitor[] = [
 		whoTheyAre: "Well-known software for home and field service businesses of many kinds.",
 		title: "Morium vs Jobber for Mobile Detailers | Morium",
 		description:
-			"Morium vs Jobber for mobile detailers: $59 a month for you + 2 more people, or $129 for unlimited people, versus Jobber from $49 for one person. Jobber prices checked December 9, 2026.",
+			"Morium vs Jobber for mobile detailers: $59 a month for you + 2 more people, versus Jobber from $49 for one person. Jobber prices checked December 9, 2026.",
 		h1: "Morium vs Jobber: which is right for a mobile detailer?",
 		lead:
 			"Jobber is made for many kinds of home service businesses. Today Morium supports detailing businesses and is built around how detailers work. Started by a mobile detailer.",

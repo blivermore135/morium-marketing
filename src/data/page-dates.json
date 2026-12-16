@@ -1,0 +1,226 @@
+{
+	"/": {
+		"changed": "2026-12-16",
+		"words": "6cd23699a8"
+	},
+	"/about/": {
+		"changed": "2026-12-10",
+		"words": "3d6d4f72df"
+	},
+	"/compare/": {
+		"changed": "2026-12-10",
+		"words": "28e58fd4cc"
+	},
+	"/compare/morium-vs-jobber/": {
+		"changed": "2026-12-16",
+		"words": "f5ee9399d7"
+	},
+	"/compare/morium-vs-mobile-tech-rx/": {
+		"changed": "2026-12-11",
+		"words": "6682c8c8fd"
+	},
+	"/compare/morium-vs-quoteiq/": {
+		"changed": "2026-12-11",
+		"words": "23cf0c6dfa"
+	},
+	"/compare/morium-vs-urable/": {
+		"changed": "2026-12-11",
+		"words": "8a73c9e51b"
+	},
+	"/features/": {
+		"changed": "2026-12-16",
+		"words": "2f315b55c6"
+	},
+	"/features/customer-history/": {
+		"changed": "2026-12-10",
+		"words": "093e60ddab"
+	},
+	"/features/google-review-requests/": {
+		"changed": "2026-12-10",
+		"words": "d8ee934766"
+	},
+	"/features/invoicing-and-payments/": {
+		"changed": "2026-12-10",
+		"words": "110cee9c45"
+	},
+	"/features/online-booking/": {
+		"changed": "2026-12-10",
+		"words": "b00987bad4"
+	},
+	"/features/rebook-reminders/": {
+		"changed": "2026-12-10",
+		"words": "0154e82e3c"
+	},
+	"/features/vehicle-size-pricing/": {
+		"changed": "2026-12-10",
+		"words": "dbf7ef25bc"
+	},
+	"/help/": {
+		"changed": "2026-12-11",
+		"words": "99afac7171"
+	},
+	"/help/add-a-booking-yourself/": {
+		"changed": "2026-11-21",
+		"words": "7742fc8a29"
+	},
+	"/help/add-back-a-removed-teammate/": {
+		"changed": "2026-11-24",
+		"words": "aaf2fd1197"
+	},
+	"/help/add-booking-to-godaddy/": {
+		"changed": "2026-11-05",
+		"words": "f2d3910991"
+	},
+	"/help/add-booking-to-squarespace/": {
+		"changed": "2026-11-05",
+		"words": "d4e95ee907"
+	},
+	"/help/add-booking-to-wix/": {
+		"changed": "2026-11-05",
+		"words": "7c3b5ac7f4"
+	},
+	"/help/add-booking-to-wordpress/": {
+		"changed": "2026-11-05",
+		"words": "cc64ceeeb7"
+	},
+	"/help/add-booking-to-your-website/": {
+		"changed": "2026-11-21",
+		"words": "f82f92a355"
+	},
+	"/help/add-people-to-your-team/": {
+		"changed": "2026-12-16",
+		"words": "29b26bd90b"
+	},
+	"/help/assign-a-job-to-a-teammate/": {
+		"changed": "2026-12-16",
+		"words": "266ad11594"
+	},
+	"/help/authenticator-app/": {
+		"changed": "2026-11-28",
+		"words": "cff0ba9f11"
+	},
+	"/help/booking-and-payment-alerts/": {
+		"changed": "2026-11-24",
+		"words": "9906152212"
+	},
+	"/help/clear-your-customer-list/": {
+		"changed": "2026-12-03",
+		"words": "131dcee79c"
+	},
+	"/help/delete-a-customer-permanently/": {
+		"changed": "2026-12-03",
+		"words": "c095c32435"
+	},
+	"/help/emails-and-alerts/": {
+		"changed": "2026-12-03",
+		"words": "fefa49c996"
+	},
+	"/help/export-bookings-and-customers/": {
+		"changed": "2026-12-03",
+		"words": "875471ab9c"
+	},
+	"/help/export-your-invoices/": {
+		"changed": "2026-12-04",
+		"words": "b107c2c2dc"
+	},
+	"/help/get-started-list/": {
+		"changed": "2026-11-24",
+		"words": "16a3a238f9"
+	},
+	"/help/getting-help/": {
+		"changed": "2026-12-04",
+		"words": "22e2dc972c"
+	},
+	"/help/google-review-requests/": {
+		"changed": "2026-12-04",
+		"words": "cb3f4fc645"
+	},
+	"/help/how-customers-found-you/": {
+		"changed": "2026-11-28",
+		"words": "71bdd2c816"
+	},
+	"/help/how-follow-ups-work/": {
+		"changed": "2026-12-04",
+		"words": "af407c5e55"
+	},
+	"/help/import-customers-and-jobs/": {
+		"changed": "2026-12-16",
+		"words": "a61792f9e4"
+	},
+	"/help/invoice-numbers/": {
+		"changed": "2026-11-28",
+		"words": "6f9e89828e"
+	},
+	"/help/leave-a-business/": {
+		"changed": "2026-11-24",
+		"words": "df60f1bb06"
+	},
+	"/help/let-employees-send-their-own-invoices/": {
+		"changed": "2026-11-24",
+		"words": "07f9211a48"
+	},
+	"/help/new-device-code/": {
+		"changed": "2026-11-28",
+		"words": "0b9a281101"
+	},
+	"/help/print-invoices-and-receipts/": {
+		"changed": "2026-12-04",
+		"words": "847ef1ba0a"
+	},
+	"/help/put-morium-on-your-home-screen/": {
+		"changed": "2026-11-21",
+		"words": "75adbcbd8c"
+	},
+	"/help/rebook-reminders/": {
+		"changed": "2026-12-04",
+		"words": "aee52fbbf4"
+	},
+	"/help/roles-on-starter-and-crew/": {
+		"changed": "2026-12-16",
+		"words": "62a2e04eba"
+	},
+	"/help/send-an-invoice-and-get-paid/": {
+		"changed": "2026-12-09",
+		"words": "b5e52279e5"
+	},
+	"/help/share-your-booking-link/": {
+		"changed": "2026-12-16",
+		"words": "a412d312a8"
+	},
+	"/help/sign-emails-as/": {
+		"changed": "2026-12-16",
+		"words": "8a22b8a793"
+	},
+	"/help/the-customers-tab/": {
+		"changed": "2026-12-11",
+		"words": "2be62b1352"
+	},
+	"/help/where-things-are-in-settings/": {
+		"changed": "2026-12-16",
+		"words": "e78ff68aa2"
+	},
+	"/help/your-first-10-minutes/": {
+		"changed": "2026-11-21",
+		"words": "8cfe6a22de"
+	},
+	"/mobile-detailing-software/": {
+		"changed": "2026-12-11",
+		"words": "59c777671f"
+	},
+	"/pricing/": {
+		"changed": "2026-12-16",
+		"words": "15ab7dd7b6"
+	},
+	"/privacy/": {
+		"changed": "2026-12-16",
+		"words": "fd634bce63"
+	},
+	"/terms/": {
+		"changed": "2026-12-16",
+		"words": "9856ef6352"
+	},
+	"/tools/detailing-price-calculator/": {
+		"changed": "2026-12-10",
+		"words": "8bc215685b"
+	}
+}

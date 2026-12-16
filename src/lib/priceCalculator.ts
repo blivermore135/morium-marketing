@@ -1,4 +1,4 @@
-// The math behind the free Detailing Price Calculator and Price List Maker (/tools/detailing-price-calculator).
+// The math behind the free Detailing Price Calculator and Price List Maker (/tools/detailing-price-calculator/).
 // Pure functions, no page code, so it can be tested on its own (scripts/test-price-calculator.mjs).
 //
 // How a price is worked out, in plain words:

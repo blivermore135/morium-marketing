@@ -7,6 +7,8 @@ import { published } from "../data/publish";
 		<div class="mx-auto h-56 w-56 overflow-hidden rounded-2xl lg:mx-0">
 			<img
 				src="/images/founder-brock.png"
+				data-max-width="672"
+				loading="lazy"
 				alt="Brock Livermore, founder of Morium"
 				class="h-full w-full object-cover object-[center_35%]"
 			/>
@@ -25,7 +27,7 @@ import { published } from "../data/publish";
 				Brock Livermore, founder of Morium
 			</p>
 			{published.about && (
-				<a href="/about" class="mt-4 inline-block text-base font-semibold text-accent-300 hover:text-accent-200">
+				<a href="/about/" class="mt-4 inline-block text-base font-semibold text-accent-300 hover:text-accent-200">
 					Read the full story →
 				</a>
 			)}

@@ -115,10 +115,10 @@ const websiteArticles: HelpArticle[] = [
 			{
 				heading: "Pick your website builder",
 				bullets: [
-					"[Wix](/help/add-booking-to-wix)",
-					"[Squarespace](/help/add-booking-to-squarespace)",
-					"[WordPress](/help/add-booking-to-wordpress)",
-					"[GoDaddy](/help/add-booking-to-godaddy)",
+					"[Wix](/help/add-booking-to-wix/)",
+					"[Squarespace](/help/add-booking-to-squarespace/)",
+					"[WordPress](/help/add-booking-to-wordpress/)",
+					"[GoDaddy](/help/add-booking-to-godaddy/)",
 				],
 				paragraphs: ["Using something else? Look for a block or element called Embed, HTML or Custom Code, and paste the same code there."],
 			},
@@ -332,7 +332,7 @@ const websiteArticles: HelpArticle[] = [
 				note: {
 					title: "Check your plan",
 					text:
-						"GoDaddy's help page for the HTML section does not mention any plan limit, so we can't say which plans include it. If you do not see **HTML** when you add a section, check your plan with GoDaddy. If your GoDaddy site is on WordPress hosting instead, follow the [WordPress guide](/help/add-booking-to-wordpress).",
+						"GoDaddy's help page for the HTML section does not mention any plan limit, so we can't say which plans include it. If you do not see **HTML** when you add a section, check your plan with GoDaddy. If your GoDaddy site is on WordPress hosting instead, follow the [WordPress guide](/help/add-booking-to-wordpress/).",
 				},
 			},
 			{

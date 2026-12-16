@@ -1,5 +1,9 @@
 ---
 import { SIGNUP_URL, TRIAL_PROMISE } from "../data/site";
+
+// One hero picture is for phones and one is for bigger screens. A hidden picture still downloads, so each of them hands the
+// other kind of screen this empty one-dot picture instead: only the picture a visitor sees is fetched, and it is fetched first.
+const NOTHING = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==";
 ---
 
 <section class="relative overflow-hidden px-6 pt-6 pb-24 sm:pt-16 lg:px-8 lg:pt-24 lg:pb-32">
@@ -46,7 +50,7 @@ import { SIGNUP_URL, TRIAL_PROMISE } from "../data/site";
 					Start free trial
 				</a>
 				<a
-					href="/features"
+					href="/features/"
 					class="flex h-11 w-full items-center justify-center rounded-full border border-ink/15 px-7 text-base font-semibold text-ink transition-colors hover:border-ink/30 sm:inline-flex sm:h-auto sm:w-auto sm:py-3.5"
 				>
 					See how it works →
@@ -60,11 +64,13 @@ import { SIGNUP_URL, TRIAL_PROMISE } from "../data/site";
 				<div class="w-[72%] max-w-[17rem] overflow-hidden rounded-[2rem] border-[7px] border-ink bg-ink shadow-[0_30px_60px_-20px_rgba(0,40,45,0.35)]">
 					<!-- Light or dark to match the phone's own setting. Retake both when the Follow-ups screen changes. -->
 					<picture>
+						<source media="(min-width: 640px)" srcset={NOTHING} />
 						<source media="(prefers-color-scheme: dark)" srcset="/images/showcase-phone-followups-google-dark.jpg" />
 						<img
 							src="/images/showcase-phone-followups-google-light.jpg"
 							width="780"
 							height="1560"
+							fetchpriority="high"
 							alt="The Follow-ups tab in the Morium app on a phone: ready-to-send review requests for customers, with a Send by choice of email, or a text sent from your own phone"
 							class="block aspect-[390/780] w-full object-cover object-top"
 						/>
@@ -94,15 +100,21 @@ import { SIGNUP_URL, TRIAL_PROMISE } from "../data/site";
 				     of the Week — same wheel/swipe pattern as the Follow-Ups tile in
 				     the Features section below. -->
 				<div id="hero-frame" class="relative aspect-[1600/741] w-full overflow-hidden rounded-xl border border-ink/10">
-					<img
-						src="/images/showcase-hero-revenue-dark.jpg"
-						alt="The Morium bookings dashboard, showing revenue by month and by package"
-						data-hero-mode="dark"
-						data-hero-frame="0"
-						class="absolute inset-0 block h-full w-full object-cover object-top"
-					/>
+					<!-- The other three are hidden until a button is pressed, and a hidden lazy picture is not downloaded. -->
+					<picture>
+						<source media="(max-width: 639px)" srcset={NOTHING} />
+						<img
+							src="/images/showcase-hero-revenue-dark.jpg"
+							fetchpriority="high"
+							alt="The Morium bookings dashboard, showing revenue by month and by package"
+							data-hero-mode="dark"
+							data-hero-frame="0"
+							class="absolute inset-0 block h-full w-full object-cover object-top"
+						/>
+					</picture>
 					<img
 						src="/images/showcase-hero-revenue-light.jpg"
+						loading="lazy"
 						alt="The Morium bookings dashboard, showing revenue by month and by package (light mode)"
 						data-hero-mode="light"
 						data-hero-frame="0"
@@ -110,6 +122,7 @@ import { SIGNUP_URL, TRIAL_PROMISE } from "../data/site";
 					/>
 					<img
 						src="/images/showcase-hero-revenue-2-dark.jpg"
+						loading="lazy"
 						alt="The Morium bookings dashboard, scrolled to show the rest of revenue by month, revenue by package, and busiest day of the week"
 						data-hero-mode="dark"
 						data-hero-frame="1"
@@ -117,6 +130,7 @@ import { SIGNUP_URL, TRIAL_PROMISE } from "../data/site";
 					/>
 					<img
 						src="/images/showcase-hero-revenue-2-light.jpg"
+						loading="lazy"
 						alt="The Morium bookings dashboard, scrolled to show the rest of revenue by month, revenue by package, and busiest day of the week (light mode)"
 						data-hero-mode="light"
 						data-hero-frame="1"

@@ -18,15 +18,23 @@ const aboutSchema = {
 	"@context": "https://schema.org",
 	"@type": "AboutPage",
 	name: "About Morium",
-	url: `${ORIGIN}/about`,
+	url: `${ORIGIN}/about/`,
 	about: { "@id": `${ORIGIN}/#organization` },
+};
+const breadcrumb = {
+	"@context": "https://schema.org",
+	"@type": "BreadcrumbList",
+	itemListElement: [
+		{ "@type": "ListItem", position: 1, name: "Morium", item: `${ORIGIN}/` },
+		{ "@type": "ListItem", position: 2, name: "About", item: `${ORIGIN}/about/` },
+	],
 };
 ---
 
 <Layout
 	title="About Morium and Its Founder | Morium"
 	description="Morium was built by Brock Livermore, a detailer who lost track of his own day and built the tool he wished he'd had."
-	jsonLd={[aboutSchema]}
+	jsonLd={[aboutSchema, breadcrumb]}
 >
 	<Header />
 	<main class="mx-auto max-w-5xl px-6 py-16 lg:px-8">

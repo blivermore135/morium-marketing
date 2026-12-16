@@ -25,11 +25,22 @@ const topics = [
 		],
 	},
 ];
+
+const description = "Step-by-step help for Morium, the booking and invoicing app for mobile detailers. Set up, booking link, invoices, reviews, team and your own website.";
+const helpSchema = {
+	"@context": "https://schema.org",
+	"@type": "CollectionPage",
+	name: "Morium Help Center",
+	url: "https://www.morium.one/help/",
+	description,
+	publisher: { "@id": "https://www.morium.one/#organization" },
+};
 ---
 
 <Layout
 	title="Help Center | Morium"
-	description="Step-by-step help for Morium, the booking and invoicing app for mobile detailers. Set up, booking link, invoices, reviews, team and your own website."
+	description={description}
+	jsonLd={[helpSchema]}
 >
 	<Header />
 	<main class="mx-auto max-w-5xl px-5 py-10 sm:px-6 sm:py-16 lg:px-8">
@@ -62,7 +73,7 @@ const topics = [
 							const a = getHelpArticle(slug)!;
 							return (
 								<a
-									href={`/help/${a.slug}`}
+									href={`/help/${a.slug}/`}
 									data-help-card
 									data-search={`${a.title} ${a.summary} ${a.keywords.join(" ")}`.toLowerCase()}
 									class="rounded-2xl border border-line bg-mist p-5 transition-colors hover:border-accent-300"
