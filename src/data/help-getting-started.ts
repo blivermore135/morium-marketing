@@ -510,7 +510,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 		seoTitle: "Import Your Customers and Jobs | Morium Help",
 		description: "Bring your customers and jobs into Morium from a spreadsheet. See a preview first, nothing is messaged, and an import with jobs can be undone.",
 		summary: "Bring your list in from another app or a spreadsheet.",
-		keywords: ["import", "spreadsheet", "csv", "excel", "move", "switch", "upload", "customers", "jobs", "history", "undo"],
+		keywords: ["import", "spreadsheet", "csv", "excel", "xlsx", "columns", "first name", "last name", "move", "switch", "upload", "customers", "jobs", "history", "undo"],
 		lead: "Moving from another app or a spreadsheet? You can bring your list into Morium. You see a preview before anything is saved.",
 		sections: [
 			{
@@ -524,21 +524,32 @@ export const usingMoriumArticles: HelpArticle[] = [
 			{
 				heading: "The columns",
 				paragraphs: [
-					"The first row must be the column names. Only **Name** is needed.",
-					"Use one row for each job. A customer with three jobs gets three rows. Tap **Download a sample sheet** to see how it should look.",
-					"You can bring in up to 2,000 rows at a time. If you have an Excel file, save or download it as CSV first.",
-					"For **Paid**, type yes if paid in full, the amount if partly paid, or leave it blank. For **Status**, use completed, scheduled or cancelled, or leave it blank.",
+					"Your sheet needs a row of column names. A title above it is fine. Only the customer's name is needed, as **Name**, or as **First name** and **Last name**.",
+					"Your column names can be different from ours. Morium knows many common ones, like Mobile for Phone. You can check and change how each column was read before anything is saved.",
+					"Use one row for each job. A customer with three jobs gets three rows. To see how it should look, open **How to set up your sheet** and tap **Download a sample sheet**.",
+					"An Excel file (.xlsx) and a CSV file both work. If you have an older Excel file (.xls), save it as .xlsx or CSV first. You can bring in up to 2,000 rows at a time.",
+					"For **Paid**, type yes if paid in full, the amount if partly paid, or leave it blank. Cash, Card or Venmo means paid in full if the job is done. If the job is still to come, it is kept as a note. For **Status**, use completed, scheduled or cancelled, or leave it blank.",
 				],
 				bullets: ["About the customer: Name, Phone, Email, Vehicle, Notes, Past visits, Past spend.", "About a job: Date, Start time, Service, Price, Paid, Address, Status."],
 			},
 			{
 				heading: "Steps",
 				steps: [
-					"Choose your .csv file, or paste your list.",
+					"Choose your Excel or .csv file, or paste your list. If your Excel file has more than one sheet with something in it, pick one under **Which sheet?**",
 					"Tap **Check my list**. Nothing is saved yet.",
+					"Check how your columns were read. See the next part.",
 					"Read **What will happen**. It shows what is new, what is skipped and what needs fixing.",
 					"If a service is not in your list, pick what it should be. A new service you add shows on your booking page.",
 					"Tap **Import**.",
+				],
+			},
+			{
+				heading: "Check how your columns were read",
+				paragraphs: [
+					"The preview starts with a line like **We read 6 columns. Check how**. Tap it to see each column in your sheet, the first thing in it, and what Morium read it as.",
+					"If Morium does not know a column, it starts as **Leave out** and the list opens by itself, so you can see what is missing.",
+					"To change one, pick what it is from the box next to it. Morium checks your list again. Nothing is saved until you tap **Import**.",
+					"A date typed in your notes stays a note. To bring it in as a job, put the date in its own column called **Date**.",
 				],
 			},
 			{
@@ -568,6 +579,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 				paragraphs: [
 					"Importing the same sheet again adds nothing twice. Morium skips customers and jobs it already has.",
 					"It matches customers by phone or email. It never changes their name, phone or email. If your sheet has jobs for a customer who already has saved past visits or spend, the preview asks how to count them.",
+					"If the same phone or email is in your sheet more than once, those rows become one customer. Anything different, like a second car, is kept in their notes.",
 					"Rows with no phone or email are added as new customers. If the name matches someone you already have, the preview points it out.",
 				],
 			},
