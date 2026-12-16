@@ -676,9 +676,9 @@ export const usingMoriumArticles: HelpArticle[] = [
 		title: "Assign a job to a teammate",
 		seoTitle: "Assign a Job to a Teammate in Morium | Morium Help",
 		description:
-			"Pick who does a job from the booking details or from the Customers tab. It works on every plan once you have a teammate.",
+			"Pick who does a job from the booking details or the Customers tab, on every plan once you have a teammate. On Crew, also from the team calendar.",
 		summary: "Give a job to someone on your team, or take it back.",
-		keywords: ["assign", "assigned to", "teammate", "employee", "job", "crew", "who does the job", "unassigned"],
+		keywords: ["assign", "assigned to", "teammate", "employee", "job", "crew", "who does the job", "unassigned", "team calendar", "by person", "move a job"],
 		lead:
 			"You can give any job to someone on your team. They will see it on their Jobs page. It works on every plan.",
 		sections: [
@@ -703,6 +703,17 @@ export const usingMoriumArticles: HelpArticle[] = [
 					"Tap **Assign to**.",
 					"If they have more than one upcoming job, pick the job first. Then pick the person.",
 				],
+			},
+			{
+				heading: "From the team calendar (Crew)",
+				steps: [
+					"Open the **Calendar** tab and go down to the week, under the month.",
+					"Tap **By person**. You see one day at a time, with a column for each person and one for **Unassigned**. Someone with nothing that day shows **No jobs**, so you can see who is free.",
+					"Tap the day you want.",
+					"Tap **Move** on a job and pick the person. A job nobody has says **Assign**. On a computer you can also drag the job to another person with the mouse.",
+					"Moved the wrong one? Tap **Undo** in the message that shows.",
+				],
+				paragraphs: ["Only the person changes. The day and time stay the same, and a job that is done can't be moved."],
 			},
 			{
 				heading: "Good to know",
