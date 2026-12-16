@@ -95,7 +95,7 @@ const related = article.related.map((s) => getHelpArticle(s)).filter(Boolean);
 						</div>
 					)}
 					{section.images && (
-						<div class={`mt-5 grid gap-5 ${section.images.length > 1 ? "sm:grid-cols-2" : ""}`}>
+						<div class={`mt-5 grid gap-5 ${section.images.length > 1 ? "sm:grid-cols-2" : "max-w-sm"}`}>
 							{section.images.map((img) => (
 								<figure>
 									<img src={img.src} alt={img.alt} loading="lazy" class="w-full rounded-2xl border border-line" />
