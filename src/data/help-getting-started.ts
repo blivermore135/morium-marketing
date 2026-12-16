@@ -112,7 +112,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 				heading: "Add photos and groups for Cards",
 				steps: [
 					"Open **Settings**, then **Services**. Under a service, tap **Photo and category**.",
-					"Add a photo: PNG, JPG or WebP, up to 10 MB.",
+					"Tap **Upload photo** and pick a picture: PNG, JPG or WebP, up to 10 MB.",
 					"To group your services, give them a category, like Interior or Exterior. You can add a short description too.",
 					"Tap **Save photo and category**.",
 				],
