@@ -4,6 +4,7 @@ import Header from "../../components/Header.astro";
 import Footer from "../../components/Footer.astro";
 import FinalCTA from "../../components/FinalCTA.astro";
 import Breadcrumb from "../../components/Breadcrumb.astro";
+import BookingExamples from "../../components/BookingExamples.astro";
 import { features } from "../../data/features";
 
 const ORIGIN = "https://www.morium.one";
@@ -32,7 +33,9 @@ const breadcrumb = {
 			Morium keeps your customers coming back and your bookings organized, so you can spend your day detailing. These are the parts you will use most.
 		</p>
 
-		<div class="mt-12 grid gap-6 sm:grid-cols-2">
+		<BookingExamples />
+
+		<div class="mt-7 grid gap-6 sm:grid-cols-2">
 			{features.map((f) => (
 				<a href={`/features/${f.slug}`} class="group rounded-2xl border border-line bg-mist p-7 transition-colors hover:border-accent-300">
 					<h2 class="font-body text-xl font-bold text-ink">{f.name}</h2>
