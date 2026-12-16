@@ -114,7 +114,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 					"Open **Settings**, then **Services**. Under a service, tap **Photo and category**.",
 					"Tap **Upload photo** and pick a picture: PNG, JPG or WebP, up to 10 MB.",
 					"To group your services, give them a category, like Interior or Exterior. You can add a short description too.",
-					"Tap **Save photo and category**.",
+					"Tap **Save** on that service. It saves the price, photo, category and description together.",
 				],
 				paragraphs: [
 					"All of it is optional. A service with no photo shows your logo, or a drawing of a car if you have no logo. With two or more categories, customers get a button for each one. With 8 or more services, they get a search box too.",
