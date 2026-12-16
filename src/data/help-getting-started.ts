@@ -77,7 +77,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 		description:
 			"Your booking link is one web address on the Overview. Put it in your Instagram bio, Google profile, texts, emails and on cards.",
 		summary: "Where to find your booking link and where to put it.",
-		keywords: ["booking link", "share", "instagram", "google business profile", "text", "email", "link", "copy"],
+		keywords: ["booking link", "share", "instagram", "google business profile", "text", "email", "link", "copy", "form style", "classic", "cards", "service photos", "category"],
 		lead:
 			"Your booking link is one web address on the Overview. Put it in your Instagram bio, Google profile, texts, emails and on cards. Customers send a request and you confirm it.",
 		sections: [
@@ -96,6 +96,28 @@ export const usingMoriumArticles: HelpArticle[] = [
 					"A text message to a customer. Tap **Text booking link**: your phone's Messages app opens with the words ready and you press Send yourself. **Copy message** copies the same words.",
 					"An email. Tap **Email booking link**, choose a customer or type an email address, and send.",
 					"Business cards and flyers.",
+				],
+			},
+			{
+				heading: "Choose how your booking form looks: Classic or Cards",
+				bullets: [
+					"**Classic** is one short form with a list of services. Every business starts with it.",
+					"**Cards** shows your services first, each with a photo. The customer taps **Choose**, then answers the same questions.",
+				],
+				paragraphs: [
+					"To change it, open **Settings**, then **Booking form**. Under **Form style** pick one and tap **Save booking form**. It changes your booking link, your website button and the form on your own website. You don't have to paste any code again.",
+				],
+			},
+			{
+				heading: "Add photos and groups for Cards",
+				steps: [
+					"Open **Settings**, then **Services**. Under a service, tap **Photo and category**.",
+					"Add a photo: PNG, JPG or WebP, up to 10 MB.",
+					"To group your services, give them a category, like Interior or Exterior. You can add a short description too.",
+					"Tap **Save photo and category**.",
+				],
+				paragraphs: [
+					"All of it is optional. A service with no photo shows your logo, or a drawing of a car if you have no logo. With two or more categories, customers get a button for each one. With 8 or more services, they get a search box too.",
 				],
 			},
 			{
@@ -420,8 +442,8 @@ export const usingMoriumArticles: HelpArticle[] = [
 				heading: "The six sections",
 				bullets: [
 					"**Business**: name, phone, email, mailing address, brand color and logo (**Your brand**), and how you work (at the customer, at your shop, or both), your service area and travel fee. Payment methods are here too.",
-					"**Services**: what you sell (**Services & Add-Ons**) and the prices. Vehicle Classes are here.",
-					"**Booking form**: which optional questions your booking form asks.",
+					"**Services**: what you sell (**Services & Add-Ons**), the prices, and each service's photo and category. Vehicle Classes are here.",
+					"**Booking form**: how your booking form looks (**Form style**) and which optional questions it asks.",
 					"**Follow-ups**: appointment reminders, **Google review requests**, **Rebook reminders** and how they go out.",
 					"**Website**: the Book now button and the booking form to put on your own website.",
 					"**Account**: your plan and the free trial (**Cancel plan** is here), your **Team** and roles, the activity log, and **Appearance**. The **Dark mode** switch in Appearance picks light or dark. Pages like login and your Jobs page also have a small button for it: a moon on a light page, a sun on a dark page. Tap it to switch. Its label says what a tap does, like Switch to dark mode.",
