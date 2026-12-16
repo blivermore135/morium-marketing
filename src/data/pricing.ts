@@ -113,6 +113,7 @@ export const pricingTiers: PricingTier[] = [
 			"Unlimited people",
 			"See one person's jobs at a time on the calendar",
 			"See your team's week, color-coded by person",
+			"See each person's day side by side, and move a job to someone else",
 			"Co-owners who can do everything you can, billing too",
 			"Custom roles: you pick what each person can see and do",
 			"See each person's jobs and revenue, this month and all time",
