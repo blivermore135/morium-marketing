@@ -168,8 +168,15 @@ import { CONTACT_EMAIL } from "../data/site";
 					For each business, the admin page shows the business name, its web address, its plan, whether it is on
 					a free trial or paying, the date it signed up, and the email address the owner logs in with. It also
 					shows totals for all businesses together, such as how many are paying, the monthly revenue, and the
-					share of new businesses that got their first real customer. To work out that share, our system counts
-					each business's bookings, but the page shows only the final percentage.
+					share of new businesses that got their first real customer.
+				</p>
+				<p class="mt-3">
+					Some of these totals are shown week by week: new businesses and free trials, businesses that got their
+					first booking from a customer, businesses with at least one booking in the past 30 days, and plans that
+					ended. One is shown month by month: the money customers paid through Morium invoices. To work these out,
+					our system reads each business's bookings and paid invoices. To leave out an owner's own test bookings,
+					it compares the email on a booking with the owner's. The page gets only the totals. They do not say
+					which business, customer, booking or invoice they came from.
 				</p>
 				<p class="mt-3">
 					The admin page also shows problems. When an email or a background job fails, it shows the error
