@@ -298,7 +298,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 		summary: "Invite a manager or an employee and choose what they see.",
 		keywords: ["team", "employee", "manager", "invite", "role", "roles", "staff", "crew", "co-owner", "permissions"],
 		lead:
-			"Settings, Account, Team: enter name, email and role, tap Send Invite. A Manager runs the day without Settings or billing. An Employee sees only their jobs. Co-owner and custom roles are Crew plan only.",
+			"Settings, Account, Team: enter name, email and role, tap Send Invite. A Manager runs the day without your business settings or billing. An Employee sees only their jobs. Co-owner and custom roles are Crew plan only.",
 		sections: [
 			{
 				heading: "Invite someone",
@@ -313,7 +313,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 			{
 				heading: "The roles",
 				bullets: [
-					"**Manager** runs the day, not the business: bookings, calendar, customers, invoices and follow-ups. A Manager never sees Settings, and cannot change the plan or billing, connect Stripe, export data or delete the business. You can let Managers see revenue, and invite and remove Employees, under **What Managers can do** in Account. (Starter includes up to 2 Managers.)",
+					"**Manager** runs the day, not the business: bookings, calendar, customers, invoices and follow-ups. A Manager never sees your business settings, and cannot change the plan or billing, connect Stripe, export data or delete the business. You can let Managers see revenue, and invite and remove Employees, under **What Managers can do** in Account. (Starter includes up to 2 Managers.)",
 					"**Employee** sees only the jobs assigned to them on a simple Jobs page, and can mark them done. Before and after job photos are Crew only.",
 					"**Owner** (a co-owner, Crew only) is fully equal to you, including billing.",
 					"**Custom roles** (Crew only) let you choose exactly what a person sees, under Settings, Account, Roles.",
@@ -344,8 +344,8 @@ export const usingMoriumArticles: HelpArticle[] = [
 				heading: "Starter: Manager and Employee",
 				paragraphs: ["Starter holds you plus 2 more people. Each one is a Manager or an Employee, and you can have up to 2 Managers."],
 				bullets: [
-					"**Manager** runs the day, not the business. They see and change bookings, the calendar, customers, invoices and follow-ups, and they can give jobs to people. They see the team. They never see Settings, billing or the plan.",
-					"**Employee** sees only the jobs given to them, on a simple Jobs page, with what they need to do the work. They can confirm a job sent to them and mark it done. An Employee sees no money and no customer list.",
+					"**Manager** runs the day, not the business. They see and change bookings, the calendar, customers, invoices and follow-ups, and they can give jobs to people. They see the team. They never see your business settings, billing or the plan.",
+					"**Employee** sees only the jobs given to them, on a simple Jobs page, with what they need to do the work. They can mark a job done. An Employee sees the price of their own jobs, but no invoices, no totals and no customer list.",
 				],
 			},
 			{
@@ -390,7 +390,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 			{
 				heading: "Which do I need?",
 				bullets: [
-					"**You and a helper who does the jobs.** Starter. Make your helper an Employee. They see only their jobs and no money.",
+					"**You and a helper who does the jobs.** Starter. Make your helper an Employee. They see only their own jobs, and no invoices or totals.",
 					"**You, someone who answers the phone and books jobs, and a tech.** Starter. Make the office person a Manager and the tech an Employee. Turn on Can see revenue only if you want them to see the numbers.",
 					"**A bookkeeper who needs invoices and reports but should not change jobs, or a team bigger than 3.** Crew. Start from the Bookkeeper role, or add as many people as you need.",
 				],
