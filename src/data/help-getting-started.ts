@@ -313,8 +313,8 @@ export const usingMoriumArticles: HelpArticle[] = [
 			{
 				heading: "The roles",
 				bullets: [
-					"**Manager** runs the day, not the business: bookings, calendar, customers, invoices and follow-ups. A Manager never sees your business settings, and cannot change the plan or billing, connect Stripe, export data or delete the business. You can let Managers see revenue, and invite and remove Employees, under **What Managers can do** in Account. (Starter includes up to 2 Managers.)",
-					"**Employee** sees only the jobs assigned to them on a simple Jobs page, and can mark them done. Before and after job photos are Crew only.",
+					"**Manager** runs the day, not the business: bookings, calendar, customers, invoices and follow-ups. A Manager never sees your business settings, and cannot change the plan or billing, connect Stripe, export data or delete the business. You can let Managers see revenue, and invite and remove Employees, under **What Managers and Employees can do** in Account. (Starter includes up to 2 Managers.)",
+					"**Employee** sees only the jobs assigned to them on a simple Jobs page, and can mark them done. In the same place in Account you can let Employees send reminders and follow-ups for those jobs. Before and after job photos are Crew only.",
 					"**Owner** (a co-owner, Crew only) is fully equal to you, including billing.",
 					"**Custom roles** (Crew only) let you choose exactly what a person sees, under Settings, Account, Roles.",
 				],
@@ -336,9 +336,9 @@ export const usingMoriumArticles: HelpArticle[] = [
 		description:
 			"What a Manager and an Employee can do on Starter, the switches you can turn on, and how Crew lets you build your own roles. With examples.",
 		summary: "Who sees what on each plan, and which plan fits your team.",
-		keywords: ["roles", "manager", "employee", "permissions", "who sees what", "starter", "crew", "custom roles", "revenue", "team", "switches"],
+		keywords: ["roles", "manager", "employee", "permissions", "who sees what", "starter", "crew", "custom roles", "revenue", "team", "switches", "employee reminders", "employee follow-ups"],
 		lead:
-			"Starter comes with two ready-made roles, Manager and Employee, plus a couple of switches. That covers most small teams. Crew lets you build your own roles for the times one person needs something different.",
+			"Starter comes with two ready-made roles, Manager and Employee, plus three switches. That covers most small teams. Crew lets you build your own roles for the times one person needs something different.",
 		sections: [
 			{
 				heading: "Starter: Manager and Employee",
@@ -351,14 +351,15 @@ export const usingMoriumArticles: HelpArticle[] = [
 			{
 				heading: "The switches",
 				paragraphs: [
-					"Open **Settings**, then **Account**, and find **What Managers can do**. Each switch is for every Manager, and they all start off.",
+					"Open **Settings**, then **Account**, and find **What Managers and Employees can do**. Each switch is for everyone in that role, and all three start off. Only an owner can turn them on. They do not change roles you make yourself on Crew.",
 				],
 				bullets: [
-					"**Can see revenue**: totals, charts, each person's revenue and each customer's lifetime spend. Off, a Manager still sees each job's price and each invoice.",
-					"**Can invite and remove Employees**: a Manager can add and remove Employees, never Managers or owners.",
+					"**Can see revenue** (Managers): totals, charts, each person's revenue and each customer's lifetime spend. Off, a Manager still sees each job's price and each invoice.",
+					"**Can invite and remove Employees** (Managers): a Manager can add and remove Employees, never Managers or owners.",
+					"**Can send reminders and follow-ups** (Employees): an Employee can email an appointment reminder, a review request or a rebook reminder from their Jobs page, only for jobs assigned to them. They can send at most one reminder a day for a job, and they can't change the words. A customer who unsubscribed never gets a review request or a rebook reminder.",
 				],
 				images: [
-					{ src: "/images/help/roles-switches-light.png", alt: "The What Managers can do card in Settings with two switches, Can see revenue and Can invite and remove Employees, both off.", caption: "Settings, Account: the two switches for Managers." },
+					{ src: "/images/help/roles-switches-light.png", alt: "The What Managers and Employees can do card in Settings with three switches, Can see revenue, Can invite and remove Employees, and Can send reminders and follow-ups, all off.", caption: "Settings, Account: the three switches." },
 					{ src: "/images/help/roles-manager-home-light.png", alt: "A Manager's Home screen with job counts and no revenue cards.", caption: "A Manager's Home with Can see revenue off." },
 				],
 			},
@@ -379,6 +380,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 						["Manager and Employee", "Yes", "Yes"],
 						["Managers", "Up to 2", "As many as you want"],
 						["Switches for Managers", "Yes", "Yes"],
+						["Let Employees send reminders and follow-ups", "Yes", "Yes"],
 						["Give jobs to people", "Yes", "Yes"],
 						["Employees see only their own jobs", "Yes", "Yes"],
 						["Custom roles", "No", "Yes"],
