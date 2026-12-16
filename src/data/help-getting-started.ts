@@ -1385,7 +1385,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 		sections: [
 			{
 				heading: "Email us",
-				paragraphs: ["Write to **moriumcomp@gmail.com**. Tell us what you were trying to do and what you saw. A screenshot helps."],
+				paragraphs: ["Write to **support@morium.one**. Tell us what you were trying to do and what you saw. A screenshot helps."],
 			},
 			{
 				heading: "A customer says they did not get an email",

@@ -15,10 +15,8 @@ export const SETUP_CALL_URL = "https://calendly.com/moriumcomp/30min";
 export const TRIAL_PROMISE =
 	"14-day free trial. Set up your booking link, card payments, and review and rebook reminders.";
 
-// A real, already-monitored inbox (2026-08-17), used instead of an
-// @morium.one address for the same reason — no mail routing/forwarding is
-// set up for that domain yet.
-export const CONTACT_EMAIL = "moriumcomp@gmail.com";
+// The one address people write to, here and in the app (2026-12-15). Every contact link and sentence on the site reads it from this line.
+export const CONTACT_EMAIL = "support@morium.one";
 
 export function contactMailto(subject: string): string {
 	return `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}`;
