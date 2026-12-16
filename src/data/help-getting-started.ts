@@ -384,6 +384,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 						["Give jobs to people", "Yes", "Yes"],
 						["Employees see only their own jobs", "Yes", "Yes"],
 						["Custom roles", "No", "Yes"],
+						["Each person's day side by side", "No", "Yes"],
 						["Co-owners", "No", "Yes"],
 						["Before and after job photos", "No", "Yes"],
 					],
