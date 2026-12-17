@@ -1,7 +1,7 @@
 {
 	"/": {
-		"changed": "2026-12-16",
-		"words": "6cd23699a8"
+		"changed": "2026-12-17",
+		"words": "0a7affcf3d"
 	},
 	"/about/": {
 		"changed": "2026-12-10",
@@ -12,20 +12,24 @@
 		"words": "28e58fd4cc"
 	},
 	"/compare/morium-vs-jobber/": {
-		"changed": "2026-12-16",
-		"words": "f5ee9399d7"
+		"changed": "2026-12-17",
+		"words": "27ee59452f"
 	},
 	"/compare/morium-vs-mobile-tech-rx/": {
-		"changed": "2026-12-11",
-		"words": "6682c8c8fd"
+		"changed": "2026-12-17",
+		"words": "4932548743"
 	},
 	"/compare/morium-vs-quoteiq/": {
-		"changed": "2026-12-11",
-		"words": "23cf0c6dfa"
+		"changed": "2026-12-17",
+		"words": "865de3c7ac"
 	},
 	"/compare/morium-vs-urable/": {
-		"changed": "2026-12-11",
-		"words": "8a73c9e51b"
+		"changed": "2026-12-17",
+		"words": "0edab01d2d"
+	},
+	"/cookies/": {
+		"changed": "2026-12-17",
+		"words": "1732dfbc09"
 	},
 	"/features/": {
 		"changed": "2026-12-16",
@@ -36,8 +40,8 @@
 		"words": "093e60ddab"
 	},
 	"/features/google-review-requests/": {
-		"changed": "2026-12-10",
-		"words": "d8ee934766"
+		"changed": "2026-12-17",
+		"words": "0e84918e63"
 	},
 	"/features/invoicing-and-payments/": {
 		"changed": "2026-12-10",
@@ -48,8 +52,8 @@
 		"words": "b00987bad4"
 	},
 	"/features/rebook-reminders/": {
-		"changed": "2026-12-10",
-		"words": "0154e82e3c"
+		"changed": "2026-12-17",
+		"words": "469516e084"
 	},
 	"/features/vehicle-size-pricing/": {
 		"changed": "2026-12-10",
@@ -104,12 +108,12 @@
 		"words": "9906152212"
 	},
 	"/help/clear-your-customer-list/": {
-		"changed": "2026-12-03",
-		"words": "131dcee79c"
+		"changed": "2026-12-17",
+		"words": "15f49a3be4"
 	},
 	"/help/delete-a-customer-permanently/": {
-		"changed": "2026-12-03",
-		"words": "c095c32435"
+		"changed": "2026-12-17",
+		"words": "54e5c90049"
 	},
 	"/help/emails-and-alerts/": {
 		"changed": "2026-12-03",
@@ -176,8 +180,8 @@
 		"words": "aee52fbbf4"
 	},
 	"/help/roles-on-starter-and-crew/": {
-		"changed": "2026-12-16",
-		"words": "62a2e04eba"
+		"changed": "2026-12-17",
+		"words": "9ad13ebe47"
 	},
 	"/help/send-an-invoice-and-get-paid/": {
 		"changed": "2026-12-09",
@@ -204,20 +208,24 @@
 		"words": "8cfe6a22de"
 	},
 	"/mobile-detailing-software/": {
-		"changed": "2026-12-11",
-		"words": "59c777671f"
+		"changed": "2026-12-17",
+		"words": "de3a853e09"
 	},
 	"/pricing/": {
-		"changed": "2026-12-16",
-		"words": "15ab7dd7b6"
+		"changed": "2026-12-17",
+		"words": "d970a7be76"
 	},
 	"/privacy/": {
-		"changed": "2026-12-16",
-		"words": "fd634bce63"
+		"changed": "2026-12-17",
+		"words": "23b0e4bfd3"
+	},
+	"/refunds/": {
+		"changed": "2026-12-17",
+		"words": "7c94b71c28"
 	},
 	"/terms/": {
-		"changed": "2026-12-16",
-		"words": "9856ef6352"
+		"changed": "2026-12-17",
+		"words": "f1363c2959"
 	},
 	"/tools/detailing-price-calculator/": {
 		"changed": "2026-12-10",

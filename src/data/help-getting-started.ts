@@ -522,7 +522,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 				heading: "Good to know",
 				paragraphs: [
 					"This can't be undone.",
-					"This also removes the details Morium holds. It can't erase payment records kept by Stripe, emails that were already delivered to inboxes, or the email service's own send logs. Backups can keep a copy for up to 7 days.",
+					"This also removes the details Morium holds. It can't erase payment records kept by Stripe, emails that were already delivered to inboxes, or the email service's own send logs. Backups can keep a copy for a few weeks.",
 				],
 			},
 		],
@@ -668,7 +668,7 @@ export const usingMoriumArticles: HelpArticle[] = [
 			{
 				heading: "What is erased",
 				bullets: ["Names, phone numbers, emails and notes.", "Vehicles, messages, job pictures and draft invoices."],
-				paragraphs: ["Morium cannot erase payment records kept by Stripe, emails already delivered, or the email service's own send logs. Backups can keep a copy for up to 7 days."],
+				paragraphs: ["Morium cannot erase payment records kept by Stripe, emails already delivered, or the email service's own send logs. Backups can keep a copy for a few weeks."],
 			},
 			{
 				heading: "Who gets skipped",

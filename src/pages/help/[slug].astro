@@ -29,7 +29,7 @@ const related = article.related.map((s) => getHelpArticle(s)).filter(Boolean);
 
 <Layout title={article.seoTitle} description={article.description} jsonLd={[breadcrumb]}>
 	<Header />
-	<main class="mx-auto max-w-3xl px-5 py-10 sm:px-6 sm:py-16 lg:px-8">
+	<main id="main" class="mx-auto max-w-3xl px-5 py-10 sm:px-6 sm:py-16 lg:px-8">
 		<Breadcrumb items={[{ name: "Help", href: "/help/" }, { name: article.title }]} />
 		<h1 class="mt-5 font-display text-3xl leading-tight font-bold tracking-tight text-balance text-ink sm:text-5xl">
 			{article.title}
@@ -80,7 +80,7 @@ const related = article.related.map((s) => getHelpArticle(s)).filter(Boolean);
 								<thead class="bg-mist">
 									<tr>
 										{section.table.head.map((h) => (
-											<th scope="col" class="px-4 py-3 font-body font-bold text-ink">{h}</th>
+											<th scope="col" class="px-4 py-3 font-body font-bold text-ink">{h || <span class="sr-only">What it is</span>}</th>
 										))}
 									</tr>
 								</thead>

@@ -146,7 +146,7 @@ const NOTHING = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAA
 					</span>
 				</div>
 			</div>
-			<div class="mt-3 flex justify-center gap-1.5" role="tablist" aria-label="Screenshot theme">
+			<div class="mt-3 flex justify-center gap-1.5" role="group" aria-label="Screenshot theme">
 				<button
 					type="button"
 					data-hero-mode-btn="light"
@@ -173,6 +173,7 @@ const NOTHING = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAA
 					Show more ↓
 				</button>
 			</div>
+			<p class="mt-2 text-center text-xs text-ink/60">Shown with a demo business. The customers and the numbers are made up.</p>
 		</div>
 	</div>
 </section>
@@ -313,6 +314,11 @@ const NOTHING = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAA
 	}
 	.hero-scroll-hint-badge {
 		animation: hero-scroll-hint-fade 2.4s ease-in-out infinite;
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.hero-scroll-hint-badge {
+			animation: none;
+		}
 	}
 	@keyframes hero-scroll-hint-fade {
 		0%, 100% { opacity: 0.55; transform: translateY(0); }

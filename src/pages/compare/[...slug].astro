@@ -42,7 +42,7 @@ const breadcrumb = {
 
 <Layout title={title} description={description} jsonLd={[breadcrumb]}>
 	<Header />
-	<main class="mx-auto max-w-5xl px-6 py-16 lg:px-8">
+	<main id="main" class="mx-auto max-w-5xl px-6 py-16 lg:px-8">
 		{isHub ? (
 			<>
 				<Breadcrumb items={[{ name: "Home", href: "/" }, { name: "Compare" }]} />
@@ -107,7 +107,7 @@ const breadcrumb = {
 					<table class="w-full text-left text-sm max-sm:block sm:min-w-[34rem]">
 						<thead class="bg-mist text-ink max-sm:hidden">
 							<tr>
-								<th class="px-4 py-3 font-semibold"></th>
+								<th class="px-4 py-3 font-semibold"><span class="sr-only">What we compared</span></th>
 								<th class="px-4 py-3 font-semibold">Morium</th>
 								<th class="px-4 py-3 font-semibold">{competitor.name}</th>
 							</tr>

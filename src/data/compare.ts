@@ -207,7 +207,7 @@ export const competitors: Competitor[] = [
 			note: "They are not the same product. See what each one includes below.",
 		},
 		glanceNote:
-			"Jobber prices checked December 9, 2026 from jobber.com. These plans do not include the same things, so compare the lists below, not just the price. Jobber's page does not say which plan assigns jobs to people.",
+			"Jobber prices checked December 9, 2026 on Jobber's own pricing page. These plans do not include the same things, so compare the lists below, not just the price. Jobber's page does not say which plan assigns jobs to people.",
 		glance: [
 			{ label: "Starting price (month to month)", morium: "$59/mo (Starter)", them: "$49/mo (Core)" },
 			{ label: "If you pay yearly", morium: "Month to month only", them: "Core is $29/mo billed annually, or $39/mo with a 1-year commitment" },
@@ -237,7 +237,7 @@ export const competitors: Competitor[] = [
 			{ label: "Marketing Suite add-on", value: "$99 per month" },
 		],
 		strongerMorium: [
-			"A flat price for a bigger team, and the price does not move. Starter is $59 a month for you + 2 more people. Crew is $129 a month for unlimited people, however many you add.",
+			"A flat price for a bigger team. Starter is $59 a month for you + 2 more people. Crew is $129 a month for unlimited people, however many you add.",
 			"Appointment reminders are included on every plan. Morium emails them on its own, 24 hours before by default. On Jobber, automatic client reminders start on Connect.",
 			"Built around detailing. Set prices by vehicle size once, and customers see the right price when they book. Rebook reminders can name the customer's vehicle. Review requests and rebook reminders come with every plan: approve each one, or let them send on their own.",
 			"Card payments go straight to your own Stripe account. Stripe's standard fee applies, and Morium adds no extra fee.",

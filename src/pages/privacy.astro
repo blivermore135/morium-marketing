@@ -1,13 +1,14 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import Footer from "../components/Footer.astro";
 import { CONTACT_EMAIL } from "../data/site";
 ---
 
 <Layout title="Privacy Policy | Morium" description="What Morium collects from detailers and their customers, how it is used and protected, who it is shared with, and how to ask for it to be deleted.">
-	<div class="mx-auto max-w-3xl px-6 py-20 lg:px-8">
+	<main id="main" class="mx-auto max-w-3xl px-6 py-20 lg:px-8">
 		<a href="/" class="text-sm font-semibold text-accent-700 hover:text-accent-800">&larr; Back to Morium</a>
 		<h1 class="mt-6 font-display text-4xl font-bold tracking-tight text-ink">Privacy Policy</h1>
-		<p class="mt-2 text-sm text-ink/60">Last updated December 16, 2026</p>
+		<p class="mt-2 text-sm text-ink/60">Last updated December 17, 2026</p>
 
 		<div class="mt-10 space-y-8 text-base leading-relaxed text-ink/75">
 			<section>
@@ -42,6 +43,12 @@ import { CONTACT_EMAIL } from "../data/site";
 					how they heard about your business, and their booking and invoice
 					history. If you use before and after photos (Crew plan), those are
 					stored too. That data belongs to your business, not to us.
+				</p>
+				<p class="mt-3">
+					<strong class="text-ink">Your devices:</strong> when you confirm a new device, we keep a
+					scrambled code for it, the kind of device and browser (such as "iPhone, Safari"), and when it was last
+					used. If you turn on push notifications, we keep the address your browser gives us to send them to, and
+					the kind of browser.
 				</p>
 				<p class="mt-3">
 					<strong class="text-ink">Activity log:</strong> Morium records who in
@@ -99,7 +106,7 @@ import { CONTACT_EMAIL } from "../data/site";
 
 			<section>
 				<h2 class="font-display text-lg font-bold text-ink">Who we share it with</h2>
-				<p class="mt-2">The companies below make Morium work. We share data with them only for that, and with nobody else:</p>
+				<p class="mt-2">The companies below make Morium work. We share data with them only for that. We may also share information when the law requires it.</p>
 				<ul class="mt-3 list-disc space-y-2 pl-5">
 					<li><strong class="text-ink">Stripe</strong> handles your subscription payment. We never see or store your card number.</li>
 					<li><strong class="text-ink">Stripe, for card payments from your customers.</strong> To take card payments you connect a Stripe account through Morium. Your customer pays on a Stripe page, and the money goes to your own Stripe account, not to us. Stripe collects the identity and bank details it needs to verify you, under its own terms. Morium keeps the invoice amounts and Stripe's reference numbers, never card numbers.</li>
@@ -108,6 +115,14 @@ import { CONTACT_EMAIL } from "../data/site";
 					<li><strong class="text-ink">Vercel</strong> hosts this marketing website.</li>
 					<li><strong class="text-ink">Resend</strong> delivers every email Morium sends: review requests, rebook reminders, booking confirmations, appointment reminders, invoices and pay links, owner alerts, team invites, password resets, and emails to business owners and teams about their own account, such as the welcome email, sign-in codes and free-trial emails. It also delivers emails about Morium to people who asked us for one. Resend sees the recipient's address and the message.</li>
 					<li><strong class="text-ink">Google (Gmail).</strong> When we email someone about Morium who did not ask us to, Brock Livermore sends it from his own Gmail account, not through Resend. Google sees the recipient's address and the message.</li>
+					<li>
+						<strong class="text-ink">Cloudflare (Turnstile)</strong> checks that a person, not a script, is filling in our
+						sign-up, password reset and booking forms. When one of those forms opens, Cloudflare gets the visitor's IP
+						address and signals from their browser. We do not send it what is typed in the form. See its{" "}
+						<a href="https://www.cloudflare.com/turnstile-privacy-policy/" target="_blank" rel="noopener noreferrer" class="font-semibold text-accent-700 hover:text-accent-800">Turnstile privacy addendum</a>.
+					</li>
+					<li><strong class="text-ink">ImprovMX</strong> forwards email sent to our morium.one addresses to our inbox, which is a Gmail account run by Google. Both handle the message and the sender's address.</li>
+					<li><strong class="text-ink">Calendly</strong> runs the page for booking a setup call. It gets what you type there, such as your name and email, and shares it with us.</li>
 					<li><strong class="text-ink">Fonts.</strong> The Morium app and this website serve their own fonts from their own servers, so no font company learns a visitor's IP address when a page loads.</li>
 					<li><strong class="text-ink">Push notification services.</strong> If you turn on push notifications, they are delivered through your browser's or phone's push service (and Expo's, for the mobile app).</li>
 				</ul>
@@ -152,8 +167,10 @@ import { CONTACT_EMAIL } from "../data/site";
 			<section>
 				<h2 class="font-display text-lg font-bold text-ink">Cookies and storage</h2>
 				<p class="mt-2">
-					Morium sets a cookie to keep you signed in. The booking pages we run remember a
-					visitor's light or dark choice on their own device. We use no advertising or tracking cookies.
+					Morium sets a cookie to keep you signed in. The app uses a few other small
+					cookies it needs to work, such as one that remembers a device you confirmed. The booking pages we run remember a
+					visitor's light or dark choice on their own device. We use no advertising or tracking cookies. Our{" "}
+					<a href="/cookies/" class="font-semibold text-accent-700 hover:text-accent-800">Cookie Policy</a> lists every one.
 				</p>
 				<p class="mt-3">
 					<strong class="text-ink">Do Not Track.</strong> We don't track you across other websites or online
@@ -271,7 +288,9 @@ import { CONTACT_EMAIL } from "../data/site";
 					<a href={`mailto:${CONTACT_EMAIL}`} class="font-semibold text-accent-700 hover:text-accent-800">{CONTACT_EMAIL}</a>{" "}
 					at any time and we'll delete your business's data, including your customers' records, from our
 					systems. Copies in
-					our backups can take a little longer to disappear. Three things stay after a business is deleted. One is
+					our backups take longer to disappear. We make a backup of the database each day and keep the newest 14, so a
+					copy can stay for a few weeks. Those backups are kept on a computer that belongs to Brock Livermore, who runs
+					Morium. Three things stay after a business is deleted. One is
 					the card code described above, so the same card cannot start another free trial. Another is a short
 					security record of the deletion: the business's name, its web address, how many bookings, customers and
 					invoices it had, and when it was deleted. It holds none of your customers' details. The
@@ -279,6 +298,24 @@ import { CONTACT_EMAIL } from "../data/site";
 					login, but with the words you typed, and we can still have the email we got about it. Stripe and
 					Resend keep their own records under their own rules. For example, Stripe keeps payment records it is
 					required to keep.
+				</p>
+			</section>
+
+			<section>
+				<h2 class="font-display text-lg font-bold text-ink">Seeing or fixing your information</h2>
+				<p class="mt-2">
+					Wherever you live, you can ask us what we have about you, ask for a copy, or ask us to correct it. Email{" "}
+					<a href={`mailto:${CONTACT_EMAIL}`} class="font-semibold text-accent-700 hover:text-accent-800">{CONTACT_EMAIL}</a>.
+					We may need to check that it is really you before we answer.
+				</p>
+			</section>
+
+			<section>
+				<h2 class="font-display text-lg font-bold text-ink">Children</h2>
+				<p class="mt-2">
+					Morium is for businesses and adults. You must be at least 18 to have an account, and we do not knowingly
+					collect information from children under 13. If you think a child gave us information, email us and we will
+					delete it.
 				</p>
 			</section>
 
@@ -297,5 +334,6 @@ import { CONTACT_EMAIL } from "../data/site";
 				</p>
 			</section>
 		</div>
-	</div>
+	</main>
+	<Footer />
 </Layout>

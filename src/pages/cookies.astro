@@ -1,0 +1,114 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Footer from "../components/Footer.astro";
+import { CONTACT_EMAIL } from "../data/site";
+
+// Every row was read from the app's code and checked against what a browser really stores (2026-12-17). If the app starts setting a
+// cookie that is not needed to run it (analytics, ads), this page changes first, and visitors have to be asked before it is set.
+const cookies = [
+	{ name: "Sign-in cookie", where: "The Morium app, after you log in", why: "Keeps you signed in.", lasts: "30 days after you last used Morium, or until you log out" },
+	{ name: "Remembered device", where: "The Morium app, after you log in", why: "Remembers that you already confirmed this device, so you are not asked for a code every time.", lasts: "30 days after you last used Morium on that device" },
+	{ name: "Role preview", where: "The Morium app, when an owner previews a role", why: "Remembers which role you are previewing.", lasts: "Until you stop the preview or close the browser" },
+	{ name: "Leaving a business", where: "The Morium app, right after you leave a team", why: "Shows the name of the business you left on the next page.", lasts: "5 minutes" },
+	{ name: "Home screen tip", where: "The Morium app, if you close the tip", why: "Remembers that you closed the \"add to home screen\" tip.", lasts: "1 year" },
+];
+
+const storage = [
+	{ what: "Light or dark", where: "The app and booking pages", why: "Keeps the look you picked." },
+	{ what: "Where you were in the app", where: "The app", why: "Opens the same tab again, and shows short messages like \"Saved\"." },
+	{ what: "Your price calculator numbers", where: "The price calculator on this website", why: "Keeps what you typed, so it is there next time. It stays in your browser and is not sent to us. \"Start over\" puts the example numbers back." },
+];
+const link = "font-semibold text-accent-700 hover:text-accent-800";
+---
+
+<Layout title="Cookie Policy | Morium" description="The few cookies Morium uses, what each one is for, how long it lasts, and why you don't see a cookie banner here.">
+	<main id="main" class="mx-auto max-w-3xl px-6 py-20 lg:px-8">
+		<a href="/" class="text-sm font-semibold text-accent-700 hover:text-accent-800">&larr; Back to Morium</a>
+		<h1 class="mt-6 font-display text-4xl font-bold tracking-tight text-ink">Cookie Policy</h1>
+		<p class="mt-2 text-sm text-ink/60">Last updated December 17, 2026</p>
+
+		<div class="mt-10 space-y-8 text-base leading-relaxed text-ink/75">
+			<section>
+				<h2 class="font-display text-lg font-bold text-ink">The short version</h2>
+				<p class="mt-2">
+					This website, www.morium.one, sets no cookies. The Morium app uses a few that it needs to work, such as
+					the one that keeps you signed in. We use no advertising cookies, no analytics cookies, and nothing that
+					follows you to other websites.
+				</p>
+			</section>
+
+			<section>
+				<h2 class="font-display text-lg font-bold text-ink">Cookies in the Morium app</h2>
+				<p class="mt-2">A cookie is a small note a website saves in your browser. These are the ones the app uses:</p>
+				<ul class="mt-4 space-y-4">
+					{cookies.map((c) => (
+						<li class="rounded-2xl border border-line bg-mist p-5">
+							<p class="font-semibold text-ink">{c.name}</p>
+							<p class="mt-1">{c.why}</p>
+							<p class="mt-1 text-sm text-ink/65">Where: {c.where}. Lasts: {c.lasts}.</p>
+						</li>
+					))}
+				</ul>
+				<p class="mt-4">
+					The admin page that only Morium's operator can open uses one more, to end that sign-in after 12 hours.
+				</p>
+			</section>
+
+			<section>
+				<h2 class="font-display text-lg font-bold text-ink">Other things saved in your browser</h2>
+				<p class="mt-2">These are not cookies, but they work in a similar way. They stay on your device:</p>
+				<ul class="mt-3 list-disc space-y-2 pl-5">
+					{storage.map((s) => (
+						<li><strong class="text-ink">{s.what}</strong> ({s.where}). {s.why}</li>
+					))}
+				</ul>
+			</section>
+
+			<section>
+				<h2 class="font-display text-lg font-bold text-ink">Other companies</h2>
+				<ul class="mt-2 list-disc space-y-2 pl-5">
+					<li>
+						<strong class="text-ink">Cloudflare Turnstile</strong> checks that a person, not a script, is filling in
+						our sign-up, password reset and booking forms. It looks at signals from your browser and your IP address,
+						and Cloudflare may save something in your browser to do that. See Cloudflare's{" "}
+						<a href="https://www.cloudflare.com/turnstile-privacy-policy/" target="_blank" rel="noopener noreferrer" class={link}>Turnstile privacy addendum</a>.
+					</li>
+					<li>
+						<strong class="text-ink">Stripe</strong> sets its own cookies on its own payment pages, for things like
+						stopping fraud. See{" "}
+						<a href="https://stripe.com/legal/cookies-policy" target="_blank" rel="noopener noreferrer" class={link}>Stripe's cookie policy</a>.
+					</li>
+					<li>
+						<strong class="text-ink">Calendly</strong> sets its own cookies if you open our setup call link, which
+						goes to Calendly's website.
+					</li>
+				</ul>
+			</section>
+
+			<section>
+				<h2 class="font-display text-lg font-bold text-ink">Why there is no cookie banner</h2>
+				<p class="mt-2">
+					A banner is for asking before a site uses cookies it does not need, such as ads or analytics. We don't
+					use those. If that ever changes, we will update this page and ask you first.
+				</p>
+			</section>
+
+			<section>
+				<h2 class="font-display text-lg font-bold text-ink">Your choices</h2>
+				<p class="mt-2">
+					You can delete or block cookies in your browser's settings. If you block the sign-in cookie, you can't log
+					in to the app. Booking pages still work without any cookies from us.
+				</p>
+			</section>
+
+			<section>
+				<h2 class="font-display text-lg font-bold text-ink">Questions</h2>
+				<p class="mt-2">
+					Email <a href={`mailto:${CONTACT_EMAIL}`} class={link}>{CONTACT_EMAIL}</a>. Our{" "}
+					<a href="/privacy/" class={link}>Privacy Policy</a> covers everything else we keep.
+				</p>
+			</section>
+		</div>
+	</main>
+	<Footer />
+</Layout>

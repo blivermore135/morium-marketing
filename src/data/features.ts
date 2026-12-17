@@ -76,7 +76,7 @@ export const features: Feature[] = [
 			{
 				heading: "Built to follow the rules",
 				body:
-					"Every review request includes your mailing address and an unsubscribe link, and Morium never emails a customer who unsubscribed. Review requests also wait until you have added your Google review link and a mailing address, so a customer never gets an email that goes nowhere.",
+					"Every review request includes your mailing address and an unsubscribe link, and Morium never sends one to a customer who unsubscribed. Review requests also wait until you have added your Google review link and a mailing address, so a customer never gets an email that goes nowhere.",
 			},
 			{
 				heading: "How it is sent",
@@ -86,7 +86,7 @@ export const features: Feature[] = [
 		faqs: [
 			{
 				q: "Does Morium send review requests without my say-so?",
-				a: "Only if you choose that. Review requests have one box in Settings: Email them for me automatically. It starts unticked, so nothing goes out until you tap Email or Text. Automatic sending only covers jobs that become due after you turn it on, and it never emails someone who unsubscribed.",
+				a: "Only if you choose that. Review requests have one box in Settings: Email them for me automatically. It starts unticked, so nothing goes out until you tap Email or Text. Automatic sending only covers jobs that become due after you turn it on, and a customer who unsubscribed never gets one.",
 			},
 			{
 				q: "Where do I get my Google review link?",
@@ -112,7 +112,7 @@ export const features: Feature[] = [
 			"Bring past customers back. Morium writes a rebook reminder when it's about time for their next detail. Sent automatically or after you approve it. From $59/mo.",
 		h1: "Bring past customers back, without chasing them",
 		lead:
-			"Most detailing customers would book again if someone reminded them. Morium watches how long it has been since each customer's last detail and writes a short \"time for another detail\" email for you. It is sent automatically, or after you approve it. Your choice.",
+			"A past customer may be ready to book again and just need a nudge. Morium watches how long it has been since each customer's last detail and writes a short \"time for another detail\" email for you. It is sent automatically, or after you approve it. Your choice.",
 		images: [
 			{ src: "/images/showcase-followups-detail-1-dark.jpg", light: "/images/showcase-followups-detail-1-light.jpg", alt: "Morium Follow-Ups tab showing rebook reminders ready to send" },
 			{ src: "/images/showcase-followups-detail-2-dark.jpg", light: "/images/showcase-followups-detail-2-light.jpg", alt: "Morium rebook reminder messages that mention each customer's vehicle" },
@@ -142,15 +142,15 @@ export const features: Feature[] = [
 		faqs: [
 			{
 				q: "How often should detailing customers come back?",
-				a: "It depends on the service. Many detailers use 3 to 6 weeks for maintenance washes and longer for full details. You set the wait in days on the Follow-Ups tab, and it applies to everyone still waiting.",
+				a: "It depends on the service. A maintenance wash might be every 3 to 6 weeks, and a full detail less often. You know your customers best. You set the wait in days on the Follow-Ups tab, and it applies to everyone still waiting.",
 			},
 			{
 				q: "Does it send automatically?",
-				a: "Your choice. Rebook reminders have one box in Settings: Email them for me automatically. It starts unticked. Automatic sending only covers customers who become due after you turn it on. Appointment reminders (for bookings already on your calendar) always send on their own.",
+				a: "Your choice. Rebook reminders have one box in Settings: Email them for me automatically. It starts unticked. Automatic sending only covers customers who become due after you turn it on. Appointment reminders (for bookings already on your calendar) send on their own unless you turn them off.",
 			},
 			{
 				q: "What if a customer unsubscribes?",
-				a: "Every reminder has an unsubscribe link, and Morium never emails someone who unsubscribed.",
+				a: "Every reminder has an unsubscribe link, and a customer who uses it stops getting review requests and rebook reminders from you. They still get emails about a booking or an invoice.",
 			},
 			{
 				q: "Is it included in the price?",

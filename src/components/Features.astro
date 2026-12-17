@@ -150,6 +150,21 @@ const features = [
 	},
 ];
 
+// What each picture shows, for people who can't see it. Key is "tab id/kind id/frame". Change it when a picture is retaken.
+const alts: Record<string, string> = {
+	"revenue/default/0": "The Overview tab: number cards for bookings and revenue, how customers found the shop, and jobs by employee",
+	"revenue/default/1": "The Overview tab, further down: charts of revenue by month and by package, and the busiest day of the week",
+	"followups/detail/0": "The Follow-Ups tab showing rebook reminders: how many days to wait, and the messages that are ready to send",
+	"followups/detail/1": "Rebook reminders ready to send. Each one names the customer's vehicle and has Email, Text and Copy buttons",
+	"followups/google/0": "The Follow-Ups tab showing Google review requests: how many days to wait, and the messages that are ready to send",
+	"followups/google/1": "Google review requests ready to send, each with a review link and Email, Text and Copy buttons",
+	"dashboard/expanded/0": "The Bookings tab: a list of jobs with the customer, vehicle, service, price and date",
+	"calendar/default/0": "The Calendar tab: a month with each booking on its day",
+	"customers/default/0": "The Customers tab: each customer's visits, last vehicle and total spent",
+	"invoices/default/0": "The Invoices tab: a draft invoice with its price, tax and total",
+	"booking/default/0": "The booking form a customer fills out, with name, phone, address, date, vehicle and service",
+};
+
 // Every tile but Follow-Ups defines its one state as a plain image/imageLight
 // pair rather than a `frames` array — wrap it here so the render loop and
 // client script only ever have to deal with one shape (a list of frames).
@@ -216,7 +231,7 @@ const navHotspots = [
 	<div id="feature-showcase" class="mx-auto mt-10 max-w-[1800px] px-4 lg:px-8">
 		{/* One row. On phones it scrolls sideways (the page itself never does) and the chosen tab is scrolled into view; from
 		    640px up the tabs wrap and sit in the middle, as before. */}
-		<div id="feature-tabs" class="feature-tabs relative -mx-4 flex flex-nowrap gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0 sm:pb-0" role="tablist">
+		<div id="feature-tabs" class="feature-tabs relative -mx-4 flex flex-nowrap gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0 sm:pb-0" role="group" aria-label="Choose a screen to look at">
 			{features.map((feature, i) => (
 				<button
 					type="button"
@@ -239,10 +254,16 @@ const navHotspots = [
 			{features[0].benefit}
 		</p>
 
+		<div class="mt-3 flex justify-center">
+			<button type="button" id="feature-autoplay" aria-pressed="false" class="rounded-full border border-line bg-paper px-3 py-1 font-body text-xs font-semibold text-ink/65 transition-colors hover:border-accent-300 hover:text-ink">
+				Pause the slideshow
+			</button>
+		</div>
+
 		<div
 			id="feature-showcase-kind-toggle"
 			class="mt-5 hidden flex-wrap justify-center gap-1.5"
-			role="tablist"
+			role="group"
 			aria-label="Follow-up type"
 		>
 			{features.flatMap((feature) =>
@@ -270,7 +291,7 @@ const navHotspots = [
 		<div
 			id="feature-showcase-mode-toggle"
 			class="mt-3 hidden justify-center gap-1.5"
-			role="tablist"
+			role="group"
 			aria-label="Screenshot theme"
 		>
 			<button
@@ -309,7 +330,7 @@ const navHotspots = [
 								<Fragment>
 									<img
 										src={frame.image}
-										alt={`${feature.name}${state.id !== "default" ? `: ${state.id}` : ""}${fi > 0 ? ` (scrolled ${fi})` : ""}`}
+										alt={alts[`${feature.id}/${state.id}/${fi}`]}
 										data-panel={feature.id}
 										data-state={state.id}
 										data-frame={fi}
@@ -324,7 +345,7 @@ const navHotspots = [
 									{frame.imageLight && (
 										<img
 											src={frame.imageLight}
-											alt={`${feature.name}${state.id !== "default" ? `: ${state.id}` : ""}${fi > 0 ? ` (scrolled ${fi})` : ""} (light mode)`}
+											alt={`${alts[`${feature.id}/${state.id}/${fi}`]} (light mode)`}
 											data-panel={feature.id}
 											data-state={state.id}
 											data-frame={fi}
@@ -337,7 +358,7 @@ const navHotspots = [
 									{allPhone && frame.phoneImage && (
 										<img
 											src={frame.phoneImage}
-											alt={`${feature.name}${state.id !== "default" ? `: ${state.id}` : ""} in the Morium app on a phone`}
+											alt={`${alts[`${feature.id}/${state.id}/${fi}`]}, on a phone`}
 											data-panel={feature.id}
 											data-state={state.id}
 											data-frame={fi}
@@ -350,7 +371,7 @@ const navHotspots = [
 									{allPhone && frame.phoneImageLight && (
 										<img
 											src={frame.phoneImageLight}
-											alt={`${feature.name}${state.id !== "default" ? `: ${state.id}` : ""} in the Morium app on a phone (light mode)`}
+											alt={`${alts[`${feature.id}/${state.id}/${fi}`]}, on a phone (light mode)`}
 											data-panel={feature.id}
 											data-state={state.id}
 											data-frame={fi}
@@ -401,6 +422,8 @@ const navHotspots = [
 		<p id="feature-showcase-hint" class="mt-4 text-center text-xs text-ink/60 transition-opacity sm:hidden">
 			Swipe the tabs above to see more
 		</p>
+
+		<p class="mt-4 text-center text-xs text-ink/60">Shown with a demo business. The customers and the numbers are made up.</p>
 
 		<p
 			id="feature-showcase-note"
@@ -594,13 +617,22 @@ const navHotspots = [
 			fetchAhead(tabAfter());
 		}, 3500);
 	});
-	if (frame) onScreen.observe(frame);
+	const autoplayBtn = document.getElementById("feature-autoplay");
+	const lessMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+	if (frame && !lessMotion) onScreen.observe(frame);
+	else autoplayBtn?.parentElement?.remove();
 
 	function stopAutoplay() {
 		onScreen.disconnect();
 		clearInterval(autoplay);
+		if (autoplayBtn) autoplayBtn.style.visibility = "hidden";
 		hint?.style.setProperty("opacity", "0");
 	}
+
+	autoplayBtn?.addEventListener("click", () => {
+		stopAutoplay();
+		tabs.find((t) => t.classList.contains("is-active"))?.focus();
+	});
 
 	tabs.forEach((tab) => {
 		tab.addEventListener("click", () => {

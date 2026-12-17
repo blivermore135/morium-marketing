@@ -1,13 +1,14 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import Footer from "../components/Footer.astro";
 import { CONTACT_EMAIL, CANCEL_SENTENCE } from "../data/site";
 ---
 
 <Layout title="Terms of Service | Morium" description="The terms for using Morium: the free trial, monthly plans and cancelling, card payments, what you upload, and what each side is responsible for.">
-	<div class="mx-auto max-w-3xl px-6 py-20 lg:px-8">
+	<main id="main" class="mx-auto max-w-3xl px-6 py-20 lg:px-8">
 		<a href="/" class="text-sm font-semibold text-accent-700 hover:text-accent-800">&larr; Back to Morium</a>
 		<h1 class="mt-6 font-display text-4xl font-bold tracking-tight text-ink">Terms of Service</h1>
-		<p class="mt-2 text-sm text-ink/60">Last updated December 16, 2026</p>
+		<p class="mt-2 text-sm text-ink/60">Last updated December 17, 2026</p>
 
 		<div class="mt-10 space-y-8 text-base leading-relaxed text-ink/75">
 			<section>
@@ -193,7 +194,8 @@ import { CONTACT_EMAIL, CANCEL_SENTENCE } from "../data/site";
 					If you cancel at least a day before your next monthly billing date, you
 					won't be charged for that upcoming month. If you cancel on or after that
 					date, that month has already been billed and isn't refunded, and you keep
-					access through the end of it.
+					access through the end of it. Our <a href="/refunds/" class="font-semibold text-accent-700 hover:text-accent-800">Refund Policy</a> says
+					when we do give money back, such as when we charged you by mistake.
 				</p>
 			</section>
 
@@ -202,7 +204,7 @@ import { CONTACT_EMAIL, CANCEL_SENTENCE } from "../data/site";
 				<p class="mt-2">
 					When your subscription ends, we keep your business's data so you can come back where you left off.
 					We do not delete it automatically. If you want it deleted, or want a copy first, email us and we
-					will do it. We may keep a few things if the law requires it. Copies in our backups can take a little longer to disappear. Stripe and our email provider keep their own records under their own
+					will do it. We may keep a few things if the law requires it. Copies in our backups can stay for a few weeks. Stripe and our email provider keep their own records under their own
 					rules, and we may keep basic billing records, such as invoices to you and your payment history, for
 					as long as we need them for taxes and accounting.
 				</p>
@@ -272,5 +274,6 @@ import { CONTACT_EMAIL, CANCEL_SENTENCE } from "../data/site";
 				</p>
 			</section>
 		</div>
-	</div>
+	</main>
+	<Footer />
 </Layout>

@@ -39,7 +39,7 @@ const related = feature.related.map((s) => getFeature(s)).filter(Boolean);
 
 <Layout title={feature.title} description={feature.description} jsonLd={[breadcrumb, faqSchema]}>
 	<Header />
-	<main class="mx-auto max-w-5xl px-6 py-16 lg:px-8">
+	<main id="main" class="mx-auto max-w-5xl px-6 py-16 lg:px-8">
 		<Breadcrumb items={[{ name: "Home", href: "/" }, { name: "Features", href: "/features/" }, { name: feature.name }]} />
 		<h1 class="mt-6 max-w-3xl font-display text-4xl leading-tight font-bold tracking-tight text-ink sm:text-5xl">
 			{feature.h1}

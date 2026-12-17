@@ -3,7 +3,7 @@ import { SIGNUP_URL, TRIAL_PROMISE } from "../data/site";
 const { label = "Start free trial" } = Astro.props;
 ---
 
-<section class="relative overflow-hidden bg-ink px-6 py-24 text-center text-paper lg:px-8">
+<section aria-labelledby="final-cta" class="relative overflow-hidden bg-ink px-6 py-24 text-center text-paper lg:px-8">
 	<div
 		class="pointer-events-none absolute top-1/2 left-1/2 h-[30rem] w-[30rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent-500/20 blur-[110px]"
 		aria-hidden="true"
@@ -11,7 +11,7 @@ const { label = "Start free trial" } = Astro.props;
 	</div>
 
 	<div class="relative mx-auto max-w-2xl">
-		<h2 class="font-display text-3xl font-bold tracking-tight text-balance sm:text-4xl">
+		<h2 id="final-cta" class="font-display text-3xl font-bold tracking-tight text-balance sm:text-4xl">
 			Let customers book online while you work.
 		</h2>
 		<p class="mt-4 text-base leading-relaxed text-paper/65">

@@ -27,6 +27,7 @@ const walk = (dir) =>
 export function pageWords(html) {
 	const meta = [/<title>([^<]*)/, /<meta name="description" content="([^"]*)"/].map((re) => re.exec(html)?.[1] ?? "").join(" ");
 	const body = html
+		.replace(/<a href="#main"[\s\S]*?<\/a>/, " ") // the skip link, the same on every page
 		.replace(/<(script|style|header|footer|head)[\s>][\s\S]*?<\/\1>/gi, " ")
 		.replace(/<[^>]+>/g, " ");
 	// Our own email address is on every help page. Changing it is not news about each of them.

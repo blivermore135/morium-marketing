@@ -37,7 +37,7 @@ function walk(dir) {
 // Pages
 const featureSlugs = ["google-review-requests", "rebook-reminders", "online-booking", "invoicing-and-payments", "customer-history", "vehicle-size-pricing"];
 const helpSlugs = ["add-booking-to-your-website", "add-booking-to-wix", "add-booking-to-squarespace", "add-booking-to-wordpress", "add-booking-to-godaddy"];
-const alwaysPages = ["", "pricing", "mobile-detailing-software", "features", ...featureSlugs.map((s) => `features/${s}`), "terms", "privacy", "tools/detailing-price-calculator", "blog", "compare", "compare/morium-vs-urable", "compare/morium-vs-quoteiq", "compare/morium-vs-jobber", "compare/morium-vs-mobile-tech-rx", "about", "help", ...helpSlugs.map((s) => `help/${s}`)];
+const alwaysPages = ["", "pricing", "mobile-detailing-software", "features", ...featureSlugs.map((s) => `features/${s}`), "terms", "privacy", "cookies", "refunds", "tools/detailing-price-calculator", "blog", "compare", "compare/morium-vs-urable", "compare/morium-vs-quoteiq", "compare/morium-vs-jobber", "compare/morium-vs-mobile-tech-rx", "about", "help", ...helpSlugs.map((s) => `help/${s}`)];
 // Pages built but not published yet (see src/data/publish.ts). None right now: /about was published on 2026-10-15.
 // To hold a page back again, move it here: the checks below then fail if it, a link to it, or a sitemap entry gets out.
 const draftPages = [];
@@ -216,7 +216,7 @@ for (const f of walk("dist").filter((f) => f.endsWith("index.html"))) {
 }
 
 // Cancellation sentence
-for (const route of ["", "pricing", "terms", "mobile-detailing-software"]) {
+for (const route of ["", "pricing", "terms", "refunds", "mobile-detailing-software"]) {
   const t = textOf(htmlOf(route) || "");
   if (!t.includes(CANCEL)) fail(`/${route}: the cancellation sentence is missing`);
 }
@@ -230,6 +230,23 @@ if (!/The Morium app and this website serve their own fonts from their own serve
 const termsText = textOf(htmlOf("terms") || "");
 if (!/You must have the right to everything you upload/.test(termsText)) fail("terms: the 'what you upload' rights sentence is missing");
 if (!/We can remove an upload that breaks the law or these terms/.test(termsText)) fail("terms: it doesn't say uploads can be removed");
+
+// Legal check, 2026-12-17: every company that gets data is named, the cookie page stays true, and claims that were wrong stay gone.
+for (const name of ["Stripe", "Supabase", "Railway", "Vercel", "Resend", "Gmail", "Cloudflare", "ImprovMX", "Calendly"]) if (!privacyText.includes(name)) fail(`privacy: it doesn't name ${name}`);
+if (/with nobody else/.test(privacyText)) fail("privacy: it says data is shared with nobody else, which is not true");
+if (!/This website, www\.morium\.one, sets no cookies/.test(textOf(htmlOf("cookies") || ""))) fail("cookies: the 'sets no cookies' sentence is missing");
+if (!/isn't refunded/.test(termsText) || !/We don't refund a month that has already been billed/.test(textOf(htmlOf("refunds") || ""))) fail("the Terms and the Refund Policy must both say a billed month is not refunded");
+for (const f of walk("dist").filter((f) => f.endsWith(".html"))) {
+  const html = read(f);
+  const t = textOf(html);
+  // Anything that tracks visitors needs the cookie page, the privacy page and a consent question first.
+  if (/googletagmanager|google-analytics|gtag\(|fbevents|connect\.facebook|clarity\.ms|hotjar|posthog|plausible\.io|segment\.com|tiktok\.com\/i18n/i.test(html)) fail(`${f}: loads a tracker, but the privacy and cookie pages say there are none`);
+  if (/<iframe/i.test(html.replace(/<(script|style|code|pre)[\s\S]*?<\/\1>/gi, ""))) fail(`${f}: has an embed from another site. Add it to the privacy and cookie pages first`);
+  for (const [tag] of html.matchAll(/<img\s[^>]*>/g)) if (!/\salt(?:=|\s|>)/.test(tag)) fail(`${f}: a picture has no alt text: ${tag.slice(0, 100)}`);
+  if (/up to 7 days/.test(t) && /[Bb]ackups/.test(t)) fail(`${f}: says backups last 7 days, but 14 daily copies are kept`);
+  if (/never emails (?:a customer|someone) who unsubscribed/.test(t)) fail(`${f}: booking and invoice emails still go to someone who unsubscribed`);
+  if (!f.includes("waitlist") && !/<main[^>]*id="main"/.test(html)) fail(`${f}: no <main id="main"> for the skip link`);
+}
 
 // Help Center (added 2026-11-05): the overview names the buttons exactly as the app does, every builder guide says when it was
 // last checked (menus change) and has a "Check your plan" note, and the index lists every article and has a search box.
@@ -263,7 +280,9 @@ const websiteClaims = [
 ];
 for (const f of walk("dist").filter((f) => f.endsWith(".html"))) {
   const t = textOf(read(f)) + " " + read(f);
-  for (const [re, what] of websiteClaims) if (re.test(t)) fail(`${f}: ${what}`);
+  // The privacy and cookie pages have to name Calendly, because the setup call link goes there.
+  const legal = /[\\/](?:privacy|cookies)[\\/]/.test(f);
+  for (const [re, what] of websiteClaims) if (re.test(t) && !(legal && /Calendly/.test(what))) fail(`${f}: ${what}`);
 }
 // "Get started in 3 steps" and the trial promise (2026-11-05). The setup call link is the one the owner checked.
 {
@@ -285,7 +304,7 @@ if (!/Already have a website\?/.test(textOf(htmlOf("pricing") || ""))) fail("pri
 // Blanks in the legal pages ("[FILL IN: ...]") must be filled before the site goes out. A local build only warns, so the
 // pages can still be previewed; a build on Vercel (or with REQUIRE_NO_PLACEHOLDERS=1) fails, so the live site stays as it was.
 const blockPlaceholders = process.env.VERCEL === "1" || process.env.REQUIRE_NO_PLACEHOLDERS === "1";
-for (const route of ["terms", "privacy"]) {
+for (const route of ["terms", "privacy", "cookies", "refunds"]) {
   const blanks = textOf(htmlOf(route) || "").match(/\[FILL IN[^\]]*\]/g);
   if (!blanks) continue;
   if (blockPlaceholders) fail(`/${route}: still has blanks to fill in: ${blanks.join(", ")}`);

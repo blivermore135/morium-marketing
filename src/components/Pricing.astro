@@ -15,6 +15,7 @@ const listedTiers = pricingTiers.filter((tier) => tier.listed !== false);
 
 <section id="pricing" class:list={["mx-auto max-w-7xl px-6 lg:px-8", asPage ? "pt-2 pb-24" : "py-24"]}>
 	<div class="mx-auto max-w-2xl text-center">
+		{asPage && <h2 class="sr-only">Plans</h2>}
 		{!asPage && (
 			<>
 				<span class="text-xs font-semibold tracking-wide text-accent-700 uppercase">Pricing</span>

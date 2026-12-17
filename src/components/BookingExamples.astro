@@ -24,7 +24,7 @@ const choices = [
 	<h2 id="booking-examples" class="font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">How a customer books you</h2>
 	<p class="mt-3 max-w-2xl text-base leading-relaxed text-ink/70">Pictures of the real booking form. The shops and people are made up.</p>
 
-	<ol class="row mt-7 sm:grid-cols-3">
+	<ol class="row mt-7 sm:grid-cols-3" tabindex="0" aria-labelledby="booking-examples">
 		{steps.map((step, i) => (
 			<li>
 				<div class="phone"><img src={`/images/${step.src}.jpg`} width="780" height="1560" alt={step.alt} loading={i === 0 ? "eager" : "lazy"} fetchpriority={i === 0 ? "high" : undefined} decoding="async" /></div>
@@ -37,9 +37,9 @@ const choices = [
 		))}
 	</ol>
 
-	<h2 class="mt-14 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">The same form, set up for your shop</h2>
+	<h2 id="booking-shops" class="mt-14 font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">The same form, set up for your shop</h2>
 	<div class="mt-7 sm:grid sm:grid-cols-3 sm:gap-8">
-		<ul class="row sm:col-span-2 sm:grid-cols-2">
+		<ul class="row sm:col-span-2 sm:grid-cols-2" tabindex="0" aria-labelledby="booking-shops">
 			{shops.map((shop) => (
 				<li>
 					<div class="phone"><img src={`/images/${shop.src}.jpg`} width="780" height="1560" alt={shop.alt} loading="lazy" decoding="async" /></div>
